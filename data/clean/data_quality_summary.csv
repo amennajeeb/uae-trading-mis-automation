@@ -1,0 +1,20 @@
+table,check,rows_affected,action
+customers,Duplicate customer records (same TRN),12,Mapped to master_customer_id
+customers,Similar names with different TRN,52,Listed in customer_names_to_review.csv for manual review
+erp_sales,Exact duplicate lines,235,Removed
+erp_sales,Missing SKU,71,Excluded to erp_excluded_lines.csv
+erp_sales,Zero or negative quantity,71,Excluded to erp_excluded_lines.csv
+erp_sales,Lines on duplicate customer ids,848,Re-pointed to master customer
+erp_sales,Missing buyer TRN,470,Flagged for e-invoicing check
+erp_sales,Invalid TRN format,230,Flagged for e-invoicing check
+erp_sales,VAT not 5% of net,234,Flagged for e-invoicing check
+erp_sales,Rows in -> rows out,377,"23,740 raw lines -> 23,363 clean lines"
+bank,Receipts with invoice number in description,1877,Extracted to invoice_no_found
+bank,Receipts without invoice number,3437,To be matched on customer + amount + date (Day 3)
+bank,Returned cheques,24,Marked returned_cheque
+crm,Dates in non-standard formats,1835,Parsed to ISO date
+crm,Dates that could not be parsed,0,Left blank; check manually
+crm,Status spelling (lost/PENDING),682,Normalised to Title case
+crm,Customer names matched to master (score >= 85),3712,customer_id added
+crm,Customer names not matched,0,Listed in crm_unmatched_customers.csv
+crm,PDC register rows,688,Combined from salesman PDC tabs

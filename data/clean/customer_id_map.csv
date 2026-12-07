@@ -1,0 +1,313 @@
+customer_id,master_customer_id,customer_name
+C0001,C0001,Desert Rose General Contracting Co.
+C0002,C0002,Green Valley General Contracting Co.
+C0003,C0003,Al Rawda Building Contracting LLC
+C0004,C0004,Al Bustan Hardware Trading LLC
+C0005,C0005,Al Reem Technical Services LLC
+C0006,C0006,Al Fajr Contracting LLC
+C0007,C0007,Pearl Bay Building Materials Trading
+C0008,C0008,Al Manar Technical Services LLC
+C0009,C0009,Al Mizan Real Estate Development
+C0010,C0010,Emirates Star Contracting LLC
+C0011,C0011,Crescent Hardware Trading LLC
+C0012,C0012,Palm Coast Contracting LLC
+C0013,C0013,Golden Sands Contracting LLC
+C0014,C0014,Al Manar Hardware Trading LLC
+C0015,C0015,Crescent Projects LLC
+C0016,C0016,Bright Way Contracting LLC
+C0017,C0017,Al Nakheel General Contracting Co.
+C0018,C0018,Skyline Real Estate Development
+C0019,C0019,Al Bustan Projects LLC
+C0020,C0020,Skyline Building Contracting LLC
+C0021,C0021,Emirates Star Building Materials Trading
+C0022,C0022,Sea Breeze Technical Services LLC
+C0023,C0023,Union Building Contracting LLC
+C0024,C0024,Green Valley Building Contracting LLC
+C0025,C0025,Skyline Sanitary Ware Trading
+C0026,C0026,Horizon Sanitary Ware Trading
+C0027,C0027,Crescent Sanitary Ware Trading
+C0028,C0028,Al Fajr Technical Services LLC
+C0029,C0029,Sea Breeze Building Contracting LLC
+C0030,C0030,Horizon Contracting LLC
+C0031,C0031,Al Mizan Building Contracting LLC
+C0032,C0032,Al Mizan Contracting LLC
+C0033,C0033,Metro Building Contracting LLC
+C0034,C0034,Desert Rose Technical Services LLC
+C0035,C0035,Palm Coast Building Contracting LLC
+C0036,C0036,Al Bustan Building Contracting LLC
+C0037,C0037,Skyline Contracting LLC
+C0038,C0038,Coral Technical Services LLC
+C0039,C0039,Al Safa Building Contracting LLC
+C0040,C0040,Al Manar General Contracting Co.
+C0041,C0041,Al Rawda Contracting LLC
+C0042,C0042,Al Mizan Hardware Trading LLC
+C0043,C0043,Desert Rose Sanitary Ware Trading
+C0044,C0044,Skyline Technical Services LLC
+C0045,C0045,Al Reem Hardware Trading LLC
+C0046,C0046,Metro Projects LLC
+C0047,C0047,Horizon Real Estate Development
+C0048,C0048,Gateway Projects LLC
+C0049,C0049,Al Nakheel Contracting LLC
+C0050,C0050,Golden Sands Sanitary Ware Trading
+C0051,C0051,Palm Coast Sanitary Ware Trading
+C0052,C0052,Al Bustan General Contracting Co.
+C0053,C0053,Al Rawda Hardware Trading LLC
+C0054,C0054,Al Safa Technical Services LLC
+C0055,C0055,Bright Way Sanitary Ware Trading
+C0056,C0056,Green Valley Building Materials Trading
+C0057,C0057,Bright Way Building Contracting LLC
+C0058,C0058,Al Waha Building Contracting LLC
+C0059,C0059,Al Manar Building Contracting LLC
+C0060,C0060,Twin Towers Contracting LLC
+C0061,C0061,Union Contracting LLC
+C0062,C0062,Royal Arch Hardware Trading LLC
+C0063,C0063,Al Fajr Building Contracting LLC
+C0064,C0064,Al Safa General Contracting Co.
+C0065,C0065,Al Mizan Sanitary Ware Trading
+C0066,C0066,Coral Facilities Management LLC
+C0067,C0067,Silver Line Real Estate Development
+C0068,C0068,Coral Building Contracting LLC
+C0069,C0069,Twin Towers Sanitary Ware Trading
+C0070,C0070,Golden Sands Technical Services LLC
+C0071,C0071,Blue Gulf Real Estate Development
+C0072,C0072,Al Safa Contracting LLC
+C0073,C0073,Silver Line Building Contracting LLC
+C0074,C0074,Summit Technical Services LLC
+C0075,C0075,Royal Arch Technical Services LLC
+C0076,C0076,Al Waha General Contracting Co.
+C0077,C0077,Summit Real Estate Development
+C0078,C0078,Emirates Star Projects LLC
+C0079,C0079,Metro Hardware Trading LLC
+C0080,C0080,Emirates Star Building Contracting LLC
+C0081,C0081,Al Manar Contracting LLC
+C0082,C0082,Palm Coast Hardware Trading LLC
+C0083,C0083,Golden Sands Hardware Trading LLC
+C0084,C0084,Royal Arch General Contracting Co.
+C0085,C0085,Al Fajr Projects LLC
+C0086,C0086,Al Reem General Contracting Co.
+C0087,C0087,Al Hamra Building Contracting LLC
+C0088,C0088,Al Nakheel Sanitary Ware Trading
+C0089,C0089,Golden Sands Real Estate Development
+C0090,C0090,Metro General Contracting Co.
+C0091,C0091,Metro Technical Services LLC
+C0092,C0092,Green Valley Contracting LLC
+C0093,C0093,Golden Sands General Contracting Co.
+C0094,C0094,Pearl Bay Sanitary Ware Trading
+C0095,C0095,Emirates Star General Contracting Co.
+C0096,C0096,Golden Sands Building Contracting LLC
+C0097,C0097,Palm Coast Building Materials Trading
+C0098,C0098,Crescent General Contracting Co.
+C0099,C0099,Desert Rose Projects LLC
+C0100,C0100,Gateway Facilities Management LLC
+C0101,C0101,Pearl Bay Real Estate Development
+C0102,C0102,Skyline Hardware Trading LLC
+C0103,C0103,Blue Gulf Building Materials Trading
+C0104,C0104,Royal Arch Contracting LLC
+C0105,C0105,Skyline General Contracting Co.
+C0106,C0106,Pearl Bay Technical Services LLC
+C0107,C0107,Gateway Contracting LLC
+C0108,C0108,Union General Contracting Co.
+C0109,C0109,Pearl Bay Contracting LLC
+C0110,C0110,Sea Breeze Projects LLC
+C0111,C0111,Al Mizan General Contracting Co.
+C0112,C0112,Al Manar Projects LLC
+C0113,C0113,Twin Towers Hardware Trading LLC
+C0114,C0114,Silver Line Technical Services LLC
+C0115,C0115,Al Rawda Sanitary Ware Trading
+C0116,C0116,Golden Sands Projects LLC
+C0117,C0117,Crescent Technical Services LLC
+C0118,C0118,Al Bustan Technical Services LLC
+C0119,C0119,Al Fajr General Contracting Co.
+C0120,C0120,Royal Arch Sanitary Ware Trading
+C0121,C0121,Blue Gulf Contracting LLC
+C0122,C0122,Royal Arch Building Materials Trading
+C0123,C0123,Coral Sanitary Ware Trading
+C0124,C0124,Green Valley Hardware Trading LLC
+C0125,C0125,Al Hamra Building Materials Trading
+C0126,C0126,Horizon Building Contracting LLC
+C0127,C0127,Al Nakheel Technical Services LLC
+C0128,C0128,Summit Contracting LLC
+C0129,C0129,Al Safa Real Estate Development
+C0130,C0130,Al Bustan Building Materials Trading
+C0131,C0131,Desert Rose Building Materials Trading
+C0132,C0132,Al Nakheel Real Estate Development
+C0133,C0133,Sea Breeze Contracting LLC
+C0134,C0134,Metro Sanitary Ware Trading
+C0135,C0135,Al Waha Technical Services LLC
+C0136,C0136,Al Manar Sanitary Ware Trading
+C0137,C0137,Al Fajr Sanitary Ware Trading
+C0138,C0138,Al Bustan Contracting LLC
+C0139,C0139,Al Waha Projects LLC
+C0140,C0140,Sea Breeze Real Estate Development
+C0141,C0141,Al Nakheel Building Contracting LLC
+C0142,C0142,Al Rawda Technical Services LLC
+C0143,C0143,Coral Projects LLC
+C0144,C0144,Metro Contracting LLC
+C0145,C0145,Bright Way Building Materials Trading
+C0146,C0146,Al Manar Real Estate Development
+C0147,C0147,Blue Gulf Hardware Trading LLC
+C0148,C0148,Al Waha Hardware Trading LLC
+C0149,C0149,Al Waha Facilities Management LLC
+C0150,C0150,Emirates Star Technical Services LLC
+C0151,C0151,Coral Hardware Trading LLC
+C0152,C0152,Bright Way Facilities Management LLC
+C0153,C0153,Horizon Technical Services LLC
+C0154,C0154,Blue Gulf General Contracting Co.
+C0155,C0155,Bright Way General Contracting Co.
+C0156,C0156,Al Hamra Facilities Management LLC
+C0157,C0157,Twin Towers General Contracting Co.
+C0158,C0158,Green Valley Facilities Management LLC
+C0159,C0159,Al Waha Contracting LLC
+C0160,C0160,Al Reem Contracting LLC
+C0161,C0161,Golden Sands Building Materials Trading
+C0162,C0162,Palm Coast Technical Services LLC
+C0163,C0163,Bright Way Technical Services LLC
+C0164,C0164,Silver Line Contracting LLC
+C0165,C0165,Bright Way Hardware Trading LLC
+C0166,C0166,Summit Building Materials Trading
+C0167,C0167,Sea Breeze Building Materials Trading
+C0168,C0168,Al Hamra Projects LLC
+C0169,C0169,Union Sanitary Ware Trading
+C0170,C0170,Royal Arch Building Contracting LLC
+C0171,C0171,Al Safa Facilities Management LLC
+C0172,C0172,Union Building Materials Trading
+C0173,C0173,Al Reem Building Materials Trading
+C0174,C0174,Emirates Star Hardware Trading LLC
+C0175,C0175,Pearl Bay General Contracting Co.
+C0176,C0176,Twin Towers Building Materials Trading
+C0177,C0177,Skyline Building Materials Trading
+C0178,C0178,Al Bustan Facilities Management LLC
+C0179,C0179,Al Safa Building Materials Trading
+C0180,C0180,Crescent Contracting LLC
+C0181,C0181,Coral Real Estate Development
+C0182,C0182,Skyline Projects LLC
+C0183,C0183,Horizon Hardware Trading LLC
+C0184,C0184,Al Rawda General Contracting Co.
+C0185,C0185,Al Reem Projects LLC
+C0186,C0186,Gateway Technical Services LLC
+C0187,C0187,Twin Towers Technical Services LLC
+C0188,C0188,Al Hamra Contracting LLC
+C0189,C0189,Al Reem Building Contracting LLC
+C0190,C0190,Crescent Facilities Management LLC
+C0191,C0191,Al Hamra Hardware Trading LLC
+C0192,C0192,Blue Gulf Building Contracting LLC
+C0193,C0193,Union Hardware Trading LLC
+C0194,C0194,Horizon Building Materials Trading
+C0195,C0195,Royal Arch Facilities Management LLC
+C0196,C0196,Al Hamra Sanitary Ware Trading
+C0197,C0197,Summit General Contracting Co.
+C0198,C0198,Al Hamra General Contracting Co.
+C0199,C0199,Al Manar Facilities Management LLC
+C0200,C0200,Al Mizan Projects LLC
+C0201,C0201,Royal Arch Projects LLC
+C0202,C0202,Coral Contracting LLC
+C0203,C0203,Sea Breeze Facilities Management LLC
+C0204,C0204,Gateway Hardware Trading LLC
+C0205,C0205,Sea Breeze Sanitary Ware Trading
+C0206,C0206,Crescent Building Contracting LLC
+C0207,C0207,Al Reem Sanitary Ware Trading
+C0208,C0208,Al Nakheel Building Materials Trading
+C0209,C0209,Sea Breeze Hardware Trading LLC
+C0210,C0210,Gateway Sanitary Ware Trading
+C0211,C0211,Blue Gulf Technical Services LLC
+C0212,C0212,Silver Line Sanitary Ware Trading
+C0213,C0213,Green Valley Sanitary Ware Trading
+C0214,C0214,Al Mizan Facilities Management LLC
+C0215,C0215,Gateway General Contracting Co.
+C0216,C0216,Al Manar Building Materials Trading
+C0217,C0217,Emirates Star Sanitary Ware Trading
+C0218,C0218,Pearl Bay Building Contracting LLC
+C0219,C0219,Al Fajr Hardware Trading LLC
+C0220,C0220,Al Mizan Technical Services LLC
+C0221,C0221,Desert Rose Hardware Trading LLC
+C0222,C0222,Gateway Building Contracting LLC
+C0223,C0223,Al Hamra Real Estate Development
+C0224,C0224,Al Nakheel Facilities Management LLC
+C0225,C0225,Metro Building Materials Trading
+C0226,C0226,Al Hamra Technical Services LLC
+C0227,C0227,Al Fajr Building Materials Trading
+C0228,C0228,Al Rawda Building Materials Trading
+C0229,C0229,Gateway Building Materials Trading
+C0230,C0230,Horizon Facilities Management LLC
+C0231,C0231,Al Safa Projects LLC
+C0232,C0232,Silver Line Hardware Trading LLC
+C0233,C0233,Green Valley Technical Services LLC
+C0234,C0234,Metro Real Estate Development
+C0235,C0235,Union Technical Services LLC
+C0236,C0236,Silver Line Building Materials Trading
+C0237,C0237,Gateway Real Estate Development
+C0238,C0238,Al Nakheel Hardware Trading LLC
+C0239,C0239,Al Waha Building Materials Trading
+C0240,C0240,Desert Rose Contracting LLC
+C0241,C0241,Al Safa Sanitary Ware Trading
+C0242,C0242,Summit Building Contracting LLC
+C0243,C0243,Palm Coast Real Estate Development
+C0244,C0244,Sea Breeze General Contracting Co.
+C0245,C0245,Al Fajr Facilities Management LLC
+C0246,C0246,Al Waha Sanitary Ware Trading
+C0247,C0247,Al Safa Hardware Trading LLC
+C0248,C0248,Pearl Bay Projects LLC
+C0249,C0249,Al Mizan Building Materials Trading
+C0250,C0250,Al Waha Real Estate Development
+C0251,C0251,Royal Arch Real Estate Development
+C0252,C0252,Coral General Contracting Co.
+C0253,C0253,Palm Coast General Contracting Co.
+C0254,C0254,Al Rawda Real Estate Development
+C0255,C0255,Palm Coast Facilities Management LLC
+C0256,C0256,Emirates Star Facilities Management LLC
+C0257,C0257,Blue Gulf Sanitary Ware Trading
+C0258,C0258,Horizon General Contracting Co.
+C0259,C0259,Blue Gulf Facilities Management LLC
+C0260,C0260,Pearl Bay Hardware Trading LLC
+C0261,C0261,Twin Towers Building Contracting LLC
+C0262,C0262,Union Real Estate Development
+C0263,C0263,Twin Towers Facilities Management LLC
+C0264,C0264,Al Bustan Sanitary Ware Trading
+C0265,C0265,Desert Rose Building Contracting LLC
+C0266,C0266,Coral Building Materials Trading
+C0267,C0267,Green Valley Projects LLC
+C0268,C0268,Union Projects LLC
+C0269,C0269,Twin Towers Projects LLC
+C0270,C0270,Al Rawda Facilities Management LLC
+C0271,C0271,Horizon Projects LLC
+C0272,C0272,Crescent Building Materials Trading
+C0273,C0273,Crescent Real Estate Development
+C0274,C0274,Al Reem Real Estate Development
+C0275,C0275,Al Reem Facilities Management LLC
+C0276,C0276,Desert Rose Facilities Management LLC
+C0277,C0277,Summit Facilities Management LLC
+C0278,C0278,Emirates Star Real Estate Development
+C0279,C0279,Summit Sanitary Ware Trading
+C0280,C0280,Bright Way Real Estate Development
+C0281,C0281,Metro Facilities Management LLC
+C0282,C0282,Bright Way Projects LLC
+C0283,C0283,Twin Towers Real Estate Development
+C0284,C0284,Skyline Facilities Management LLC
+C0285,C0285,Silver Line General Contracting Co.
+C0286,C0286,Green Valley Real Estate Development
+C0287,C0287,Al Bustan Real Estate Development
+C0288,C0288,Union Facilities Management LLC
+C0289,C0289,Palm Coast Projects LLC
+C0290,C0290,Pearl Bay Facilities Management LLC
+C0291,C0291,Desert Rose Real Estate Development
+C0292,C0292,Al Fajr Real Estate Development
+C0293,C0293,Al Nakheel Projects LLC
+C0294,C0294,Silver Line Facilities Management LLC
+C0295,C0295,Summit Projects LLC
+C0296,C0296,Summit Hardware Trading LLC
+C0297,C0297,Silver Line Projects LLC
+C0298,C0298,Golden Sands Facilities Management LLC
+C0299,C0299,Blue Gulf Projects LLC
+C0300,C0300,Al Rawda Projects LLC
+C0301,C0204,GATEWAY HARDWARE TRDG
+C0302,C0267,GREEN VALLEY PROJECTS
+C0303,C0153,HORIZON TECHNICAL SERVICES
+C0304,C0010,EMIRATES STAR CONT.
+C0305,C0234,METRO REAL ESTATE DEVELOPMENT
+C0306,C0227,AL FAJR BUILDING MATERIALS TRDG
+C0307,C0197,SUMMIT GENERAL CONT. CO.
+C0308,C0110,SEA BREEZE PROJECTS
+C0309,C0006,AL FAJR CONT.
+C0310,C0176,TWIN TOWERS BUILDING MATERIALS TRDG
+C0311,C0238,AL NAKHEEL HARDWARE TRDG
+C0312,C0058,AL WAHA BUILDING CONT.

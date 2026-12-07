@@ -1,0 +1,151 @@
+sku,item_name_en,item_name_ar,category,brand,unit,unit_cost_aed,list_price_aed,reorder_level,supplier_id,lead_time_days
+SKU0001,Oasis OPC Cement 50kg,اسمنت - Oasis,Cement & Aggregates,Oasis,bag,174.54,192.48,182,SUP020,52
+SKU0002,Emirates Pro Rebar 10mm 12m,حديد - Emirates Pro,Steel & Rebar,Emirates Pro,pc,135.35,143.4,43,SUP004,25
+SKU0003,Falcon Porcelain Tile 60x60,بلاط - Falcon,Tiles & Ceramics,Falcon,sqm,41.14,53.5,98,SUP015,47
+SKU0004,Prime Emulsion Paint 18L,دهان - Prime,Paints & Coatings,Prime,can,304.6,370.85,169,SUP018,4
+SKU0005,Emirates Pro UPVC Pipe 110mm,سباكة - Emirates Pro,Plumbing,Emirates Pro,pc,256.76,319.22,63,SUP011,53
+SKU0006,Falcon Cable 2.5mm 100m,كهرباء - Falcon,Electrical,Falcon,pc,72.24,87.26,163,SUP005,3
+SKU0007,Falcon White Cement 40kg,اسمنت - Falcon,Cement & Aggregates,Falcon,bag,123.69,139.69,160,SUP009,7
+SKU0008,BuildMax Rebar 12mm 12m,حديد - BuildMax,Steel & Rebar,BuildMax,pc,158.65,167.69,64,SUP015,47
+SKU0009,Prime Ceramic Wall Tile 30x60,بلاط - Prime,Tiles & Ceramics,Prime,sqm,86.18,109.51,121,SUP015,47
+SKU0010,Prime Enamel Paint 3.6L,دهان - Prime,Paints & Coatings,Prime,can,279.37,348.22,36,SUP016,3
+SKU0011,BuildMax PPR Pipe 25mm,سباكة - BuildMax,Plumbing,BuildMax,pc,203.14,244.71,196,SUP008,33
+SKU0012,GulfLine Cable 4mm 100m,كهرباء - GulfLine,Electrical,GulfLine,pc,199.64,259.43,62,SUP010,54
+SKU0013,Falcon Sand Washed 1T,اسمنت - Falcon,Cement & Aggregates,Falcon,bag,59.27,65.23,98,SUP017,48
+SKU0014,BuildMax Rebar 16mm 12m,حديد - BuildMax,Steel & Rebar,BuildMax,pc,155.9,169.81,139,SUP001,22
+SKU0015,Emirates Pro Granite Tile 60x60,بلاط - Emirates Pro,Tiles & Ceramics,Emirates Pro,sqm,101.03,123.77,80,SUP020,52
+SKU0016,Prime Primer 18L,دهان - Prime,Paints & Coatings,Prime,can,69.67,88.25,103,SUP010,54
+SKU0017,Falcon Ball Valve 1in,سباكة - Falcon,Plumbing,Falcon,pc,329.67,403.14,109,SUP014,27
+SKU0018,Falcon MCB 32A,كهرباء - Falcon,Electrical,Falcon,pc,217.48,268.23,74,SUP013,44
+SKU0019,Falcon Aggregate 20mm 1T,اسمنت - Falcon,Cement & Aggregates,Falcon,bag,72.78,79.05,81,SUP008,33
+SKU0020,Prime Binding Wire 20kg,حديد - Prime,Steel & Rebar,Prime,pc,251.05,275.01,145,SUP017,48
+SKU0021,Emirates Pro Tile Grout 5kg,بلاط - Emirates Pro,Tiles & Ceramics,Emirates Pro,sqm,116.86,153.88,67,SUP013,44
+SKU0022,Falcon Waterproofing 20kg,دهان - Falcon,Paints & Coatings,Falcon,can,208.0,252.24,100,SUP005,3
+SKU0023,Oasis Water Heater 50L,سباكة - Oasis,Plumbing,Oasis,pc,300.61,369.86,75,SUP012,27
+SKU0024,Falcon LED Panel 60x60,كهرباء - Falcon,Electrical,Falcon,pc,89.79,116.72,23,SUP009,7
+SKU0025,Falcon Tile Adhesive 20kg,اسمنت - Falcon,Cement & Aggregates,Falcon,bag,132.87,147.52,132,SUP010,54
+SKU0026,Prime MS Angle 50x50,حديد - Prime,Steel & Rebar,Prime,pc,177.71,187.35,156,SUP020,52
+SKU0027,Emirates Pro Mosaic Sheet,بلاط - Emirates Pro,Tiles & Ceramics,Emirates Pro,sqm,22.24,28.34,79,SUP017,48
+SKU0028,BuildMax Putty 20kg,دهان - BuildMax,Paints & Coatings,BuildMax,can,74.81,93.55,162,SUP019,31
+SKU0029,GulfLine WC Set,سباكة - GulfLine,Plumbing,GulfLine,pc,601.93,774.78,82,SUP009,7
+SKU0030,BuildMax Switch Socket 13A,كهرباء - BuildMax,Electrical,BuildMax,pc,16.81,22.09,95,SUP007,26
+SKU0031,Emirates Pro Ready Plaster 25kg,اسمنت - Emirates Pro,Cement & Aggregates,Emirates Pro,bag,143.5,155.81,107,SUP010,54
+SKU0032,Falcon GI Sheet 1.2mm,حديد - Falcon,Steel & Rebar,Falcon,pc,245.39,264.67,117,SUP016,3
+SKU0033,Emirates Pro Porcelain Tile 60x60,بلاط - Emirates Pro,Tiles & Ceramics,Emirates Pro,sqm,45.23,56.53,113,SUP010,54
+SKU0034,Oasis Emulsion Paint 18L,دهان - Oasis,Paints & Coatings,Oasis,can,43.32,55.41,21,SUP004,25
+SKU0035,Oasis Mixer Tap,سباكة - Oasis,Plumbing,Oasis,pc,98.04,125.8,39,SUP003,30
+SKU0036,BuildMax Conduit 20mm,كهرباء - BuildMax,Electrical,BuildMax,pc,139.3,177.23,151,SUP006,39
+SKU0037,Falcon OPC Cement 50kg,اسمنت - Falcon,Cement & Aggregates,Falcon,bag,141.13,153.48,184,SUP016,3
+SKU0038,Oasis Rebar 10mm 12m,حديد - Oasis,Steel & Rebar,Oasis,pc,33.79,36.42,118,SUP014,27
+SKU0039,Emirates Pro Ceramic Wall Tile 30x60,بلاط - Emirates Pro,Tiles & Ceramics,Emirates Pro,sqm,102.64,135.61,77,SUP007,26
+SKU0040,GulfLine Enamel Paint 3.6L,دهان - GulfLine,Paints & Coatings,GulfLine,can,147.0,182.55,66,SUP005,3
+SKU0041,Oasis UPVC Pipe 110mm,سباكة - Oasis,Plumbing,Oasis,pc,113.68,137.18,73,SUP019,31
+SKU0042,Emirates Pro Cable 2.5mm 100m,كهرباء - Emirates Pro,Electrical,Emirates Pro,pc,476.39,621.61,154,SUP007,26
+SKU0043,Oasis White Cement 40kg,اسمنت - Oasis,Cement & Aggregates,Oasis,bag,162.1,180.96,104,SUP005,3
+SKU0044,GulfLine Rebar 12mm 12m,حديد - GulfLine,Steel & Rebar,GulfLine,pc,206.42,223.57,87,SUP006,39
+SKU0045,Oasis Granite Tile 60x60,بلاط - Oasis,Tiles & Ceramics,Oasis,sqm,94.17,116.71,20,SUP017,48
+SKU0046,Oasis Primer 18L,دهان - Oasis,Paints & Coatings,Oasis,can,127.77,152.65,169,SUP011,53
+SKU0047,Oasis PPR Pipe 25mm,سباكة - Oasis,Plumbing,Oasis,pc,123.09,158.77,149,SUP020,52
+SKU0048,Oasis Cable 4mm 100m,كهرباء - Oasis,Electrical,Oasis,pc,99.11,121.26,194,SUP011,53
+SKU0049,Emirates Pro Sand Washed 1T,اسمنت - Emirates Pro,Cement & Aggregates,Emirates Pro,bag,36.17,39.1,51,SUP010,54
+SKU0050,GulfLine Rebar 16mm 12m,حديد - GulfLine,Steel & Rebar,GulfLine,pc,55.98,60.68,41,SUP011,53
+SKU0051,GulfLine Tile Grout 5kg,بلاط - GulfLine,Tiles & Ceramics,GulfLine,sqm,88.81,114.31,95,SUP015,47
+SKU0052,GulfLine Waterproofing 20kg,دهان - GulfLine,Paints & Coatings,GulfLine,can,344.59,436.2,153,SUP013,44
+SKU0053,Falcon Ball Valve 1in,سباكة - Falcon,Plumbing,Falcon,pc,87.45,117.11,34,SUP005,3
+SKU0054,Emirates Pro MCB 32A,كهرباء - Emirates Pro,Electrical,Emirates Pro,pc,148.65,185.57,139,SUP008,33
+SKU0055,GulfLine Aggregate 20mm 1T,اسمنت - GulfLine,Cement & Aggregates,GulfLine,bag,60.12,68.82,109,SUP002,53
+SKU0056,Prime Binding Wire 20kg,حديد - Prime,Steel & Rebar,Prime,pc,155.47,168.17,39,SUP002,53
+SKU0057,Falcon Mosaic Sheet,بلاط - Falcon,Tiles & Ceramics,Falcon,sqm,60.75,81.7,49,SUP018,4
+SKU0058,BuildMax Putty 20kg,دهان - BuildMax,Paints & Coatings,BuildMax,can,394.21,503.22,104,SUP009,7
+SKU0059,BuildMax Water Heater 50L,سباكة - BuildMax,Plumbing,BuildMax,pc,19.45,23.66,71,SUP010,54
+SKU0060,Falcon LED Panel 60x60,كهرباء - Falcon,Electrical,Falcon,pc,383.69,465.25,115,SUP015,47
+SKU0061,Falcon Tile Adhesive 20kg,اسمنت - Falcon,Cement & Aggregates,Falcon,bag,157.78,177.06,72,SUP019,31
+SKU0062,Emirates Pro MS Angle 50x50,حديد - Emirates Pro,Steel & Rebar,Emirates Pro,pc,112.93,120.98,137,SUP002,53
+SKU0063,Oasis Porcelain Tile 60x60,بلاط - Oasis,Tiles & Ceramics,Oasis,sqm,64.3,79.55,68,SUP016,3
+SKU0064,GulfLine Emulsion Paint 18L,دهان - GulfLine,Paints & Coatings,GulfLine,can,322.22,411.79,38,SUP011,53
+SKU0065,Oasis WC Set,سباكة - Oasis,Plumbing,Oasis,pc,389.63,476.1,54,SUP002,53
+SKU0066,Falcon Switch Socket 13A,كهرباء - Falcon,Electrical,Falcon,pc,153.1,183.74,185,SUP002,53
+SKU0067,BuildMax Ready Plaster 25kg,اسمنت - BuildMax,Cement & Aggregates,BuildMax,bag,59.83,65.26,102,SUP014,27
+SKU0068,Prime GI Sheet 1.2mm,حديد - Prime,Steel & Rebar,Prime,pc,29.97,31.55,51,SUP011,53
+SKU0069,Falcon Ceramic Wall Tile 30x60,بلاط - Falcon,Tiles & Ceramics,Falcon,sqm,78.3,101.95,164,SUP020,52
+SKU0070,Emirates Pro Enamel Paint 3.6L,دهان - Emirates Pro,Paints & Coatings,Emirates Pro,can,157.43,195.3,177,SUP009,7
+SKU0071,Falcon Mixer Tap,سباكة - Falcon,Plumbing,Falcon,pc,35.91,44.07,180,SUP016,3
+SKU0072,GulfLine Conduit 20mm,كهرباء - GulfLine,Electrical,GulfLine,pc,124.21,156.5,94,SUP018,4
+SKU0073,GulfLine OPC Cement 50kg,اسمنت - GulfLine,Cement & Aggregates,GulfLine,bag,74.77,83.49,180,SUP020,52
+SKU0074,Prime Rebar 10mm 12m,حديد - Prime,Steel & Rebar,Prime,pc,220.86,232.48,186,SUP002,53
+SKU0075,Falcon Granite Tile 60x60,بلاط - Falcon,Tiles & Ceramics,Falcon,sqm,104.04,138.93,63,SUP020,52
+SKU0076,Oasis Primer 18L,دهان - Oasis,Paints & Coatings,Oasis,can,343.78,437.82,135,SUP006,39
+SKU0077,BuildMax UPVC Pipe 110mm,سباكة - BuildMax,Plumbing,BuildMax,pc,94.38,120.85,78,SUP015,47
+SKU0078,BuildMax Cable 2.5mm 100m,كهرباء - BuildMax,Electrical,BuildMax,pc,412.49,513.46,89,SUP014,27
+SKU0079,Falcon White Cement 40kg,اسمنت - Falcon,Cement & Aggregates,Falcon,bag,56.77,61.87,98,SUP003,30
+SKU0080,Emirates Pro Rebar 12mm 12m,حديد - Emirates Pro,Steel & Rebar,Emirates Pro,pc,122.97,130.55,86,SUP019,31
+SKU0081,BuildMax Tile Grout 5kg,بلاط - BuildMax,Tiles & Ceramics,BuildMax,sqm,51.4,64.61,52,SUP004,25
+SKU0082,Falcon Waterproofing 20kg,دهان - Falcon,Paints & Coatings,Falcon,can,149.3,193.17,184,SUP015,47
+SKU0083,Oasis PPR Pipe 25mm,سباكة - Oasis,Plumbing,Oasis,pc,218.81,280.15,192,SUP015,47
+SKU0084,Oasis Cable 4mm 100m,كهرباء - Oasis,Electrical,Oasis,pc,315.33,407.6,115,SUP017,48
+SKU0085,Falcon Sand Washed 1T,اسمنت - Falcon,Cement & Aggregates,Falcon,bag,60.41,68.35,26,SUP007,26
+SKU0086,GulfLine Rebar 16mm 12m,حديد - GulfLine,Steel & Rebar,GulfLine,pc,188.28,205.8,43,SUP018,4
+SKU0087,Oasis Mosaic Sheet,بلاط - Oasis,Tiles & Ceramics,Oasis,sqm,27.7,36.26,124,SUP002,53
+SKU0088,Prime Putty 20kg,دهان - Prime,Paints & Coatings,Prime,can,395.34,473.02,192,SUP020,52
+SKU0089,GulfLine Ball Valve 1in,سباكة - GulfLine,Plumbing,GulfLine,pc,389.14,512.65,163,SUP015,47
+SKU0090,Oasis MCB 32A,كهرباء - Oasis,Electrical,Oasis,pc,126.1,159.22,29,SUP010,54
+SKU0091,Prime Aggregate 20mm 1T,اسمنت - Prime,Cement & Aggregates,Prime,bag,115.52,126.15,121,SUP013,44
+SKU0092,Prime Binding Wire 20kg,حديد - Prime,Steel & Rebar,Prime,pc,134.51,144.75,157,SUP004,25
+SKU0093,Oasis Porcelain Tile 60x60,بلاط - Oasis,Tiles & Ceramics,Oasis,sqm,68.2,87.97,45,SUP001,22
+SKU0094,Oasis Emulsion Paint 18L,دهان - Oasis,Paints & Coatings,Oasis,can,81.1,96.84,107,SUP015,47
+SKU0095,BuildMax Water Heater 50L,سباكة - BuildMax,Plumbing,BuildMax,pc,276.75,364.24,140,SUP010,54
+SKU0096,Falcon LED Panel 60x60,كهرباء - Falcon,Electrical,Falcon,pc,431.83,555.66,134,SUP012,27
+SKU0097,GulfLine Tile Adhesive 20kg,اسمنت - GulfLine,Cement & Aggregates,GulfLine,bag,73.18,80.65,48,SUP008,33
+SKU0098,Oasis MS Angle 50x50,حديد - Oasis,Steel & Rebar,Oasis,pc,244.99,262.6,152,SUP001,22
+SKU0099,Emirates Pro Ceramic Wall Tile 30x60,بلاط - Emirates Pro,Tiles & Ceramics,Emirates Pro,sqm,92.43,118.58,188,SUP004,25
+SKU0100,Emirates Pro Enamel Paint 3.6L,دهان - Emirates Pro,Paints & Coatings,Emirates Pro,can,219.56,269.0,137,SUP015,47
+SKU0101,Oasis WC Set,سباكة - Oasis,Plumbing,Oasis,pc,468.8,629.45,41,SUP018,4
+SKU0102,GulfLine Switch Socket 13A,كهرباء - GulfLine,Electrical,GulfLine,pc,307.97,368.66,106,SUP010,54
+SKU0103,BuildMax Ready Plaster 25kg,اسمنت - BuildMax,Cement & Aggregates,BuildMax,bag,127.26,137.55,101,SUP018,4
+SKU0104,Falcon GI Sheet 1.2mm,حديد - Falcon,Steel & Rebar,Falcon,pc,94.41,101.3,99,SUP016,3
+SKU0105,Prime Granite Tile 60x60,بلاط - Prime,Tiles & Ceramics,Prime,sqm,111.68,147.1,118,SUP017,48
+SKU0106,Prime Primer 18L,دهان - Prime,Paints & Coatings,Prime,can,418.86,538.45,71,SUP015,47
+SKU0107,Falcon Mixer Tap,سباكة - Falcon,Plumbing,Falcon,pc,76.32,103.02,24,SUP017,48
+SKU0108,BuildMax Conduit 20mm,كهرباء - BuildMax,Electrical,BuildMax,pc,314.16,374.69,181,SUP005,3
+SKU0109,Oasis OPC Cement 50kg,اسمنت - Oasis,Cement & Aggregates,Oasis,bag,52.46,57.18,159,SUP018,4
+SKU0110,Falcon Rebar 10mm 12m,حديد - Falcon,Steel & Rebar,Falcon,pc,239.0,258.79,26,SUP014,27
+SKU0111,Prime Tile Grout 5kg,بلاط - Prime,Tiles & Ceramics,Prime,sqm,23.27,30.04,196,SUP002,53
+SKU0112,Falcon Waterproofing 20kg,دهان - Falcon,Paints & Coatings,Falcon,can,126.84,162.6,30,SUP018,4
+SKU0113,Falcon UPVC Pipe 110mm,سباكة - Falcon,Plumbing,Falcon,pc,603.64,794.28,172,SUP011,53
+SKU0114,Falcon Cable 2.5mm 100m,كهرباء - Falcon,Electrical,Falcon,pc,403.2,478.04,56,SUP008,33
+SKU0115,Prime White Cement 40kg,اسمنت - Prime,Cement & Aggregates,Prime,bag,96.76,109.55,118,SUP003,30
+SKU0116,BuildMax Rebar 12mm 12m,حديد - BuildMax,Steel & Rebar,BuildMax,pc,225.02,238.02,152,SUP009,7
+SKU0117,Prime Mosaic Sheet,بلاط - Prime,Tiles & Ceramics,Prime,sqm,45.62,59.6,114,SUP006,39
+SKU0118,Oasis Putty 20kg,دهان - Oasis,Paints & Coatings,Oasis,can,270.44,320.89,130,SUP018,4
+SKU0119,Prime PPR Pipe 25mm,سباكة - Prime,Plumbing,Prime,pc,575.62,752.01,94,SUP004,25
+SKU0120,GulfLine Cable 4mm 100m,كهرباء - GulfLine,Electrical,GulfLine,pc,49.48,59.66,196,SUP011,53
+SKU0121,BuildMax Sand Washed 1T,اسمنت - BuildMax,Cement & Aggregates,BuildMax,bag,143.73,161.63,177,SUP002,53
+SKU0122,BuildMax Rebar 16mm 12m,حديد - BuildMax,Steel & Rebar,BuildMax,pc,59.11,64.86,74,SUP018,4
+SKU0123,Emirates Pro Porcelain Tile 60x60,بلاط - Emirates Pro,Tiles & Ceramics,Emirates Pro,sqm,89.38,115.96,99,SUP001,22
+SKU0124,Oasis Emulsion Paint 18L,دهان - Oasis,Paints & Coatings,Oasis,can,92.15,114.36,92,SUP017,48
+SKU0125,Oasis Ball Valve 1in,سباكة - Oasis,Plumbing,Oasis,pc,84.54,103.15,190,SUP018,4
+SKU0126,GulfLine MCB 32A,كهرباء - GulfLine,Electrical,GulfLine,pc,150.43,186.52,129,SUP012,27
+SKU0127,Emirates Pro Aggregate 20mm 1T,اسمنت - Emirates Pro,Cement & Aggregates,Emirates Pro,bag,81.18,90.0,171,SUP016,3
+SKU0128,GulfLine Binding Wire 20kg,حديد - GulfLine,Steel & Rebar,GulfLine,pc,163.25,174.0,26,SUP020,52
+SKU0129,GulfLine Ceramic Wall Tile 30x60,بلاط - GulfLine,Tiles & Ceramics,GulfLine,sqm,66.36,81.88,37,SUP018,4
+SKU0130,BuildMax Enamel Paint 3.6L,دهان - BuildMax,Paints & Coatings,BuildMax,can,252.82,319.63,136,SUP020,52
+SKU0131,BuildMax Water Heater 50L,سباكة - BuildMax,Plumbing,BuildMax,pc,211.01,278.14,81,SUP008,33
+SKU0132,BuildMax LED Panel 60x60,كهرباء - BuildMax,Electrical,BuildMax,pc,210.49,266.83,84,SUP018,4
+SKU0133,Oasis Tile Adhesive 20kg,اسمنت - Oasis,Cement & Aggregates,Oasis,bag,135.77,155.06,43,SUP009,7
+SKU0134,Oasis MS Angle 50x50,حديد - Oasis,Steel & Rebar,Oasis,pc,143.35,154.25,163,SUP004,25
+SKU0135,GulfLine Granite Tile 60x60,بلاط - GulfLine,Tiles & Ceramics,GulfLine,sqm,103.41,131.76,27,SUP020,52
+SKU0136,Prime Primer 18L,دهان - Prime,Paints & Coatings,Prime,can,62.74,80.37,30,SUP004,25
+SKU0137,Prime WC Set,سباكة - Prime,Plumbing,Prime,pc,222.51,272.79,151,SUP018,4
+SKU0138,GulfLine Switch Socket 13A,كهرباء - GulfLine,Electrical,GulfLine,pc,358.04,423.22,168,SUP012,27
+SKU0139,Falcon Ready Plaster 25kg,اسمنت - Falcon,Cement & Aggregates,Falcon,bag,74.54,81.3,63,SUP013,44
+SKU0140,BuildMax GI Sheet 1.2mm,حديد - BuildMax,Steel & Rebar,BuildMax,pc,53.12,56.75,192,SUP010,54
+SKU0141,Prime Tile Grout 5kg,بلاط - Prime,Tiles & Ceramics,Prime,sqm,96.75,120.61,158,SUP009,7
+SKU0142,Falcon Waterproofing 20kg,دهان - Falcon,Paints & Coatings,Falcon,can,306.58,376.03,135,SUP014,27
+SKU0143,Emirates Pro Mixer Tap,سباكة - Emirates Pro,Plumbing,Emirates Pro,pc,142.22,181.87,104,SUP003,30
+SKU0144,Prime Conduit 20mm,كهرباء - Prime,Electrical,Prime,pc,84.64,109.79,198,SUP008,33
+SKU0145,Oasis OPC Cement 50kg,اسمنت - Oasis,Cement & Aggregates,Oasis,bag,152.96,175.8,137,SUP020,52
+SKU0146,Prime Rebar 10mm 12m,حديد - Prime,Steel & Rebar,Prime,pc,130.34,139.42,34,SUP010,54
+SKU0147,Oasis Mosaic Sheet,بلاط - Oasis,Tiles & Ceramics,Oasis,sqm,62.25,79.08,185,SUP010,54
+SKU0148,Prime Putty 20kg,دهان - Prime,Paints & Coatings,Prime,can,104.66,134.89,28,SUP009,7
+SKU0149,BuildMax UPVC Pipe 110mm,سباكة - BuildMax,Plumbing,BuildMax,pc,195.5,248.98,199,SUP001,22
+SKU0150,BuildMax Cable 2.5mm 100m,كهرباء - BuildMax,Electrical,BuildMax,pc,239.82,285.81,63,SUP018,4

@@ -1,0 +1,977 @@
+invoice_no,invoice_date,branch,customer_id,total_aed,business_days_to_issue,reasons
+INV-10014,2025-06-02,Sharjah - Industrial Area,C0235,14886.15,0,TRN not 15 digits
+INV-10018,2025-06-02,Dubai - Al Quoz,C0220,7916.83,0,TRN not 15 digits
+INV-10026,2025-06-03,Dubai - Al Quoz,C0210,23480.38,0,TRN not 15 digits
+INV-10028,2025-06-03,Sharjah - Industrial Area,C0108,5300.650000000001,0,Missing mandatory field (buyer TRN)
+INV-10034,2025-06-03,Sharjah - Industrial Area,C0069,17759.059999999998,0,TRN not 15 digits
+INV-10050,2025-06-04,Dubai - Al Quoz,C0120,5452.6,0,Missing mandatory field (buyer TRN)
+INV-10053,2025-06-04,Dubai - Al Quoz,C0220,8798.289999999999,0,VAT not 5% of net
+INV-10057,2025-07-08,Dubai - Al Quoz,C0106,8991.2,20,Issued > 14 business days after delivery
+INV-10059,2025-06-09,Ajman,C0024,6671.2,0,Missing mandatory field (buyer TRN)
+INV-10060,2025-06-09,Sharjah - Industrial Area,C0291,6054.19,0,TRN not 15 digits
+INV-10061,2025-06-09,Sharjah - Industrial Area,C0097,945.5,0,TRN not 15 digits
+INV-10063,2025-06-09,Dubai - Al Quoz,C0055,6914.92,0,Missing mandatory field (buyer TRN)
+INV-10081,2025-06-10,Sharjah - Industrial Area,C0007,1497.87,0,Missing mandatory field (buyer TRN)
+INV-10083,2025-06-10,Dubai - Al Quoz,C0106,26984.559999999998,0,Missing mandatory field (buyer TRN)
+INV-10089,2025-06-10,Dubai - Al Quoz,C0220,14055.72,0,Missing mandatory field (buyer TRN)
+INV-10091,2025-06-10,Sharjah - Industrial Area,C0229,9160.75,0,TRN not 15 digits
+INV-10094,2025-07-07,Ajman,C0049,66567.2,18,Issued > 14 business days after delivery
+INV-10100,2025-06-11,Sharjah - Industrial Area,C0159,30802.08,0,VAT not 5% of net
+INV-10106,2025-07-08,Sharjah - Industrial Area,C0236,5708.12,18,Issued > 14 business days after delivery
+INV-10110,2025-06-11,Sharjah - Industrial Area,C0268,2693.63,0,Missing mandatory field (buyer TRN)
+INV-10113,2025-07-19,Dubai - Al Quoz,C0065,1589.49,27,Issued > 14 business days after delivery
+INV-10119,2025-06-11,Ajman,C0024,9823.23,0,TRN not 15 digits
+INV-10133,2025-06-12,Sharjah - Industrial Area,C0069,1829.06,0,VAT not 5% of net
+INV-10134,2025-06-12,Ajman,C0123,4934.75,0,VAT not 5% of net
+INV-10136,2025-06-13,Dubai - Al Quoz,C0120,15374.23,0,Missing mandatory field (buyer TRN)
+INV-10153,2025-06-14,Sharjah - Industrial Area,C0159,9632.71,0,TRN not 15 digits
+INV-10157,2025-06-14,Sharjah - Industrial Area,C0127,95100.56,0,Missing mandatory field (buyer TRN)
+INV-10164,2025-06-16,Sharjah - Industrial Area,C0058,11668.27,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-10170,2025-06-16,Dubai - Al Quoz,C0124,13286.4,0,Missing mandatory field (buyer TRN)
+INV-10207,2025-06-18,Sharjah - Industrial Area,C0038,33272.75,0,TRN not 15 digits
+INV-10214,2025-07-30,Dubai - Al Quoz,C0220,31129.97,28,Issued > 14 business days after delivery
+INV-10225,2025-06-19,Sharjah - Industrial Area,C0180,2193.04,0,VAT not 5% of net
+INV-10231,2025-06-20,Sharjah - Industrial Area,C0290,25442.86,0,TRN not 15 digits
+INV-10239,2025-08-01,Sharjah - Industrial Area,C0245,4396.969999999999,29,Issued > 14 business days after delivery
+INV-10240,2025-06-20,Dubai - Al Quoz,C0126,6023.1900000000005,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-10242,2025-06-20,Sharjah - Industrial Area,C0223,1411.64,0,TRN not 15 digits
+INV-10248,2025-06-21,Ajman,C0010,17009.11,0,Missing mandatory field (buyer TRN)
+INV-10250,2025-06-21,Dubai - Al Quoz,C0227,10994.3,0,VAT not 5% of net
+INV-10274,2025-06-24,Sharjah - Industrial Area,C0005,3521.6899999999996,0,TRN not 15 digits
+INV-10279,2025-06-24,Sharjah - Industrial Area,C0056,12132.189999999999,0,TRN not 15 digits
+INV-10283,2025-06-24,Dubai - Al Quoz,C0106,56659.65,0,Missing mandatory field (buyer TRN)
+INV-10289,2025-06-25,Dubai - Al Quoz,C0220,14315.89,0,Missing mandatory field (buyer TRN)
+INV-10290,2025-06-25,Dubai - Al Quoz,C0106,14579.67,0,Missing mandatory field (buyer TRN)
+INV-10293,2025-06-25,Sharjah - Industrial Area,C0070,26060.629999999997,0,Missing mandatory field (buyer TRN)
+INV-10310,2025-06-27,Sharjah - Industrial Area,C0197,35031.05,0,Missing mandatory field (buyer TRN)
+INV-10315,2025-06-27,Dubai - Al Quoz,C0262,14922.08,0,Missing mandatory field (buyer TRN)
+INV-10340,2025-08-01,Sharjah - Industrial Area,C0170,2446.3,23,Issued > 14 business days after delivery
+INV-10358,2025-07-03,Sharjah - Industrial Area,C0069,7314.99,0,Missing mandatory field (buyer TRN)
+INV-10359,2025-07-03,Dubai - Al Quoz,C0025,8832.66,0,Missing mandatory field (buyer TRN)
+INV-10360,2025-07-03,Sharjah - Industrial Area,C0235,8635.46,0,VAT not 5% of net
+INV-10371,2025-07-04,Sharjah - Industrial Area,C0270,759.77,0,VAT not 5% of net
+INV-10374,2025-07-04,Sharjah - Industrial Area,C0191,15169.34,0,Missing mandatory field (buyer TRN)
+INV-10377,2025-07-04,Sharjah - Industrial Area,C0180,3443.4700000000003,0,Missing mandatory field (buyer TRN)
+INV-10378,2025-07-04,Dubai - Al Quoz,C0106,5646.799999999999,0,TRN not 15 digits
+INV-10379,2025-07-04,Dubai - Al Quoz,C0163,13644.27,0,VAT not 5% of net
+INV-10382,2025-08-10,Sharjah - Industrial Area,C0071,2052.02,26,Issued > 14 business days after delivery
+INV-10394,2025-07-05,Dubai - Al Quoz,C0111,1215.68,0,VAT not 5% of net
+INV-10396,2025-07-05,Sharjah - Industrial Area,C0127,17057.75,0,TRN not 15 digits
+INV-10400,2025-07-07,Ajman,C0027,8877.9,0,Missing mandatory field (buyer TRN)
+INV-10403,2025-07-07,Dubai - Al Quoz,C0126,51644.79,0,VAT not 5% of net
+INV-10407,2025-07-07,Ajman,C0049,40530.08,0,TRN not 15 digits
+INV-10408,2025-07-07,Sharjah - Industrial Area,C0173,16999.34,0,TRN not 15 digits
+INV-10415,2025-07-08,Ajman,C0157,8536.16,0,VAT not 5% of net
+INV-10429,2025-07-09,Sharjah - Industrial Area,C0290,31486.89,0,VAT not 5% of net
+INV-10435,2025-07-09,Dubai - Al Quoz,C0171,39760.59,0,Missing mandatory field (buyer TRN)
+INV-10441,2025-07-09,Sharjah - Industrial Area,C0159,70441.42,0,Missing mandatory field (buyer TRN)
+INV-10449,2025-08-15,Sharjah - Industrial Area,C0122,2729.45,26,Issued > 14 business days after delivery
+INV-10465,2025-07-12,Sharjah - Industrial Area,C0191,3853.99,0,TRN not 15 digits
+INV-10470,2025-07-14,Sharjah - Industrial Area,C0298,3490.02,0,Missing mandatory field (buyer TRN)
+INV-10480,2025-08-11,Sharjah - Industrial Area,C0149,26929.27,19,Issued > 14 business days after delivery
+INV-10483,2025-07-15,Sharjah - Industrial Area,C0236,6722.55,0,VAT not 5% of net
+INV-10485,2025-08-23,Sharjah - Industrial Area,C0191,24309.329999999998,29,Issued > 14 business days after delivery
+INV-10516,2025-08-28,Sharjah - Industrial Area,C0218,8031.82,30,Issued > 14 business days after delivery
+INV-10527,2025-07-18,Sharjah - Industrial Area,C0058,5883.15,0,Missing mandatory field (buyer TRN)
+INV-10528,2025-07-18,Sharjah - Industrial Area,C0278,2292.43,0,Missing mandatory field (buyer TRN)
+INV-10535,2025-07-19,Sharjah - Industrial Area,C0150,8772.74,0,Missing mandatory field (buyer TRN)
+INV-10551,2025-07-22,Sharjah - Industrial Area,C0030,12943.880000000001,0,VAT not 5% of net
+INV-10552,2025-07-22,Sharjah - Industrial Area,C0099,13480.169999999998,0,TRN not 15 digits
+INV-10558,2025-07-22,Dubai - Al Quoz,C0063,16241.900000000001,0,Missing mandatory field (buyer TRN)
+INV-10562,2025-07-22,Dubai - Al Quoz,C0053,7829.360000000001,0,TRN not 15 digits
+INV-10570,2025-07-23,Sharjah - Industrial Area,C0188,6189.0199999999995,0,VAT not 5% of net
+INV-10581,2025-07-23,Sharjah - Industrial Area,C0118,22205.59,0,Missing mandatory field (buyer TRN)
+INV-10588,2025-07-24,Sharjah - Industrial Area,C0079,7244.0,0,Missing mandatory field (buyer TRN)
+INV-10590,2025-08-26,Dubai - Al Quoz,C0066,4596.74,23,Issued > 14 business days after delivery
+INV-10591,2025-07-24,Sharjah - Industrial Area,C0167,19269.98,0,Missing mandatory field (buyer TRN)
+INV-10595,2025-07-25,Dubai - Al Quoz,C0195,13080.959999999997,0,Missing mandatory field (buyer TRN)
+INV-10597,2025-07-25,Dubai - Al Quoz,C0220,25011.09,0,Missing mandatory field (buyer TRN)
+INV-10614,2025-07-28,Sharjah - Industrial Area,C0099,9578.28,0,Missing mandatory field (buyer TRN)
+INV-10620,2025-07-29,Dubai - Al Quoz,C0144,339.39,0,VAT not 5% of net
+INV-10621,2025-07-29,Ajman,C0178,700.26,0,VAT not 5% of net
+INV-10634,2025-07-30,Ajman,C0010,7831.59,0,Missing mandatory field (buyer TRN)
+INV-10637,2025-09-11,Sharjah - Industrial Area,C0057,3098.03,30,Issued > 14 business days after delivery
+INV-10649,2025-07-31,Dubai - Al Quoz,C0116,10419.16,0,VAT not 5% of net
+INV-10655,2025-07-31,Dubai - Al Quoz,C0227,15784.240000000002,0,TRN not 15 digits
+INV-10657,2025-08-01,Dubai - Al Quoz,C0106,10915.15,0,TRN not 15 digits
+INV-10678,2025-08-04,Dubai - Al Quoz,C0025,10319.74,0,Missing mandatory field (buyer TRN)
+INV-10679,2025-08-04,Dubai - Al Quoz,C0220,22641.75,0,Missing mandatory field (buyer TRN)
+INV-10681,2025-08-04,Sharjah - Industrial Area,C0091,28277.78,0,VAT not 5% of net
+INV-10688,2025-08-05,Ajman,C0237,2293.8500000000004,0,TRN not 15 digits
+INV-10698,2025-09-11,Sharjah - Industrial Area,C0281,13496.51,26,VAT not 5% of net; Issued > 14 business days after delivery
+INV-10702,2025-08-06,Sharjah - Industrial Area,C0099,6927.32,0,VAT not 5% of net
+INV-10704,2025-08-06,Dubai - Al Quoz,C0193,26419.86,0,VAT not 5% of net
+INV-10708,2025-08-06,Dubai - Al Quoz,C0126,15294.75,0,Missing mandatory field (buyer TRN)
+INV-10711,2025-08-07,Dubai - Al Quoz,C0175,7300.04,0,Missing mandatory field (buyer TRN)
+INV-10712,2025-08-07,Sharjah - Industrial Area,C0236,5045.63,0,Missing mandatory field (buyer TRN)
+INV-10717,2025-09-04,Dubai - Al Quoz,C0217,6846.43,19,Issued > 14 business days after delivery
+INV-10729,2025-08-08,Dubai - Al Quoz,C0126,29577.18,0,Missing mandatory field (buyer TRN)
+INV-10734,2025-09-12,Sharjah - Industrial Area,C0026,850.92,23,Issued > 14 business days after delivery
+INV-10737,2025-08-09,Ajman,C0257,5069.27,0,Missing mandatory field (buyer TRN)
+INV-10748,2025-08-11,Sharjah - Industrial Area,C0069,4991.21,0,VAT not 5% of net
+INV-10752,2025-08-11,Dubai - Al Quoz,C0277,12894.73,0,TRN not 15 digits
+INV-10757,2025-08-12,Ajman,C0172,25016.879999999997,0,VAT not 5% of net
+INV-10758,2025-08-12,Dubai - Al Quoz,C0217,13919.470000000001,0,Missing mandatory field (buyer TRN)
+INV-10770,2025-08-13,Dubai - Al Quoz,C0055,5696.1900000000005,0,Missing mandatory field (buyer TRN)
+INV-10774,2025-09-19,Ajman,C0172,6687.33,25,Issued > 14 business days after delivery
+INV-10780,2025-09-14,Sharjah - Industrial Area,C0038,55896.11,21,Issued > 14 business days after delivery
+INV-10783,2025-08-14,Ajman,C0128,1974.33,0,TRN not 15 digits
+INV-10786,2025-08-15,Sharjah - Industrial Area,C0057,17375.28,0,Missing mandatory field (buyer TRN)
+INV-10791,2025-08-15,Dubai - Al Quoz,C0014,25863.11,0,VAT not 5% of net
+INV-10797,2025-08-15,Dubai - Al Quoz,C0055,11778.039999999999,0,Missing mandatory field (buyer TRN)
+INV-10798,2025-08-15,Sharjah - Industrial Area,C0231,1169.86,0,Missing mandatory field (buyer TRN)
+INV-10801,2025-08-16,Ajman,C0158,5348.12,0,Missing mandatory field (buyer TRN)
+INV-10808,2025-08-16,Sharjah - Industrial Area,C0058,20936.27,0,Missing mandatory field (buyer TRN)
+INV-10830,2025-09-21,Dubai - Al Quoz,C0217,17331.920000000002,23,VAT not 5% of net; Issued > 14 business days after delivery
+INV-10833,2025-08-19,Dubai - Al Quoz,C0262,10926.48,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-10834,2025-08-20,Sharjah - Industrial Area,C0231,31089.9,0,VAT not 5% of net
+INV-10835,2025-08-20,Ajman,C0140,7070.42,0,VAT not 5% of net
+INV-10854,2025-08-21,Sharjah - Industrial Area,C0235,74354.52,0,TRN not 15 digits
+INV-10857,2025-08-21,Sharjah - Industrial Area,C0242,25672.59,0,Missing mandatory field (buyer TRN)
+INV-10861,2025-08-21,Dubai - Al Quoz,C0147,24371.3,0,Missing mandatory field (buyer TRN)
+INV-10866,2025-09-23,Ajman,C0049,80734.4,21,Issued > 14 business days after delivery
+INV-10876,2025-09-24,Sharjah - Industrial Area,C0159,17657.56,22,Issued > 14 business days after delivery
+INV-10882,2025-08-23,Dubai - Al Quoz,C0028,15782.640000000001,0,TRN not 15 digits; VAT not 5% of net
+INV-10885,2025-09-20,Dubai - Al Quoz,C0063,3907.66,19,Issued > 14 business days after delivery
+INV-10887,2025-08-25,Ajman,C0271,9684.13,0,Missing mandatory field (buyer TRN)
+INV-10893,2025-08-25,Sharjah - Industrial Area,C0191,41242.56999999999,0,VAT not 5% of net
+INV-10900,2025-08-26,Dubai - Al Quoz,C0025,30511.61,0,Missing mandatory field (buyer TRN)
+INV-10915,2025-08-27,Ajman,C0128,14690.41,0,Missing mandatory field (buyer TRN)
+INV-10926,2025-08-27,Dubai - Al Quoz,C0144,20338.600000000002,0,Missing mandatory field (buyer TRN)
+INV-10929,2025-08-27,Sharjah - Industrial Area,C0252,9122.869999999999,0,VAT not 5% of net
+INV-10938,2025-08-28,Sharjah - Industrial Area,C0040,13939.689999999999,0,Missing mandatory field (buyer TRN)
+INV-10951,2025-08-29,Ajman,C0269,30308.0,0,TRN not 15 digits
+INV-10970,2025-09-01,Ajman,C0237,21479.69,0,VAT not 5% of net
+INV-10972,2025-10-04,Sharjah - Industrial Area,C0161,31591.9,24,Issued > 14 business days after delivery
+INV-10978,2025-09-01,Sharjah - Industrial Area,C0288,34410.03,0,TRN not 15 digits
+INV-10979,2025-09-02,Sharjah - Industrial Area,C0222,23983.3,0,VAT not 5% of net
+INV-10994,2025-10-12,Dubai - Al Quoz,C0119,52892.82,27,Issued > 14 business days after delivery
+INV-10996,2025-09-03,Sharjah - Industrial Area,C0197,37820.83,0,TRN not 15 digits
+INV-11000,2025-10-14,Ajman,C0107,36293.14,28,Issued > 14 business days after delivery
+INV-11002,2025-09-03,Ajman,C0237,21631.47,0,VAT not 5% of net
+INV-11006,2025-09-03,Dubai - Al Quoz,C0187,29793.98,0,Missing mandatory field (buyer TRN)
+INV-11010,2025-10-15,Sharjah - Industrial Area,C0105,25679.72,28,Issued > 14 business days after delivery
+INV-11012,2025-10-17,Sharjah - Industrial Area,C0026,3313.4300000000003,30,Issued > 14 business days after delivery
+INV-11014,2025-10-14,Sharjah - Industrial Area,C0070,10358.029999999999,27,Issued > 14 business days after delivery
+INV-11019,2025-09-05,Ajman,C0123,8229.76,0,Missing mandatory field (buyer TRN)
+INV-11028,2025-09-06,Sharjah - Industrial Area,C0161,4561.9,0,Missing mandatory field (buyer TRN)
+INV-11029,2025-09-06,Dubai - Al Quoz,C0220,6378.0599999999995,0,Missing mandatory field (buyer TRN)
+INV-11033,2025-09-06,Dubai - Al Quoz,C0220,8954.0,0,Missing mandatory field (buyer TRN)
+INV-11037,2025-09-08,Dubai - Al Quoz,C0018,12285.52,0,VAT not 5% of net
+INV-11040,2025-09-08,Sharjah - Industrial Area,C0056,30796.13,0,Missing mandatory field (buyer TRN)
+INV-11041,2025-09-08,Ajman,C0003,26308.329999999998,0,Missing mandatory field (buyer TRN)
+INV-11046,2025-09-09,Sharjah - Industrial Area,C0181,2514.2200000000003,0,VAT not 5% of net
+INV-11052,2025-09-09,Sharjah - Industrial Area,C0007,15147.34,0,VAT not 5% of net
+INV-11055,2025-09-09,Ajman,C0264,12469.0,0,Missing mandatory field (buyer TRN)
+INV-11073,2025-09-10,Sharjah - Industrial Area,C0290,3021.21,0,TRN not 15 digits
+INV-11078,2025-09-10,Sharjah - Industrial Area,C0122,11125.97,0,Missing mandatory field (buyer TRN)
+INV-11089,2025-09-11,Sharjah - Industrial Area,C0085,8320.76,0,Missing mandatory field (buyer TRN)
+INV-11090,2025-09-11,Sharjah - Industrial Area,C0230,9861.9,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-11100,2025-09-12,Sharjah - Industrial Area,C0074,9069.59,0,Missing mandatory field (buyer TRN)
+INV-11104,2025-09-12,Dubai - Al Quoz,C0106,2545.26,0,TRN not 15 digits
+INV-11109,2025-09-12,Ajman,C0264,16338.7,0,Missing mandatory field (buyer TRN)
+INV-11113,2025-09-12,Sharjah - Industrial Area,C0153,21457.489999999998,0,VAT not 5% of net
+INV-11121,2025-10-16,Sharjah - Industrial Area,C0011,7574.86,23,Issued > 14 business days after delivery
+INV-11126,2025-09-15,Dubai - Al Quoz,C0192,7106.67,0,TRN not 15 digits
+INV-11130,2025-10-25,Sharjah - Industrial Area,C0004,14483.32,30,Issued > 14 business days after delivery
+INV-11134,2025-09-15,Ajman,C0010,60121.43000000001,0,VAT not 5% of net
+INV-11140,2025-10-12,Ajman,C0158,1322.03,19,Issued > 14 business days after delivery
+INV-11151,2025-09-16,Dubai - Al Quoz,C0258,12412.65,0,TRN not 15 digits
+INV-11154,2025-09-17,Sharjah - Industrial Area,C0026,19464.14,0,VAT not 5% of net
+INV-11157,2025-09-17,Sharjah - Industrial Area,C0236,20506.33,0,Missing mandatory field (buyer TRN)
+INV-11160,2025-09-17,Sharjah - Industrial Area,C0150,9830.58,0,TRN not 15 digits
+INV-11170,2025-09-18,Dubai - Al Quoz,C0299,22340.62,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-11171,2025-09-18,Sharjah - Industrial Area,C0170,1022.5,0,TRN not 15 digits
+INV-11174,2025-09-18,Sharjah - Industrial Area,C0159,25432.989999999998,0,Missing mandatory field (buyer TRN)
+INV-11175,2025-09-18,Sharjah - Industrial Area,C0088,27522.21,0,Missing mandatory field (buyer TRN)
+INV-11192,2025-09-19,Sharjah - Industrial Area,C0268,16598.42,0,Missing mandatory field (buyer TRN)
+INV-11199,2025-09-20,Sharjah - Industrial Area,C0218,37477.64,0,TRN not 15 digits
+INV-11202,2025-09-22,Sharjah - Industrial Area,C0082,12210.79,0,TRN not 15 digits
+INV-11214,2025-09-23,Dubai - Al Quoz,C0220,23780.2,0,TRN not 15 digits
+INV-11220,2025-09-23,Ajman,C0158,11565.26,0,Missing mandatory field (buyer TRN)
+INV-11221,2025-09-23,Dubai - Al Quoz,C0277,3706.73,0,Missing mandatory field (buyer TRN)
+INV-11222,2025-09-23,Ajman,C0251,11715.05,0,Missing mandatory field (buyer TRN)
+INV-11229,2025-09-23,Ajman,C0123,6819.7699999999995,0,VAT not 5% of net
+INV-11231,2025-09-23,Sharjah - Industrial Area,C0236,36932.92,0,VAT not 5% of net
+INV-11232,2025-09-24,Sharjah - Industrial Area,C0057,18631.95,0,TRN not 15 digits
+INV-11240,2025-09-24,Sharjah - Industrial Area,C0069,7206.08,0,VAT not 5% of net
+INV-11249,2025-09-24,Ajman,C0172,24461.78,0,VAT not 5% of net
+INV-11252,2025-09-24,Dubai - Al Quoz,C0277,6807.12,0,VAT not 5% of net
+INV-11255,2025-09-24,Sharjah - Industrial Area,C0160,11678.76,0,VAT not 5% of net
+INV-11270,2025-09-25,Sharjah - Industrial Area,C0159,20616.93,0,Missing mandatory field (buyer TRN)
+INV-11283,2025-09-26,Sharjah - Industrial Area,C0122,130354.00000000001,0,VAT not 5% of net
+INV-11287,2025-11-06,Sharjah - Industrial Area,C0040,8251.98,29,Issued > 14 business days after delivery
+INV-11304,2025-09-29,Sharjah - Industrial Area,C0223,15522.32,0,Missing mandatory field (buyer TRN)
+INV-11306,2025-09-29,Sharjah - Industrial Area,C0052,6525.44,0,Missing mandatory field (buyer TRN)
+INV-11313,2025-09-29,Ajman,C0110,3592.64,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-11315,2025-09-29,Dubai - Al Quoz,C0120,21714.3,0,VAT not 5% of net
+INV-11320,2025-09-30,Dubai - Al Quoz,C0136,7979.280000000001,0,Missing mandatory field (buyer TRN)
+INV-11323,2025-09-30,Dubai - Al Quoz,C0192,15405.310000000001,0,TRN not 15 digits
+INV-11325,2025-09-30,Sharjah - Industrial Area,C0006,11802.070000000002,0,Missing mandatory field (buyer TRN)
+INV-11331,2025-09-30,Dubai - Al Quoz,C0217,2710.02,0,Missing mandatory field (buyer TRN)
+INV-11336,2025-11-02,Sharjah - Industrial Area,C0105,13371.66,24,Issued > 14 business days after delivery
+INV-11348,2025-10-01,Ajman,C0146,8273.23,0,TRN not 15 digits
+INV-11351,2025-10-01,Sharjah - Industrial Area,C0091,14079.87,0,Missing mandatory field (buyer TRN)
+INV-11354,2025-10-28,Sharjah - Industrial Area,C0236,9449.2,19,Issued > 14 business days after delivery
+INV-11359,2025-10-01,Dubai - Al Quoz,C0193,22886.879999999997,0,Missing mandatory field (buyer TRN)
+INV-11360,2025-10-02,Dubai - Al Quoz,C0147,2290.05,0,TRN not 15 digits
+INV-11361,2025-10-02,Ajman,C0029,9710.31,0,Missing mandatory field (buyer TRN)
+INV-11366,2025-10-02,Dubai - Al Quoz,C0106,5247.46,0,VAT not 5% of net
+INV-11373,2025-10-02,Sharjah - Industrial Area,C0085,18067.42,0,Missing mandatory field (buyer TRN)
+INV-11380,2025-10-02,Ajman,C0076,49771.29,0,VAT not 5% of net
+INV-11389,2025-10-03,Ajman,C0241,7983.639999999999,0,Missing mandatory field (buyer TRN)
+INV-11398,2025-10-03,Sharjah - Industrial Area,C0208,9257.23,0,TRN not 15 digits
+INV-11409,2025-10-04,Ajman,C0172,17165.53,0,VAT not 5% of net
+INV-11411,2025-10-04,Sharjah - Industrial Area,C0197,10357.57,0,VAT not 5% of net
+INV-11421,2025-11-01,Ajman,C0234,17488.440000000002,20,Issued > 14 business days after delivery
+INV-11426,2025-11-07,Sharjah - Industrial Area,C0125,5978.3099999999995,24,Issued > 14 business days after delivery
+INV-11431,2025-10-07,Sharjah - Industrial Area,C0009,1434.6,0,TRN not 15 digits
+INV-11433,2025-10-07,Sharjah - Industrial Area,C0099,2671.17,0,Missing mandatory field (buyer TRN)
+INV-11436,2025-11-08,Ajman,C0158,1384.52,24,Issued > 14 business days after delivery
+INV-11438,2025-10-07,Sharjah - Industrial Area,C0223,9818.67,0,Missing mandatory field (buyer TRN)
+INV-11452,2025-10-08,Dubai - Al Quoz,C0282,8547.67,0,VAT not 5% of net
+INV-11455,2025-10-08,Dubai - Al Quoz,C0126,3297.51,0,VAT not 5% of net
+INV-11458,2025-10-08,Dubai - Al Quoz,C0106,16338.5,0,VAT not 5% of net
+INV-11470,2025-10-09,Sharjah - Industrial Area,C0188,14797.490000000002,0,TRN not 15 digits
+INV-11472,2025-10-09,Dubai - Al Quoz,C0163,12294.07,0,Missing mandatory field (buyer TRN)
+INV-11479,2025-10-09,Dubai - Al Quoz,C0220,10796.0,0,TRN not 15 digits
+INV-11482,2025-10-09,Sharjah - Industrial Area,C0230,18166.09,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-11491,2025-11-15,Sharjah - Industrial Area,C0074,3921.2200000000003,27,Issued > 14 business days after delivery
+INV-11492,2025-10-10,Dubai - Al Quoz,C0195,19754.379999999997,0,VAT not 5% of net
+INV-11506,2025-11-05,Dubai - Al Quoz,C0022,11274.86,18,VAT not 5% of net; Issued > 14 business days after delivery
+INV-11531,2025-10-13,Dubai - Al Quoz,C0220,12991.85,0,Missing mandatory field (buyer TRN)
+INV-11532,2025-10-13,Dubai - Al Quoz,C0253,16721.35,0,Missing mandatory field (buyer TRN)
+INV-11540,2025-10-13,Sharjah - Industrial Area,C0230,19318.03,0,Missing mandatory field (buyer TRN)
+INV-11544,2025-10-13,Dubai - Al Quoz,C0171,7474.24,0,Missing mandatory field (buyer TRN)
+INV-11549,2025-10-13,Dubai - Al Quoz,C0106,15137.74,0,VAT not 5% of net
+INV-11550,2025-10-13,Sharjah - Industrial Area,C0168,54831.22,0,Missing mandatory field (buyer TRN)
+INV-11552,2025-10-14,Ajman,C0050,11848.77,0,Missing mandatory field (buyer TRN)
+INV-11562,2025-10-14,Sharjah - Industrial Area,C0168,12420.869999999999,0,VAT not 5% of net
+INV-11565,2025-10-14,Dubai - Al Quoz,C0063,12673.26,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-11576,2025-11-15,Sharjah - Industrial Area,C0099,6071.46,23,Missing mandatory field (buyer TRN); Issued > 14 business days after delivery
+INV-11581,2025-10-15,Ajman,C0094,1404.95,0,Missing mandatory field (buyer TRN)
+INV-11583,2025-10-15,Dubai - Al Quoz,C0106,5162.92,0,Missing mandatory field (buyer TRN)
+INV-11606,2025-11-20,Sharjah - Industrial Area,C0074,7235.13,25,VAT not 5% of net; Issued > 14 business days after delivery
+INV-11610,2025-11-13,Sharjah - Industrial Area,C0185,1200.0,19,Issued > 14 business days after delivery
+INV-11627,2025-10-20,Ajman,C0157,4040.09,0,TRN not 15 digits
+INV-11630,2025-10-20,Sharjah - Industrial Area,C0273,10672.5,0,TRN not 15 digits
+INV-11633,2025-10-20,Dubai - Al Quoz,C0147,30461.179999999997,0,TRN not 15 digits
+INV-11645,2025-10-21,Dubai - Al Quoz,C0041,7415.42,0,TRN not 15 digits
+INV-11647,2025-10-21,Ajman,C0110,2794.08,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-11655,2025-10-21,Ajman,C0294,10453.33,0,Missing mandatory field (buyer TRN)
+INV-11658,2025-10-21,Sharjah - Industrial Area,C0235,24147.950000000004,0,Missing mandatory field (buyer TRN)
+INV-11663,2025-12-03,Ajman,C0297,1575.42,28,Issued > 14 business days after delivery
+INV-11664,2025-10-22,Sharjah - Industrial Area,C0117,6477.299999999999,0,TRN not 15 digits
+INV-11684,2025-11-25,Dubai - Al Quoz,C0106,43818.869999999995,23,Issued > 14 business days after delivery
+INV-11690,2025-10-23,Ajman,C0237,25574.36,0,VAT not 5% of net
+INV-11694,2025-10-23,Dubai - Al Quoz,C0129,5101.87,0,Missing mandatory field (buyer TRN)
+INV-11696,2025-10-23,Dubai - Al Quoz,C0210,562.85,0,Missing mandatory field (buyer TRN)
+INV-11714,2025-10-24,Sharjah - Industrial Area,C0092,8412.52,0,Missing mandatory field (buyer TRN)
+INV-11723,2025-10-25,Ajman,C0237,5702.84,0,Missing mandatory field (buyer TRN)
+INV-11724,2025-10-27,Sharjah - Industrial Area,C0105,7037.6,0,Missing mandatory field (buyer TRN)
+INV-11725,2025-10-27,Ajman,C0027,33859.149999999994,0,TRN not 15 digits
+INV-11731,2025-10-27,Sharjah - Industrial Area,C0040,37194.759999999995,0,TRN not 15 digits
+INV-11736,2025-10-27,Dubai - Al Quoz,C0299,23952.379999999997,0,Missing mandatory field (buyer TRN)
+INV-11737,2025-11-28,Sharjah - Industrial Area,C0099,20670.190000000002,24,Issued > 14 business days after delivery
+INV-11741,2025-10-28,Dubai - Al Quoz,C0106,34372.590000000004,0,TRN not 15 digits
+INV-11779,2025-10-29,Dubai - Al Quoz,C0014,23209.64,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-11780,2025-10-30,Dubai - Al Quoz,C0089,12409.990000000002,0,Missing mandatory field (buyer TRN)
+INV-11816,2025-10-31,Sharjah - Industrial Area,C0069,26084.64,0,TRN not 15 digits
+INV-11831,2025-11-03,Ajman,C0158,17430.2,0,VAT not 5% of net
+INV-11835,2025-11-03,Sharjah - Industrial Area,C0090,31092.899999999998,0,Missing mandatory field (buyer TRN)
+INV-11849,2025-12-14,Ajman,C0264,30246.100000000002,26,Issued > 14 business days after delivery
+INV-11862,2025-11-05,Sharjah - Industrial Area,C0044,15569.68,0,Missing mandatory field (buyer TRN)
+INV-11864,2025-11-05,Sharjah - Industrial Area,C0016,27403.01,0,Missing mandatory field (buyer TRN)
+INV-11865,2025-11-05,Dubai - Al Quoz,C0217,49948.25,0,Missing mandatory field (buyer TRN)
+INV-11867,2025-12-04,Dubai - Al Quoz,C0106,1637.38,18,VAT not 5% of net; Issued > 14 business days after delivery
+INV-11868,2025-11-05,Dubai - Al Quoz,C0220,10474.05,0,Missing mandatory field (buyer TRN)
+INV-11880,2025-11-06,Sharjah - Industrial Area,C0045,13476.3,0,Missing mandatory field (buyer TRN)
+INV-11887,2025-11-06,Dubai - Al Quoz,C0073,6442.43,0,TRN not 15 digits
+INV-11892,2025-11-07,Ajman,C0241,18696.29,0,VAT not 5% of net
+INV-11902,2025-11-07,Dubai - Al Quoz,C0073,8495.699999999999,0,Missing mandatory field (buyer TRN)
+INV-11911,2025-12-10,Ajman,C0134,28743.82,19,Issued > 14 business days after delivery
+INV-11916,2025-11-08,Dubai - Al Quoz,C0217,56290.63,0,Missing mandatory field (buyer TRN)
+INV-11934,2025-11-10,Dubai - Al Quoz,C0106,12777.47,0,Missing mandatory field (buyer TRN)
+INV-11939,2025-11-11,Sharjah - Industrial Area,C0057,7355.26,0,TRN not 15 digits
+INV-11942,2025-11-11,Ajman,C0158,6878.15,0,Missing mandatory field (buyer TRN)
+INV-11950,2025-11-11,Sharjah - Industrial Area,C0155,10223.710000000001,0,VAT not 5% of net
+INV-11960,2025-11-12,Sharjah - Industrial Area,C0154,8405.87,0,TRN not 15 digits
+INV-11971,2025-11-12,Dubai - Al Quoz,C0144,53933.060000000005,0,VAT not 5% of net
+INV-11973,2025-11-12,Sharjah - Industrial Area,C0004,3125.85,0,Missing mandatory field (buyer TRN)
+INV-11974,2025-12-14,Sharjah - Industrial Area,C0290,16809.91,19,Issued > 14 business days after delivery
+INV-11978,2025-11-13,Sharjah - Industrial Area,C0047,22784.46,0,Missing mandatory field (buyer TRN)
+INV-11981,2025-11-13,Ajman,C0078,21345.04,0,Missing mandatory field (buyer TRN)
+INV-11986,2025-11-13,Sharjah - Industrial Area,C0045,8881.13,0,VAT not 5% of net
+INV-11987,2025-11-14,Sharjah - Industrial Area,C0231,43901.67,0,Missing mandatory field (buyer TRN)
+INV-11988,2025-11-14,Dubai - Al Quoz,C0219,15599.39,0,Missing mandatory field (buyer TRN)
+INV-12002,2025-11-14,Dubai - Al Quoz,C0220,8391.869999999999,0,Missing mandatory field (buyer TRN)
+INV-12004,2025-11-14,Ajman,C0046,4524.22,0,VAT not 5% of net
+INV-12019,2025-11-17,Dubai - Al Quoz,C0031,34477.76,0,Missing mandatory field (buyer TRN)
+INV-12021,2025-11-17,Sharjah - Industrial Area,C0057,617.65,0,Missing mandatory field (buyer TRN)
+INV-12025,2025-11-17,Sharjah - Industrial Area,C0212,97892.93,0,Missing mandatory field (buyer TRN)
+INV-12034,2025-11-17,Dubai - Al Quoz,C0277,2893.4300000000003,0,VAT not 5% of net
+INV-12039,2025-11-18,Dubai - Al Quoz,C0086,5439.09,0,TRN not 15 digits
+INV-12051,2025-11-19,Dubai - Al Quoz,C0018,9284.26,0,Missing mandatory field (buyer TRN)
+INV-12057,2025-11-19,Sharjah - Industrial Area,C0150,3656.46,0,TRN not 15 digits
+INV-12064,2025-11-19,Ajman,C0237,9439.779999999999,0,VAT not 5% of net
+INV-12068,2025-11-19,Ajman,C0203,8645.6,0,TRN not 15 digits
+INV-12075,2025-11-20,Ajman,C0178,34962.93,0,TRN not 15 digits
+INV-12076,2026-01-02,Dubai - Al Quoz,C0233,3120.9399999999996,27,Issued > 14 business days after delivery
+INV-12082,2025-11-20,Sharjah - Industrial Area,C0045,34580.6,0,Missing mandatory field (buyer TRN)
+INV-12093,2025-11-21,Ajman,C0261,9663.08,0,Missing mandatory field (buyer TRN)
+INV-12124,2025-11-24,Ajman,C0094,15505.369999999999,0,VAT not 5% of net
+INV-12128,2025-11-24,Dubai - Al Quoz,C0124,34657.22,0,Missing mandatory field (buyer TRN)
+INV-12131,2025-12-27,Sharjah - Industrial Area,C0069,7680.51,22,Issued > 14 business days after delivery
+INV-12136,2025-11-24,Dubai - Al Quoz,C0193,15661.71,0,Missing mandatory field (buyer TRN)
+INV-12143,2025-11-25,Sharjah - Industrial Area,C0281,11215.1,0,VAT not 5% of net
+INV-12150,2025-11-25,Ajman,C0046,14165.39,0,TRN not 15 digits
+INV-12165,2025-12-23,Ajman,C0123,16051.34,16,Missing mandatory field (buyer TRN); Issued > 14 business days after delivery
+INV-12167,2025-11-26,Ajman,C0046,52163.71,0,Missing mandatory field (buyer TRN)
+INV-12170,2025-11-26,Dubai - Al Quoz,C0014,1972.66,0,Missing mandatory field (buyer TRN)
+INV-12177,2025-11-26,Dubai - Al Quoz,C0258,43630.76,0,TRN not 15 digits
+INV-12178,2025-11-26,Sharjah - Industrial Area,C0052,22500.4,0,Missing mandatory field (buyer TRN)
+INV-12222,2025-11-29,Dubai - Al Quoz,C0018,6775.83,0,TRN not 15 digits
+INV-12225,2026-01-10,Sharjah - Industrial Area,C0181,10559.3,26,Issued > 14 business days after delivery
+INV-12233,2025-12-04,Sharjah - Industrial Area,C0159,1904.45,0,VAT not 5% of net
+INV-12234,2025-12-04,Sharjah - Industrial Area,C0197,8627.98,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-12235,2025-12-04,Sharjah - Industrial Area,C0099,20064.329999999998,0,VAT not 5% of net
+INV-12239,2025-12-05,Dubai - Al Quoz,C0282,4342.41,0,TRN not 15 digits
+INV-12243,2025-12-05,Sharjah - Industrial Area,C0011,8720.48,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-12249,2025-12-05,Sharjah - Industrial Area,C0040,41294.44,0,Missing mandatory field (buyer TRN)
+INV-12251,2025-12-05,Sharjah - Industrial Area,C0004,29675.539999999997,0,Missing mandatory field (buyer TRN)
+INV-12253,2025-12-05,Sharjah - Industrial Area,C0231,56428.619999999995,0,VAT not 5% of net
+INV-12262,2025-12-06,Sharjah - Industrial Area,C0180,15851.24,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-12271,2026-01-16,Dubai - Al Quoz,C0255,7885.42,28,Issued > 14 business days after delivery
+INV-12277,2025-12-08,Sharjah - Industrial Area,C0122,20697.559999999998,0,Missing mandatory field (buyer TRN)
+INV-12279,2025-12-08,Dubai - Al Quoz,C0277,17897.19,0,Missing mandatory field (buyer TRN)
+INV-12287,2025-12-09,Sharjah - Industrial Area,C0290,29596.239999999998,0,VAT not 5% of net
+INV-12305,2026-01-15,Sharjah - Industrial Area,C0197,30149.280000000002,25,Issued > 14 business days after delivery
+INV-12327,2025-12-11,Sharjah - Industrial Area,C0173,2160.26,0,Missing mandatory field (buyer TRN)
+INV-12336,2025-12-12,Dubai - Al Quoz,C0275,9170.55,0,VAT not 5% of net
+INV-12341,2026-01-07,Sharjah - Industrial Area,C0159,7009.879999999999,17,Issued > 14 business days after delivery
+INV-12343,2025-12-12,Sharjah - Industrial Area,C0199,13761.970000000001,0,TRN not 15 digits
+INV-12347,2025-12-12,Sharjah - Industrial Area,C0108,6497.61,0,Missing mandatory field (buyer TRN)
+INV-12353,2025-12-13,Sharjah - Industrial Area,C0298,7483.530000000001,0,TRN not 15 digits
+INV-12354,2025-12-13,Sharjah - Industrial Area,C0278,42486.31,0,Missing mandatory field (buyer TRN)
+INV-12356,2026-01-13,Sharjah - Industrial Area,C0009,6935.389999999999,20,Issued > 14 business days after delivery
+INV-12361,2025-12-15,Dubai - Al Quoz,C0095,7560.52,0,Missing mandatory field (buyer TRN)
+INV-12365,2025-12-15,Ajman,C0207,11743.91,0,Missing mandatory field (buyer TRN)
+INV-12372,2025-12-15,Dubai - Al Quoz,C0014,10769.65,0,Missing mandatory field (buyer TRN)
+INV-12375,2025-12-15,Dubai - Al Quoz,C0066,4655.63,0,VAT not 5% of net
+INV-12386,2025-12-16,Sharjah - Industrial Area,C0236,40752.33,0,VAT not 5% of net
+INV-12387,2025-12-16,Ajman,C0010,73078.72,0,Missing mandatory field (buyer TRN)
+INV-12389,2025-12-16,Sharjah - Industrial Area,C0026,10274.01,0,Missing mandatory field (buyer TRN)
+INV-12413,2025-12-17,Sharjah - Industrial Area,C0290,8376.35,0,Missing mandatory field (buyer TRN)
+INV-12423,2025-12-18,Sharjah - Industrial Area,C0274,6954.26,0,VAT not 5% of net
+INV-12424,2025-12-18,Sharjah - Industrial Area,C0159,2162.44,0,TRN not 15 digits
+INV-12425,2025-12-18,Dubai - Al Quoz,C0086,3317.54,0,Missing mandatory field (buyer TRN)
+INV-12433,2025-12-18,Sharjah - Industrial Area,C0229,3480.13,0,VAT not 5% of net
+INV-12448,2025-12-20,Sharjah - Industrial Area,C0072,17947.34,0,VAT not 5% of net
+INV-12451,2025-12-20,Sharjah - Industrial Area,C0026,39781.47,0,Missing mandatory field (buyer TRN)
+INV-12463,2025-12-22,Dubai - Al Quoz,C0039,5039.42,0,TRN not 15 digits
+INV-12470,2025-12-22,Sharjah - Industrial Area,C0281,33079.97,0,Missing mandatory field (buyer TRN)
+INV-12474,2025-12-22,Ajman,C0172,8852.96,0,TRN not 15 digits
+INV-12476,2025-12-22,Ajman,C0203,11697.14,0,Missing mandatory field (buyer TRN)
+INV-12478,2025-12-23,Sharjah - Industrial Area,C0045,13854.09,0,VAT not 5% of net
+INV-12481,2025-12-23,Sharjah - Industrial Area,C0026,14350.95,0,TRN not 15 digits
+INV-12484,2025-12-23,Dubai - Al Quoz,C0144,18728.66,0,Missing mandatory field (buyer TRN)
+INV-12487,2025-12-23,Dubai - Al Quoz,C0220,11889.189999999999,0,Missing mandatory field (buyer TRN)
+INV-12502,2025-12-24,Dubai - Al Quoz,C0233,3333.85,0,TRN not 15 digits
+INV-12504,2026-02-04,Sharjah - Industrial Area,C0069,8605.03,29,Missing mandatory field (buyer TRN); Issued > 14 business days after delivery
+INV-12511,2025-12-25,Ajman,C0264,8343.3,0,TRN not 15 digits
+INV-12518,2025-12-25,Dubai - Al Quoz,C0014,19209.85,0,Missing mandatory field (buyer TRN)
+INV-12532,2025-12-26,Dubai - Al Quoz,C0120,9287.01,0,VAT not 5% of net
+INV-12548,2025-12-29,Sharjah - Industrial Area,C0117,31753.09,0,TRN not 15 digits
+INV-12551,2026-01-27,Sharjah - Industrial Area,C0197,4203.28,20,Issued > 14 business days after delivery
+INV-12553,2026-02-02,Dubai - Al Quoz,C0120,484.72,24,Issued > 14 business days after delivery
+INV-12554,2025-12-29,Dubai - Al Quoz,C0018,16744.88,0,Missing mandatory field (buyer TRN)
+INV-12556,2025-12-29,Sharjah - Industrial Area,C0245,37958.25,0,TRN not 15 digits
+INV-12558,2025-12-30,Dubai - Al Quoz,C0285,10854.35,0,TRN not 15 digits
+INV-12579,2025-12-31,Sharjah - Industrial Area,C0159,35679.25,0,Missing mandatory field (buyer TRN)
+INV-12588,2025-12-31,Ajman,C0257,26025.829999999998,0,Missing mandatory field (buyer TRN)
+INV-12595,2025-12-31,Sharjah - Industrial Area,C0108,3251.92,0,VAT not 5% of net
+INV-12598,2026-02-07,Dubai - Al Quoz,C0220,2678.03,26,Issued > 14 business days after delivery
+INV-12607,2026-01-02,Dubai - Al Quoz,C0267,45799.53,0,Missing mandatory field (buyer TRN)
+INV-12619,2026-01-03,Sharjah - Industrial Area,C0115,24352.61,0,Missing mandatory field (buyer TRN)
+INV-12624,2026-01-05,Dubai - Al Quoz,C0220,24711.959999999995,0,Missing mandatory field (buyer TRN)
+INV-12631,2026-01-05,Ajman,C0078,8709.78,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-12644,2026-01-07,Sharjah - Industrial Area,C0122,29646.7,0,Missing mandatory field (buyer TRN)
+INV-12645,2026-01-07,Sharjah - Industrial Area,C0216,10144.16,0,Missing mandatory field (buyer TRN)
+INV-12646,2026-01-07,Sharjah - Industrial Area,C0181,16906.04,0,TRN not 15 digits
+INV-12650,2026-01-07,Ajman,C0172,19832.2,0,VAT not 5% of net
+INV-12653,2026-01-07,Sharjah - Industrial Area,C0006,1341.6599999999999,0,Missing mandatory field (buyer TRN)
+INV-12654,2026-01-07,Sharjah - Industrial Area,C0011,6122.2,0,Missing mandatory field (buyer TRN)
+INV-12656,2026-01-07,Sharjah - Industrial Area,C0270,30512.15,0,VAT not 5% of net
+INV-12658,2026-01-07,Dubai - Al Quoz,C0220,11547.49,0,VAT not 5% of net
+INV-12659,2026-01-08,Sharjah - Industrial Area,C0117,7628.24,0,VAT not 5% of net
+INV-12666,2026-02-07,Dubai - Al Quoz,C0106,3767.4900000000002,22,Issued > 14 business days after delivery
+INV-12667,2026-02-15,Ajman,C0172,14636.76,27,Issued > 14 business days after delivery
+INV-12670,2026-01-08,Ajman,C0032,14658.67,0,Missing mandatory field (buyer TRN)
+INV-12687,2026-01-09,Dubai - Al Quoz,C0282,16786.5,0,TRN not 15 digits
+INV-12695,2026-01-09,Dubai - Al Quoz,C0039,3530.4700000000003,0,TRN not 15 digits
+INV-12697,2026-01-09,Dubai - Al Quoz,C0086,33700.04,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-12705,2026-01-09,Dubai - Al Quoz,C0220,7124.14,0,Missing mandatory field (buyer TRN)
+INV-12717,2026-02-19,Dubai - Al Quoz,C0220,7243.17,28,Issued > 14 business days after delivery
+INV-12724,2026-01-12,Ajman,C0237,46316.72,0,Missing mandatory field (buyer TRN)
+INV-12729,2026-01-12,Sharjah - Industrial Area,C0026,33044.25,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-12738,2026-01-13,Sharjah - Industrial Area,C0159,22357.54,0,Missing mandatory field (buyer TRN)
+INV-12751,2026-01-13,Sharjah - Industrial Area,C0069,2986.1000000000004,0,TRN not 15 digits
+INV-12757,2026-01-14,Ajman,C0110,20335.0,0,Missing mandatory field (buyer TRN)
+INV-12767,2026-01-14,Sharjah - Industrial Area,C0180,1404.64,0,VAT not 5% of net
+INV-12809,2026-01-16,Dubai - Al Quoz,C0175,2705.37,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-12810,2026-01-16,Ajman,C0234,8382.710000000001,0,VAT not 5% of net
+INV-12816,2026-01-17,Ajman,C0234,51073.85,0,VAT not 5% of net
+INV-12817,2026-02-24,Dubai - Al Quoz,C0289,45793.86,26,Issued > 14 business days after delivery
+INV-12818,2026-01-17,Sharjah - Industrial Area,C0183,6375.56,0,Missing mandatory field (buyer TRN)
+INV-12826,2026-02-14,Sharjah - Industrial Area,C0150,2750.91,20,Issued > 14 business days after delivery
+INV-12832,2026-02-15,Ajman,C0244,7444.71,20,Issued > 14 business days after delivery
+INV-12834,2026-01-19,Sharjah - Industrial Area,C0127,7382.43,0,Missing mandatory field (buyer TRN)
+INV-12857,2026-01-20,Sharjah - Industrial Area,C0230,15753.31,0,VAT not 5% of net
+INV-12858,2026-01-20,Sharjah - Industrial Area,C0248,2006.18,0,VAT not 5% of net
+INV-12860,2026-01-20,Sharjah - Industrial Area,C0047,24804.550000000003,0,Missing mandatory field (buyer TRN)
+INV-12864,2026-01-21,Sharjah - Industrial Area,C0056,7666.040000000001,0,Missing mandatory field (buyer TRN)
+INV-12866,2026-01-21,Sharjah - Industrial Area,C0045,13735.630000000001,0,Missing mandatory field (buyer TRN)
+INV-12868,2026-01-21,Sharjah - Industrial Area,C0117,151.9,0,TRN not 15 digits
+INV-12869,2026-01-21,Sharjah - Industrial Area,C0254,10276.75,0,Missing mandatory field (buyer TRN)
+INV-12873,2026-01-21,Sharjah - Industrial Area,C0236,1716.58,0,VAT not 5% of net
+INV-12874,2026-01-21,Dubai - Al Quoz,C0066,20980.59,0,VAT not 5% of net
+INV-12876,2026-01-21,Sharjah - Industrial Area,C0091,10665.349999999999,0,VAT not 5% of net
+INV-12886,2026-01-22,Dubai - Al Quoz,C0135,1909.84,0,Missing mandatory field (buyer TRN)
+INV-12896,2026-01-22,Sharjah - Industrial Area,C0290,6322.93,0,Missing mandatory field (buyer TRN)
+INV-12905,2026-03-06,Dubai - Al Quoz,C0106,13132.76,30,Issued > 14 business days after delivery
+INV-12924,2026-01-26,Ajman,C0003,7011.51,0,TRN not 15 digits
+INV-12931,2026-01-26,Ajman,C0174,17835.74,0,TRN not 15 digits
+INV-12934,2026-01-26,Sharjah - Industrial Area,C0191,2361.21,0,Missing mandatory field (buyer TRN)
+INV-12944,2026-01-27,Ajman,C0251,15069.09,0,Missing mandatory field (buyer TRN)
+INV-12964,2026-03-01,Sharjah - Industrial Area,C0058,578.71,23,Issued > 14 business days after delivery
+INV-12986,2026-01-29,Sharjah - Industrial Area,C0079,8376.41,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-12993,2026-01-29,Sharjah - Industrial Area,C0047,18391.83,0,Missing mandatory field (buyer TRN)
+INV-12997,2026-01-30,Ajman,C0100,18699.27,0,Missing mandatory field (buyer TRN)
+INV-13000,2026-01-30,Sharjah - Industrial Area,C0191,106970.97,0,Missing mandatory field (buyer TRN)
+INV-13014,2026-03-08,Sharjah - Industrial Area,C0138,1618.62,26,Missing mandatory field (buyer TRN); Issued > 14 business days after delivery
+INV-13015,2026-02-27,Sharjah - Industrial Area,C0118,5349.97,20,Issued > 14 business days after delivery
+INV-13030,2026-02-02,Sharjah - Industrial Area,C0288,7436.41,0,TRN not 15 digits
+INV-13031,2026-03-03,Sharjah - Industrial Area,C0296,12346.45,21,Issued > 14 business days after delivery
+INV-13037,2026-02-02,Sharjah - Industrial Area,C0125,4184.42,0,TRN not 15 digits
+INV-13048,2026-02-03,Dubai - Al Quoz,C0064,1460.24,0,Missing mandatory field (buyer TRN)
+INV-13049,2026-02-03,Ajman,C0172,13731.390000000001,0,Missing mandatory field (buyer TRN)
+INV-13050,2026-02-03,Sharjah - Industrial Area,C0150,54927.18,0,Missing mandatory field (buyer TRN)
+INV-13076,2026-02-04,Sharjah - Industrial Area,C0197,16611.13,0,VAT not 5% of net
+INV-13079,2026-03-13,Sharjah - Industrial Area,C0036,1641.47,27,Missing mandatory field (buyer TRN); Issued > 14 business days after delivery
+INV-13081,2026-02-04,Dubai - Al Quoz,C0106,4194.1,0,Missing mandatory field (buyer TRN)
+INV-13083,2026-02-04,Ajman,C0257,16922.59,0,Missing mandatory field (buyer TRN)
+INV-13086,2026-02-04,Ajman,C0049,13489.33,0,Missing mandatory field (buyer TRN)
+INV-13089,2026-02-05,Dubai - Al Quoz,C0217,10337.2,0,Missing mandatory field (buyer TRN)
+INV-13090,2026-02-05,Sharjah - Industrial Area,C0069,11898.95,0,Missing mandatory field (buyer TRN)
+INV-13098,2026-03-19,Dubai - Al Quoz,C0179,5353.95,29,Issued > 14 business days after delivery
+INV-13105,2026-02-06,Sharjah - Industrial Area,C0036,14955.1,0,TRN not 15 digits
+INV-13110,2026-02-07,Sharjah - Industrial Area,C0043,19236.97,0,VAT not 5% of net
+INV-13122,2026-03-25,Sharjah - Industrial Area,C0268,8371.5,31,Issued > 14 business days after delivery
+INV-13127,2026-03-09,Sharjah - Industrial Area,C0196,40342.92,20,Issued > 14 business days after delivery
+INV-13140,2026-02-10,Ajman,C0237,7216.49,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-13141,2026-02-10,Sharjah - Industrial Area,C0047,9725.05,0,TRN not 15 digits
+INV-13146,2026-02-10,Dubai - Al Quoz,C0124,8804.45,0,TRN not 15 digits
+INV-13149,2026-02-10,Sharjah - Industrial Area,C0159,249.22,0,VAT not 5% of net
+INV-13155,2026-02-11,Dubai - Al Quoz,C0022,28543.36,0,Missing mandatory field (buyer TRN)
+INV-13166,2026-02-12,Ajman,C0257,1857.33,0,TRN not 15 digits
+INV-13169,2026-02-12,Ajman,C0010,7413.51,0,Missing mandatory field (buyer TRN)
+INV-13171,2026-02-12,Sharjah - Industrial Area,C0173,13895.33,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-13189,2026-02-13,Ajman,C0128,10305.24,0,TRN not 15 digits
+INV-13200,2026-02-13,Dubai - Al Quoz,C0220,14732.39,0,VAT not 5% of net
+INV-13201,2026-02-13,Sharjah - Industrial Area,C0236,44612.479999999996,0,Missing mandatory field (buyer TRN)
+INV-13216,2026-02-14,Sharjah - Industrial Area,C0181,146163.88,0,Missing mandatory field (buyer TRN)
+INV-13222,2026-02-16,Dubai - Al Quoz,C0065,12631.369999999999,0,Missing mandatory field (buyer TRN)
+INV-13231,2026-02-16,Sharjah - Industrial Area,C0159,43342.92,0,VAT not 5% of net
+INV-13239,2026-02-17,Ajman,C0023,23631.23,0,VAT not 5% of net
+INV-13243,2026-03-16,Sharjah - Industrial Area,C0281,44321.45,19,VAT not 5% of net; Issued > 14 business days after delivery
+INV-13249,2026-03-25,Sharjah - Industrial Area,C0074,5817.59,25,Issued > 14 business days after delivery
+INV-13255,2026-02-17,Sharjah - Industrial Area,C0280,9462.26,0,Missing mandatory field (buyer TRN)
+INV-13268,2026-02-18,Dubai - Al Quoz,C0124,19509.88,0,TRN not 15 digits
+INV-13282,2026-02-19,Sharjah - Industrial Area,C0057,2439.95,0,Missing mandatory field (buyer TRN)
+INV-13283,2026-03-23,Dubai - Al Quoz,C0106,11867.75,21,Issued > 14 business days after delivery
+INV-13291,2026-02-19,Ajman,C0241,11155.86,0,VAT not 5% of net
+INV-13302,2026-04-03,Dubai - Al Quoz,C0227,3292.02,28,Issued > 14 business days after delivery
+INV-13305,2026-02-21,Sharjah - Industrial Area,C0122,29975.07,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-13306,2026-02-21,Sharjah - Industrial Area,C0278,4108.8,0,TRN not 15 digits
+INV-13314,2026-02-23,Sharjah - Industrial Area,C0225,34505.08,0,VAT not 5% of net
+INV-13317,2026-02-23,Sharjah - Industrial Area,C0122,12668.98,0,TRN not 15 digits
+INV-13325,2026-03-24,Ajman,C0237,4129.95,19,Issued > 14 business days after delivery
+INV-13331,2026-02-25,Dubai - Al Quoz,C0220,5384.38,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-13334,2026-02-25,Dubai - Al Quoz,C0086,8988.08,0,Missing mandatory field (buyer TRN)
+INV-13340,2026-02-25,Dubai - Al Quoz,C0065,97407.90999999999,0,TRN not 15 digits
+INV-13342,2026-02-26,Ajman,C0172,29514.260000000002,0,Missing mandatory field (buyer TRN)
+INV-13343,2026-02-26,Sharjah - Industrial Area,C0218,14604.87,0,Missing mandatory field (buyer TRN)
+INV-13345,2026-02-26,Sharjah - Industrial Area,C0117,11274.18,0,Missing mandatory field (buyer TRN)
+INV-13346,2026-02-26,Dubai - Al Quoz,C0066,9395.529999999999,0,VAT not 5% of net
+INV-13347,2026-02-26,Dubai - Al Quoz,C0277,26142.58,0,Missing mandatory field (buyer TRN)
+INV-13349,2026-03-26,Sharjah - Industrial Area,C0197,26941.980000000003,19,Issued > 14 business days after delivery
+INV-13355,2026-02-26,Sharjah - Industrial Area,C0159,14910.58,0,Missing mandatory field (buyer TRN)
+INV-13365,2026-02-27,Sharjah - Industrial Area,C0099,22837.38,0,TRN not 15 digits
+INV-13368,2026-02-27,Sharjah - Industrial Area,C0017,2713.98,0,Missing mandatory field (buyer TRN)
+INV-13372,2026-02-27,Sharjah - Industrial Area,C0097,17428.879999999997,0,TRN not 15 digits
+INV-13375,2026-04-09,Dubai - Al Quoz,C0031,1134.76,27,Issued > 14 business days after delivery
+INV-13381,2026-04-03,Ajman,C0207,13051.580000000002,23,Issued > 14 business days after delivery
+INV-13382,2026-03-02,Dubai - Al Quoz,C0277,5485.63,0,TRN not 15 digits
+INV-13384,2026-03-02,Sharjah - Industrial Area,C0105,12735.490000000002,0,Missing mandatory field (buyer TRN)
+INV-13388,2026-03-02,Sharjah - Industrial Area,C0281,7095.1900000000005,0,Missing mandatory field (buyer TRN)
+INV-13395,2026-03-03,Sharjah - Industrial Area,C0117,37391.159999999996,0,Missing mandatory field (buyer TRN)
+INV-13396,2026-03-03,Ajman,C0128,23531.07,0,VAT not 5% of net
+INV-13402,2026-03-03,Sharjah - Industrial Area,C0170,36210.0,0,Missing mandatory field (buyer TRN)
+INV-13403,2026-03-03,Sharjah - Industrial Area,C0069,1105.81,0,VAT not 5% of net
+INV-13405,2026-03-03,Sharjah - Industrial Area,C0011,10294.38,0,Missing mandatory field (buyer TRN)
+INV-13429,2026-04-14,Sharjah - Industrial Area,C0117,4895.68,27,Issued > 14 business days after delivery
+INV-13446,2026-03-07,Sharjah - Industrial Area,C0085,8321.74,0,Missing mandatory field (buyer TRN)
+INV-13456,2026-04-09,Ajman,C0234,10620.03,22,VAT not 5% of net; Issued > 14 business days after delivery
+INV-13457,2026-04-08,Dubai - Al Quoz,C0220,16605.32,21,Issued > 14 business days after delivery
+INV-13467,2026-03-10,Dubai - Al Quoz,C0171,5371.240000000001,0,TRN not 15 digits
+INV-13480,2026-03-11,Dubai - Al Quoz,C0025,12367.34,0,Missing mandatory field (buyer TRN)
+INV-13483,2026-03-11,Sharjah - Industrial Area,C0081,9305.81,0,VAT not 5% of net
+INV-13484,2026-03-11,Sharjah - Industrial Area,C0191,22456.8,0,VAT not 5% of net
+INV-13489,2026-03-12,Sharjah - Industrial Area,C0159,9754.720000000001,0,VAT not 5% of net
+INV-13490,2026-03-12,Dubai - Al Quoz,C0120,24306.02,0,Missing mandatory field (buyer TRN)
+INV-13499,2026-03-13,Ajman,C0284,5500.629999999999,0,Missing mandatory field (buyer TRN)
+INV-13500,2026-03-13,Sharjah - Industrial Area,C0040,8185.22,0,Missing mandatory field (buyer TRN)
+INV-13501,2026-03-13,Ajman,C0010,13686.91,0,TRN not 15 digits
+INV-13512,2026-03-16,Dubai - Al Quoz,C0018,8917.78,0,VAT not 5% of net
+INV-13515,2026-03-16,Sharjah - Industrial Area,C0167,8554.57,0,Missing mandatory field (buyer TRN)
+INV-13516,2026-03-16,Dubai - Al Quoz,C0193,11413.27,0,Missing mandatory field (buyer TRN)
+INV-13521,2026-03-16,Ajman,C0237,50823.75,0,VAT not 5% of net
+INV-13522,2026-03-16,Dubai - Al Quoz,C0220,7579.86,0,Missing mandatory field (buyer TRN)
+INV-13533,2026-03-17,Sharjah - Industrial Area,C0223,4396.61,0,TRN not 15 digits
+INV-13535,2026-03-17,Sharjah - Industrial Area,C0079,31499.92,0,TRN not 15 digits
+INV-13536,2026-03-17,Sharjah - Industrial Area,C0280,11005.039999999999,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-13542,2026-03-18,Sharjah - Industrial Area,C0069,46521.590000000004,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-13547,2026-03-18,Dubai - Al Quoz,C0275,8457.55,0,Missing mandatory field (buyer TRN)
+INV-13548,2026-04-25,Ajman,C0158,6690.74,27,Missing mandatory field (buyer TRN); Issued > 14 business days after delivery
+INV-13556,2026-03-19,Ajman,C0237,2207.4300000000003,0,Missing mandatory field (buyer TRN)
+INV-13563,2026-04-21,Sharjah - Industrial Area,C0108,30462.45,21,Issued > 14 business days after delivery
+INV-13578,2026-03-24,Dubai - Al Quoz,C0220,52000.37,0,Missing mandatory field (buyer TRN)
+INV-13581,2026-03-24,Dubai - Al Quoz,C0106,16969.98,0,Missing mandatory field (buyer TRN)
+INV-13595,2026-03-25,Dubai - Al Quoz,C0190,23591.53,0,VAT not 5% of net
+INV-13607,2026-03-26,Sharjah - Industrial Area,C0288,38055.079999999994,0,TRN not 15 digits
+INV-13608,2026-05-07,Ajman,C0107,8572.5,30,Issued > 14 business days after delivery
+INV-13609,2026-03-26,Sharjah - Industrial Area,C0040,15897.730000000001,0,VAT not 5% of net
+INV-13616,2026-04-23,Ajman,C0027,23305.4,20,Issued > 14 business days after delivery
+INV-13622,2026-04-30,Dubai - Al Quoz,C0014,8149.91,24,Issued > 14 business days after delivery
+INV-13623,2026-03-27,Dubai - Al Quoz,C0018,4822.0,0,VAT not 5% of net
+INV-13628,2026-03-27,Sharjah - Industrial Area,C0191,26265.87,0,Missing mandatory field (buyer TRN)
+INV-13633,2026-04-24,Ajman,C0237,9340.34,20,Missing mandatory field (buyer TRN); Issued > 14 business days after delivery
+INV-13641,2026-03-28,Sharjah - Industrial Area,C0288,9535.98,0,Missing mandatory field (buyer TRN)
+INV-13642,2026-03-28,Ajman,C0010,39903.58,0,Missing mandatory field (buyer TRN)
+INV-13651,2026-03-30,Sharjah - Industrial Area,C0122,2745.13,0,VAT not 5% of net
+INV-13670,2026-03-31,Ajman,C0002,68755.4,0,Missing mandatory field (buyer TRN)
+INV-13676,2026-03-31,Ajman,C0284,7983.89,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-13681,2026-04-01,Dubai - Al Quoz,C0120,2859.31,0,VAT not 5% of net
+INV-13687,2026-04-01,Sharjah - Industrial Area,C0159,3829.02,0,TRN not 15 digits
+INV-13691,2026-04-01,Sharjah - Industrial Area,C0218,38429.68,0,Missing mandatory field (buyer TRN)
+INV-13698,2026-04-02,Sharjah - Industrial Area,C0150,12227.7,0,VAT not 5% of net
+INV-13702,2026-05-16,Sharjah - Industrial Area,C0197,40253.3,32,Issued > 14 business days after delivery
+INV-13703,2026-04-02,Sharjah - Industrial Area,C0218,17233.420000000002,0,TRN not 15 digits
+INV-13711,2026-04-02,Sharjah - Industrial Area,C0180,16694.03,0,Missing mandatory field (buyer TRN)
+INV-13714,2026-04-02,Dubai - Al Quoz,C0048,6950.629999999999,0,TRN not 15 digits
+INV-13721,2026-04-03,Sharjah - Industrial Area,C0188,16758.03,0,Missing mandatory field (buyer TRN)
+INV-13741,2026-04-04,Sharjah - Industrial Area,C0145,9156.51,0,TRN not 15 digits
+INV-13742,2026-04-04,Sharjah - Industrial Area,C0202,11916.93,0,Missing mandatory field (buyer TRN)
+INV-13744,2026-04-06,Sharjah - Industrial Area,C0122,8036.9,0,Missing mandatory field (buyer TRN)
+INV-13749,2026-04-06,Dubai - Al Quoz,C0061,35539.93,0,Missing mandatory field (buyer TRN)
+INV-13760,2026-04-07,Sharjah - Industrial Area,C0085,39476.090000000004,0,Missing mandatory field (buyer TRN)
+INV-13764,2026-04-07,Sharjah - Industrial Area,C0085,46067.31,0,Missing mandatory field (buyer TRN)
+INV-13767,2026-04-07,Sharjah - Industrial Area,C0196,20082.99,0,Missing mandatory field (buyer TRN)
+INV-13769,2026-05-03,Sharjah - Industrial Area,C0121,12038.769999999999,19,Missing mandatory field (buyer TRN); Issued > 14 business days after delivery
+INV-13770,2026-04-07,Dubai - Al Quoz,C0064,14661.75,0,Missing mandatory field (buyer TRN)
+INV-13772,2026-04-07,Sharjah - Industrial Area,C0105,2561.44,0,VAT not 5% of net
+INV-13773,2026-05-08,Sharjah - Industrial Area,C0197,13153.65,23,Issued > 14 business days after delivery
+INV-13774,2026-04-08,Ajman,C0134,19213.86,0,VAT not 5% of net
+INV-13781,2026-04-08,Ajman,C0241,3843.31,0,Missing mandatory field (buyer TRN)
+INV-13782,2026-04-08,Sharjah - Industrial Area,C0122,16730.67,0,TRN not 15 digits
+INV-13784,2026-04-08,Dubai - Al Quoz,C0179,14805.990000000002,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-13787,2026-04-08,Sharjah - Industrial Area,C0117,13019.31,0,VAT not 5% of net
+INV-13809,2026-04-10,Ajman,C0237,18135.350000000002,0,VAT not 5% of net
+INV-13811,2026-04-10,Sharjah - Industrial Area,C0168,12142.400000000001,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-13819,2026-04-11,Sharjah - Industrial Area,C0085,20660.0,0,TRN not 15 digits
+INV-13824,2026-04-11,Sharjah - Industrial Area,C0044,2909.0299999999997,0,VAT not 5% of net
+INV-13833,2026-04-13,Sharjah - Industrial Area,C0278,14736.970000000001,0,TRN not 15 digits
+INV-13835,2026-04-13,Sharjah - Industrial Area,C0040,37715.36,0,Missing mandatory field (buyer TRN)
+INV-13848,2026-05-22,Sharjah - Industrial Area,C0212,3017.85,27,Issued > 14 business days after delivery
+INV-13853,2026-04-15,Dubai - Al Quoz,C0162,25117.73,0,TRN not 15 digits
+INV-13854,2026-04-15,Ajman,C0251,18767.25,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-13857,2026-04-15,Sharjah - Industrial Area,C0058,13045.32,0,VAT not 5% of net
+INV-13860,2026-04-16,Dubai - Al Quoz,C0193,7110.26,0,Missing mandatory field (buyer TRN)
+INV-13863,2026-04-16,Sharjah - Industrial Area,C0290,28092.96,0,Missing mandatory field (buyer TRN)
+INV-13865,2026-05-30,Sharjah - Industrial Area,C0117,28585.82,28,Issued > 14 business days after delivery
+INV-13869,2026-04-16,Ajman,C0046,20197.44,0,TRN not 15 digits
+INV-13874,2026-04-17,Ajman,C0015,1827.0,0,Missing mandatory field (buyer TRN)
+INV-13880,2026-05-19,Sharjah - Industrial Area,C0109,25227.93,22,Issued > 14 business days after delivery
+INV-13881,2026-04-17,Sharjah - Industrial Area,C0159,14521.689999999999,0,TRN not 15 digits
+INV-13883,2026-04-17,Dubai - Al Quoz,C0095,39914.96,0,Missing mandatory field (buyer TRN)
+INV-13885,2026-04-17,Ajman,C0123,9440.13,0,TRN not 15 digits
+INV-13887,2026-04-17,Sharjah - Industrial Area,C0288,6003.900000000001,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-13888,2026-04-17,Dubai - Al Quoz,C0227,2211.84,0,VAT not 5% of net
+INV-13890,2026-04-18,Dubai - Al Quoz,C0220,3500.58,0,Missing mandatory field (buyer TRN)
+INV-13894,2026-04-18,Sharjah - Industrial Area,C0159,31577.96,0,Missing mandatory field (buyer TRN)
+INV-13900,2026-04-20,Dubai - Al Quoz,C0220,9320.59,0,Missing mandatory field (buyer TRN)
+INV-13901,2026-04-20,Ajman,C0102,17453.35,0,VAT not 5% of net
+INV-13906,2026-04-20,Dubai - Al Quoz,C0014,8889.31,0,Missing mandatory field (buyer TRN)
+INV-13921,2026-04-21,Ajman,C0189,12114.810000000001,0,TRN not 15 digits
+INV-13933,2026-04-22,Sharjah - Industrial Area,C0290,48652.5,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-13939,2026-04-22,Dubai - Al Quoz,C0031,86435.73,0,Missing mandatory field (buyer TRN)
+INV-13961,2026-05-22,Sharjah - Industrial Area,C0026,9549.17,21,Issued > 14 business days after delivery
+INV-13963,2026-04-23,Sharjah - Industrial Area,C0231,919.1,0,Missing mandatory field (buyer TRN)
+INV-13976,2026-04-24,Sharjah - Industrial Area,C0122,19451.98,0,Missing mandatory field (buyer TRN)
+INV-13977,2026-04-24,Dubai - Al Quoz,C0014,23438.54,0,Missing mandatory field (buyer TRN)
+INV-13989,2026-04-25,Sharjah - Industrial Area,C0115,4344.82,0,Missing mandatory field (buyer TRN)
+INV-14002,2026-04-27,Ajman,C0172,3923.77,0,Missing mandatory field (buyer TRN)
+INV-14020,2026-04-28,Sharjah - Industrial Area,C0121,22745.45,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-14025,2026-04-28,Dubai - Al Quoz,C0106,2645.13,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-14029,2026-04-28,Dubai - Al Quoz,C0126,8864.58,0,Missing mandatory field (buyer TRN)
+INV-14037,2026-04-29,Sharjah - Industrial Area,C0159,5851.389999999999,0,TRN not 15 digits
+INV-14043,2026-04-29,Sharjah - Industrial Area,C0006,10169.71,0,Missing mandatory field (buyer TRN)
+INV-14049,2026-04-29,Sharjah - Industrial Area,C0296,25246.89,0,TRN not 15 digits
+INV-14062,2026-04-30,Dubai - Al Quoz,C0095,8718.79,0,Missing mandatory field (buyer TRN)
+INV-14066,2026-04-30,Dubai - Al Quoz,C0220,20164.39,0,VAT not 5% of net
+INV-14068,2026-04-30,Sharjah - Industrial Area,C0236,11002.43,0,Missing mandatory field (buyer TRN)
+INV-14071,2026-06-12,Dubai - Al Quoz,C0267,673.87,26,Issued > 14 business days after delivery
+INV-14077,2026-05-01,Dubai - Al Quoz,C0179,22658.9,0,TRN not 15 digits
+INV-14094,2026-05-04,Sharjah - Industrial Area,C0296,20429.25,0,VAT not 5% of net
+INV-14103,2026-05-04,Dubai - Al Quoz,C0124,8060.75,0,Missing mandatory field (buyer TRN)
+INV-14108,2026-05-05,Sharjah - Industrial Area,C0183,10007.11,0,TRN not 15 digits
+INV-14122,2026-05-06,Sharjah - Industrial Area,C0278,17708.629999999997,0,Missing mandatory field (buyer TRN)
+INV-14125,2026-05-06,Sharjah - Industrial Area,C0040,18254.57,0,VAT not 5% of net
+INV-14134,2026-05-07,Sharjah - Industrial Area,C0016,3587.42,0,VAT not 5% of net
+INV-14144,2026-05-08,Sharjah - Industrial Area,C0058,6043.66,0,Missing mandatory field (buyer TRN)
+INV-14156,2026-05-08,Dubai - Al Quoz,C0220,46209.51,0,Missing mandatory field (buyer TRN)
+INV-14160,2026-05-08,Dubai - Al Quoz,C0258,35133.729999999996,0,Missing mandatory field (buyer TRN)
+INV-14168,2026-05-09,Sharjah - Industrial Area,C0099,14350.84,0,TRN not 15 digits
+INV-14177,2026-05-11,Ajman,C0234,15140.53,0,TRN not 15 digits
+INV-14188,2026-05-11,Ajman,C0146,17881.87,0,VAT not 5% of net
+INV-14189,2026-05-11,Dubai - Al Quoz,C0144,11121.18,0,TRN not 15 digits
+INV-14191,2026-05-12,Sharjah - Industrial Area,C0099,2455.93,0,TRN not 15 digits
+INV-14192,2026-05-12,Dubai - Al Quoz,C0262,10299.52,0,Missing mandatory field (buyer TRN)
+INV-14216,2026-05-13,Dubai - Al Quoz,C0193,3118.9799999999996,0,Missing mandatory field (buyer TRN)
+INV-14218,2026-05-13,Dubai - Al Quoz,C0106,27585.35,0,VAT not 5% of net
+INV-14223,2026-05-13,Sharjah - Industrial Area,C0236,14775.49,0,TRN not 15 digits
+INV-14226,2026-05-13,Sharjah - Industrial Area,C0099,23107.59,0,TRN not 15 digits
+INV-14227,2026-05-13,Sharjah - Industrial Area,C0091,42689.759999999995,0,VAT not 5% of net
+INV-14229,2026-05-13,Sharjah - Industrial Area,C0290,17500.079999999998,0,Missing mandatory field (buyer TRN)
+INV-14232,2026-05-13,Dubai - Al Quoz,C0135,29024.47,0,TRN not 15 digits
+INV-14236,2026-05-14,Dubai - Al Quoz,C0014,10382.529999999999,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-14237,2026-05-14,Ajman,C0100,9980.130000000001,0,Missing mandatory field (buyer TRN)
+INV-14244,2026-05-14,Sharjah - Industrial Area,C0099,10812.359999999999,0,VAT not 5% of net
+INV-14257,2026-05-15,Dubai - Al Quoz,C0233,24752.559999999998,0,Missing mandatory field (buyer TRN)
+INV-14263,2026-05-16,Sharjah - Industrial Area,C0168,9676.05,0,Missing mandatory field (buyer TRN)
+INV-14264,2026-06-22,Sharjah - Industrial Area,C0160,25631.9,20,Issued > 14 business days after delivery
+INV-14267,2026-05-18,Sharjah - Industrial Area,C0057,12831.04,0,Missing mandatory field (buyer TRN)
+INV-14277,2026-05-18,Ajman,C0174,24133.45,0,Missing mandatory field (buyer TRN)
+INV-14286,2026-05-19,Sharjah - Industrial Area,C0060,27768.77,0,TRN not 15 digits
+INV-14291,2026-06-14,Dubai - Al Quoz,C0066,13802.61,15,Issued > 14 business days after delivery
+INV-14293,2026-06-18,Dubai - Al Quoz,C0126,2787.12,16,Issued > 14 business days after delivery
+INV-14307,2026-06-27,Sharjah - Industrial Area,C0197,22753.01,23,Issued > 14 business days after delivery
+INV-14336,2026-05-22,Ajman,C0178,4583.46,0,TRN not 15 digits
+INV-14341,2026-06-23,Sharjah - Industrial Area,C0268,1960.73,17,Issued > 14 business days after delivery
+INV-14361,2026-05-25,Dubai - Al Quoz,C0195,29836.89,0,TRN not 15 digits
+INV-14378,2026-05-25,Ajman,C0237,4572.25,0,TRN not 15 digits
+INV-14387,2026-07-08,Sharjah - Industrial Area,C0159,11104.92,26,Issued > 14 business days after delivery
+INV-14392,2026-05-30,Sharjah - Industrial Area,C0245,10749.509999999998,0,TRN not 15 digits; VAT not 5% of net
+INV-14399,2026-06-01,Ajman,C0128,6192.91,0,Missing mandatory field (buyer TRN)
+INV-14406,2026-06-02,Dubai - Al Quoz,C0120,39124.45,0,TRN not 15 digits
+INV-14407,2026-06-02,Ajman,C0269,4422.360000000001,0,Missing mandatory field (buyer TRN)
+INV-14410,2026-06-02,Sharjah - Industrial Area,C0079,27203.640000000003,0,Missing mandatory field (buyer TRN)
+INV-14422,2026-06-02,Sharjah - Industrial Area,C0218,18366.89,0,VAT not 5% of net
+INV-14442,2026-06-03,Dubai - Al Quoz,C0018,49349.06999999999,0,Missing mandatory field (buyer TRN)
+INV-14444,2026-06-03,Sharjah - Industrial Area,C0160,19635.77,0,Missing mandatory field (buyer TRN)
+INV-14447,2026-06-04,Sharjah - Industrial Area,C0096,2341.9,0,Missing mandatory field (buyer TRN)
+INV-14448,2026-06-04,Sharjah - Industrial Area,C0085,7919.0599999999995,0,Missing mandatory field (buyer TRN)
+INV-14450,2026-06-04,Ajman,C0237,11578.65,0,Missing mandatory field (buyer TRN)
+INV-14451,2026-06-04,Dubai - Al Quoz,C0192,16189.439999999999,0,VAT not 5% of net
+INV-14472,2026-06-06,Ajman,C0027,3407.57,0,VAT not 5% of net
+INV-14473,2026-06-06,Dubai - Al Quoz,C0106,9698.99,0,Missing mandatory field (buyer TRN)
+INV-14525,2026-06-11,Ajman,C0237,57587.03,0,Missing mandatory field (buyer TRN)
+INV-14528,2026-06-11,Sharjah - Industrial Area,C0168,52620.59,0,Missing mandatory field (buyer TRN)
+INV-14535,2026-06-11,Sharjah - Industrial Area,C0278,9044.99,0,VAT not 5% of net
+INV-14541,2026-07-18,Sharjah - Industrial Area,C0122,9632.77,25,Issued > 14 business days after delivery
+INV-14545,2026-06-12,Dubai - Al Quoz,C0195,35314.2,0,TRN not 15 digits
+INV-14546,2026-06-12,Dubai - Al Quoz,C0129,16331.37,0,Missing mandatory field (buyer TRN)
+INV-14556,2026-06-13,Ajman,C0257,28409.54,0,TRN not 15 digits
+INV-14568,2026-06-15,Sharjah - Industrial Area,C0054,14251.28,0,Missing mandatory field (buyer TRN)
+INV-14571,2026-06-15,Sharjah - Industrial Area,C0016,11014.08,0,Missing mandatory field (buyer TRN)
+INV-14580,2026-06-15,Dubai - Al Quoz,C0120,13222.76,0,VAT not 5% of net
+INV-14585,2026-06-15,Sharjah - Industrial Area,C0281,14985.71,0,TRN not 15 digits
+INV-14590,2026-06-17,Ajman,C0107,37526.380000000005,0,TRN not 15 digits
+INV-14604,2026-06-18,Dubai - Al Quoz,C0120,4110.34,0,Missing mandatory field (buyer TRN)
+INV-14605,2026-06-18,Sharjah - Industrial Area,C0229,36584.22,0,Missing mandatory field (buyer TRN)
+INV-14616,2026-06-18,Sharjah - Industrial Area,C0159,10525.289999999999,0,TRN not 15 digits
+INV-14634,2026-06-20,Ajman,C0189,9568.869999999999,0,VAT not 5% of net
+INV-14640,2026-06-22,Dubai - Al Quoz,C0277,10358.89,0,VAT not 5% of net
+INV-14641,2026-06-22,Sharjah - Industrial Area,C0159,1342.34,0,TRN not 15 digits
+INV-14647,2026-06-22,Sharjah - Industrial Area,C0058,39749.13,0,Missing mandatory field (buyer TRN)
+INV-14660,2026-06-23,Sharjah - Industrial Area,C0139,10635.78,0,TRN not 15 digits
+INV-14663,2026-06-23,Sharjah - Industrial Area,C0043,3072.26,0,TRN not 15 digits
+INV-14672,2026-06-24,Dubai - Al Quoz,C0277,23743.2,0,TRN not 15 digits
+INV-14678,2026-06-24,Sharjah - Industrial Area,C0091,32523.25,0,TRN not 15 digits
+INV-14680,2026-06-24,Sharjah - Industrial Area,C0074,380.13,0,Missing mandatory field (buyer TRN)
+INV-14691,2026-06-25,Sharjah - Industrial Area,C0058,12024.97,0,VAT not 5% of net
+INV-14692,2026-07-21,Dubai - Al Quoz,C0064,20517.190000000002,18,Missing mandatory field (buyer TRN); Issued > 14 business days after delivery
+INV-14696,2026-06-25,Sharjah - Industrial Area,C0036,11559.5,0,VAT not 5% of net
+INV-14698,2026-06-26,Ajman,C0123,40619.91,0,VAT not 5% of net
+INV-14702,2026-06-26,Sharjah - Industrial Area,C0005,4471.5,0,TRN not 15 digits
+INV-14703,2026-06-26,Dubai - Al Quoz,C0066,5154.99,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-14718,2026-06-27,Ajman,C0110,15399.279999999999,0,Missing mandatory field (buyer TRN)
+INV-14719,2026-06-27,Sharjah - Industrial Area,C0159,4850.52,0,VAT not 5% of net
+INV-14727,2026-06-27,Ajman,C0172,11609.650000000001,0,TRN not 15 digits
+INV-14747,2026-06-30,Sharjah - Industrial Area,C0268,5019.42,0,TRN not 15 digits
+INV-14760,2026-06-30,Dubai - Al Quoz,C0193,6720.0,0,TRN not 15 digits
+INV-14783,2026-08-15,Ajman,C0264,5554.98,32,Issued > 14 business days after delivery
+INV-14794,2026-07-03,Sharjah - Industrial Area,C0099,10570.68,0,Missing mandatory field (buyer TRN)
+INV-14806,2026-07-04,Ajman,C0264,11641.07,0,VAT not 5% of net
+INV-14808,2026-07-04,Sharjah - Industrial Area,C0212,13304.54,0,TRN not 15 digits
+INV-14809,2026-07-04,Sharjah - Industrial Area,C0077,42462.92,0,Missing mandatory field (buyer TRN)
+INV-14814,2026-07-06,Dubai - Al Quoz,C0217,2201.51,0,TRN not 15 digits
+INV-14829,2026-07-07,Ajman,C0107,78777.28,0,Missing mandatory field (buyer TRN)
+INV-14830,2026-07-07,Ajman,C0184,21239.38,0,Missing mandatory field (buyer TRN)
+INV-14838,2026-07-08,Ajman,C0050,9641.710000000001,0,VAT not 5% of net
+INV-14850,2026-07-10,Dubai - Al Quoz,C0106,21374.84,0,Missing mandatory field (buyer TRN)
+INV-14854,2026-07-10,Ajman,C0207,8048.76,0,VAT not 5% of net
+INV-14860,2026-07-11,Dubai - Al Quoz,C0220,25492.059999999998,0,Missing mandatory field (buyer TRN)
+INV-14881,2026-07-14,Dubai - Al Quoz,C0262,529.83,0,TRN not 15 digits
+INV-14897,2026-07-15,Sharjah - Industrial Area,C0218,16806.54,0,TRN not 15 digits
+INV-14913,2026-07-17,Sharjah - Industrial Area,C0159,2131.5,0,Missing mandatory field (buyer TRN)
+INV-14914,2026-07-17,Sharjah - Industrial Area,C0058,19969.239999999998,0,Missing mandatory field (buyer TRN)
+INV-14918,2026-07-17,Sharjah - Industrial Area,C0043,2273.95,0,Missing mandatory field (buyer TRN)
+INV-14926,2026-07-18,Sharjah - Industrial Area,C0117,22310.64,0,VAT not 5% of net
+INV-14939,2026-07-21,Sharjah - Industrial Area,C0121,5898.94,0,VAT not 5% of net
+INV-14947,2026-07-21,Dubai - Al Quoz,C0111,14694.2,0,TRN not 15 digits
+INV-14959,2026-07-22,Dubai - Al Quoz,C0267,2376.3,0,VAT not 5% of net
+INV-14974,2026-07-23,Ajman,C0023,6893.46,0,Missing mandatory field (buyer TRN)
+INV-14976,2026-07-23,Ajman,C0251,11878.2,0,Missing mandatory field (buyer TRN)
+INV-14986,2026-07-24,Sharjah - Industrial Area,C0291,14090.64,0,Missing mandatory field (buyer TRN)
+INV-14987,2026-07-24,Sharjah - Industrial Area,C0212,20298.69,0,VAT not 5% of net
+INV-15000,2026-07-27,Dubai - Al Quoz,C0144,4742.35,0,Missing mandatory field (buyer TRN)
+INV-15003,2026-07-27,Sharjah - Industrial Area,C0074,8289.25,0,TRN not 15 digits
+INV-15005,2026-07-27,Sharjah - Industrial Area,C0058,4488.28,0,TRN not 15 digits
+INV-15016,2026-07-28,Dubai - Al Quoz,C0126,253.17,0,Missing mandatory field (buyer TRN)
+INV-15018,2026-07-28,Dubai - Al Quoz,C0220,8274.789999999999,0,VAT not 5% of net
+INV-15021,2026-09-08,Dubai - Al Quoz,C0065,11160.14,29,Issued > 14 business days after delivery
+INV-15022,2026-07-28,Sharjah - Industrial Area,C0069,7007.28,0,VAT not 5% of net
+INV-15030,2026-07-29,Dubai - Al Quoz,C0014,3886.77,0,VAT not 5% of net
+INV-15047,2026-07-31,Ajman,C0284,13143.75,0,Missing mandatory field (buyer TRN)
+INV-15070,2026-08-03,Ajman,C0237,11082.74,0,VAT not 5% of net
+INV-15072,2026-08-03,Dubai - Al Quoz,C0064,20050.41,0,TRN not 15 digits
+INV-15075,2026-08-03,Dubai - Al Quoz,C0086,23146.49,0,Missing mandatory field (buyer TRN)
+INV-15083,2026-08-03,Sharjah - Industrial Area,C0276,21353.54,0,VAT not 5% of net
+INV-15098,2026-08-05,Ajman,C0134,44612.530000000006,0,Missing mandatory field (buyer TRN)
+INV-15101,2026-08-05,Dubai - Al Quoz,C0124,2598.06,0,Missing mandatory field (buyer TRN)
+INV-15108,2026-08-06,Ajman,C0123,18582.85,0,Missing mandatory field (buyer TRN)
+INV-15112,2026-08-06,Dubai - Al Quoz,C0217,9548.82,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-15117,2026-08-06,Dubai - Al Quoz,C0055,12041.78,0,Missing mandatory field (buyer TRN)
+INV-15118,2026-08-06,Ajman,C0029,9586.1,0,Missing mandatory field (buyer TRN)
+INV-15120,2026-08-07,Sharjah - Industrial Area,C0121,40888.07,0,Missing mandatory field (buyer TRN)
+INV-15124,2026-09-14,Dubai - Al Quoz,C0220,7354.63,25,Issued > 14 business days after delivery
+INV-15134,2026-08-08,Sharjah - Industrial Area,C0236,18716.98,0,Missing mandatory field (buyer TRN)
+INV-15135,2026-08-08,Ajman,C0284,2721.89,0,VAT not 5% of net
+INV-15141,2026-08-10,Sharjah - Industrial Area,C0004,1225.8,0,VAT not 5% of net
+INV-15150,2026-08-10,Dubai - Al Quoz,C0095,4594.99,0,TRN not 15 digits
+INV-15155,2026-08-10,Sharjah - Industrial Area,C0026,3014.69,0,Missing mandatory field (buyer TRN)
+INV-15164,2026-09-11,Dubai - Al Quoz,C0220,1544.08,22,Issued > 14 business days after delivery
+INV-15168,2026-08-11,Dubai - Al Quoz,C0220,8919.13,0,TRN not 15 digits; VAT not 5% of net
+INV-15169,2026-08-11,Ajman,C0234,12548.85,0,VAT not 5% of net
+INV-15172,2026-08-11,Ajman,C0203,6240.030000000001,0,Missing mandatory field (buyer TRN)
+INV-15186,2026-08-12,Sharjah - Industrial Area,C0115,6941.06,0,TRN not 15 digits
+INV-15188,2026-08-12,Dubai - Al Quoz,C0147,3294.3,0,Missing mandatory field (buyer TRN)
+INV-15189,2026-08-12,Sharjah - Industrial Area,C0290,8040.54,0,Missing mandatory field (buyer TRN)
+INV-15190,2026-09-25,Sharjah - Industrial Area,C0281,6918.110000000001,31,Issued > 14 business days after delivery
+INV-15196,2026-08-13,Sharjah - Industrial Area,C0288,3367.94,0,VAT not 5% of net
+INV-15197,2026-08-13,Ajman,C0269,24150.76,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-15198,2026-09-21,Sharjah - Industrial Area,C0011,4167.37,26,Issued > 14 business days after delivery
+INV-15200,2026-08-14,Sharjah - Industrial Area,C0082,4321.42,0,VAT not 5% of net
+INV-15206,2026-08-14,Sharjah - Industrial Area,C0037,34617.96,0,Missing mandatory field (buyer TRN)
+INV-15212,2026-08-14,Sharjah - Industrial Area,C0047,13920.2,0,VAT not 5% of net
+INV-15218,2026-08-15,Sharjah - Industrial Area,C0115,3100.61,0,Missing mandatory field (buyer TRN)
+INV-15226,2026-08-17,Sharjah - Industrial Area,C0117,6021.46,0,Missing mandatory field (buyer TRN)
+INV-15238,2026-08-18,Dubai - Al Quoz,C0018,9233.59,0,Missing mandatory field (buyer TRN)
+INV-15245,2026-08-18,Dubai - Al Quoz,C0126,8900.69,0,Missing mandatory field (buyer TRN)
+INV-15250,2026-09-30,Dubai - Al Quoz,C0041,11058.800000000001,29,Issued > 14 business days after delivery
+INV-15277,2026-08-21,Sharjah - Industrial Area,C0005,58386.01000000001,0,Missing mandatory field (buyer TRN)
+INV-15279,2026-08-21,Sharjah - Industrial Area,C0218,1994.5,0,Missing mandatory field (buyer TRN)
+INV-15286,2026-08-22,Sharjah - Industrial Area,C0212,15893.230000000001,0,VAT not 5% of net
+INV-15291,2026-08-24,Dubai - Al Quoz,C0124,17531.96,0,Missing mandatory field (buyer TRN)
+INV-15301,2026-08-24,Dubai - Al Quoz,C0190,13149.86,0,VAT not 5% of net
+INV-15307,2026-08-26,Dubai - Al Quoz,C0277,101157.91,0,TRN not 15 digits; VAT not 5% of net
+INV-15310,2026-08-26,Dubai - Al Quoz,C0227,45453.21000000001,0,Missing mandatory field (buyer TRN)
+INV-15312,2026-08-26,Ajman,C0214,616.42,0,Missing mandatory field (buyer TRN)
+INV-15313,2026-08-26,Sharjah - Industrial Area,C0011,27346.339999999997,0,Missing mandatory field (buyer TRN)
+INV-15322,2026-08-27,Ajman,C0172,30013.41,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-15323,2026-08-27,Dubai - Al Quoz,C0095,9994.39,0,Missing mandatory field (buyer TRN)
+INV-15326,2026-08-27,Sharjah - Industrial Area,C0067,7504.63,0,TRN not 15 digits
+INV-15331,2026-08-28,Dubai - Al Quoz,C0220,18289.26,0,VAT not 5% of net
+INV-15334,2026-08-28,Dubai - Al Quoz,C0126,7394.75,0,Missing mandatory field (buyer TRN)
+INV-15337,2026-08-28,Dubai - Al Quoz,C0065,2186.51,0,Missing mandatory field (buyer TRN)
+INV-15342,2026-10-09,Ajman,C0102,7526.08,30,Issued > 14 business days after delivery
+INV-15350,2026-08-29,Sharjah - Industrial Area,C0198,22397.18,0,Missing mandatory field (buyer TRN)
+INV-15351,2026-08-29,Ajman,C0172,4410.38,0,TRN not 15 digits
+INV-15365,2026-09-01,Sharjah - Industrial Area,C0082,20990.75,0,VAT not 5% of net
+INV-15374,2026-09-01,Ajman,C0131,33148.14,0,TRN not 15 digits
+INV-15379,2026-09-01,Dubai - Al Quoz,C0018,14249.41,0,Missing mandatory field (buyer TRN)
+INV-15382,2026-09-02,Dubai - Al Quoz,C0144,41347.36,0,Missing mandatory field (buyer TRN)
+INV-15385,2026-09-02,Sharjah - Industrial Area,C0288,24482.71,0,TRN not 15 digits
+INV-15396,2026-09-03,Dubai - Al Quoz,C0179,67.84,0,TRN not 15 digits
+INV-15404,2026-09-03,Sharjah - Industrial Area,C0009,14379.619999999999,0,Missing mandatory field (buyer TRN)
+INV-15405,2026-09-03,Dubai - Al Quoz,C0193,12478.560000000001,0,TRN not 15 digits
+INV-15408,2026-09-04,Sharjah - Industrial Area,C0281,13942.53,0,Missing mandatory field (buyer TRN)
+INV-15420,2026-09-04,Sharjah - Industrial Area,C0260,15083.630000000001,0,TRN not 15 digits
+INV-15422,2026-09-04,Dubai - Al Quoz,C0126,540.82,0,TRN not 15 digits
+INV-15423,2026-10-08,Ajman,C0158,25275.629999999997,24,Issued > 14 business days after delivery
+INV-15427,2026-09-04,Dubai - Al Quoz,C0195,30177.540000000005,0,VAT not 5% of net
+INV-15434,2026-09-07,Ajman,C0237,35808.02,0,Missing mandatory field (buyer TRN)
+INV-15435,2026-09-07,Ajman,C0264,18544.18,0,VAT not 5% of net
+INV-15436,2026-09-07,Ajman,C0264,46897.090000000004,0,TRN not 15 digits; VAT not 5% of net
+INV-15461,2026-09-08,Dubai - Al Quoz,C0066,10803.48,0,Missing mandatory field (buyer TRN)
+INV-15467,2026-10-12,Ajman,C0157,2836.23,24,Issued > 14 business days after delivery
+INV-15477,2026-09-09,Ajman,C0269,13463.15,0,Missing mandatory field (buyer TRN)
+INV-15478,2026-09-09,Sharjah - Industrial Area,C0167,4319.77,0,Missing mandatory field (buyer TRN)
+INV-15483,2026-09-09,Sharjah - Industrial Area,C0218,22929.87,0,Missing mandatory field (buyer TRN)
+INV-15491,2026-10-15,Dubai - Al Quoz,C0220,19616.24,25,Issued > 14 business days after delivery
+INV-15495,2026-09-10,Dubai - Al Quoz,C0220,2449.71,0,VAT not 5% of net
+INV-15498,2026-09-10,Dubai - Al Quoz,C0018,421.94,0,TRN not 15 digits
+INV-15504,2026-09-10,Ajman,C0158,31288.06,0,Missing mandatory field (buyer TRN)
+INV-15507,2026-09-10,Ajman,C0234,836.83,0,TRN not 15 digits
+INV-15508,2026-09-10,Dubai - Al Quoz,C0028,10479.619999999999,0,VAT not 5% of net
+INV-15510,2026-09-11,Sharjah - Industrial Area,C0218,31569.559999999998,0,Missing mandatory field (buyer TRN)
+INV-15515,2026-09-11,Dubai - Al Quoz,C0073,38986.21000000001,0,VAT not 5% of net
+INV-15525,2026-10-26,Sharjah - Industrial Area,C0167,43846.49,30,Issued > 14 business days after delivery
+INV-15528,2026-09-12,Sharjah - Industrial Area,C0069,12476.259999999998,0,TRN not 15 digits
+INV-15531,2026-10-13,Dubai - Al Quoz,C0220,24487.879999999997,21,Issued > 14 business days after delivery
+INV-15546,2026-09-14,Dubai - Al Quoz,C0286,36642.9,0,VAT not 5% of net
+INV-15559,2026-10-27,Ajman,C0046,7195.04,30,Issued > 14 business days after delivery
+INV-15563,2026-09-15,Dubai - Al Quoz,C0220,7898.450000000001,0,Missing mandatory field (buyer TRN)
+INV-15578,2026-09-16,Dubai - Al Quoz,C0065,13084.769999999999,0,Missing mandatory field (buyer TRN)
+INV-15596,2026-09-17,Dubai - Al Quoz,C0065,20783.89,0,Missing mandatory field (buyer TRN)
+INV-15601,2026-09-17,Sharjah - Industrial Area,C0099,9599.320000000002,0,Missing mandatory field (buyer TRN)
+INV-15602,2026-09-17,Ajman,C0234,15499.509999999998,0,TRN not 15 digits
+INV-15607,2026-09-17,Ajman,C0207,20547.07,0,Missing mandatory field (buyer TRN)
+INV-15620,2026-10-16,Ajman,C0234,23267.059999999998,20,Issued > 14 business days after delivery
+INV-15630,2026-09-21,Sharjah - Industrial Area,C0079,17504.97,0,Missing mandatory field (buyer TRN)
+INV-15632,2026-09-21,Dubai - Al Quoz,C0209,9829.85,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-15645,2026-09-22,Dubai - Al Quoz,C0233,3627.2999999999997,0,TRN not 15 digits
+INV-15654,2026-09-23,Sharjah - Industrial Area,C0159,4807.72,0,Missing mandatory field (buyer TRN)
+INV-15658,2026-09-23,Sharjah - Industrial Area,C0004,14136.49,0,Missing mandatory field (buyer TRN)
+INV-15668,2026-09-24,Sharjah - Industrial Area,C0115,15369.5,0,Missing mandatory field (buyer TRN)
+INV-15671,2026-09-24,Sharjah - Industrial Area,C0026,10324.57,0,VAT not 5% of net
+INV-15674,2026-09-25,Ajman,C0264,1601.01,0,TRN not 15 digits
+INV-15687,2026-09-25,Sharjah - Industrial Area,C0222,13471.179999999998,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-15701,2026-09-28,Dubai - Al Quoz,C0031,2458.3199999999997,0,Missing mandatory field (buyer TRN)
+INV-15736,2026-11-10,Sharjah - Industrial Area,C0197,21668.17,29,Issued > 14 business days after delivery
+INV-15737,2026-09-30,Sharjah - Industrial Area,C0159,11080.630000000001,0,TRN not 15 digits
+INV-15747,2026-10-28,Dubai - Al Quoz,C0227,2306.52,19,Issued > 14 business days after delivery
+INV-15777,2026-10-02,Dubai - Al Quoz,C0018,16408.97,0,Missing mandatory field (buyer TRN)
+INV-15780,2026-10-02,Sharjah - Industrial Area,C0224,3580.65,0,VAT not 5% of net
+INV-15781,2026-10-02,Sharjah - Industrial Area,C0079,6020.83,0,VAT not 5% of net
+INV-15783,2026-10-02,Dubai - Al Quoz,C0195,30117.93,0,Missing mandatory field (buyer TRN)
+INV-15786,2026-11-03,Sharjah - Industrial Area,C0191,22974.370000000003,21,Issued > 14 business days after delivery
+INV-15791,2026-10-05,Dubai - Al Quoz,C0014,6889.93,0,TRN not 15 digits
+INV-15795,2026-10-05,Ajman,C0265,12709.92,0,VAT not 5% of net
+INV-15808,2026-10-05,Ajman,C0237,17027.64,0,Missing mandatory field (buyer TRN)
+INV-15811,2026-10-06,Sharjah - Industrial Area,C0084,35513.58,0,Missing mandatory field (buyer TRN)
+INV-15816,2026-10-06,Sharjah - Industrial Area,C0108,8766.29,0,Missing mandatory field (buyer TRN)
+INV-15836,2026-10-07,Sharjah - Industrial Area,C0099,9279.25,0,Missing mandatory field (buyer TRN)
+INV-15842,2026-10-07,Dubai - Al Quoz,C0220,13113.720000000001,0,Missing mandatory field (buyer TRN)
+INV-15844,2026-10-07,Sharjah - Industrial Area,C0099,8276.62,0,VAT not 5% of net
+INV-15846,2026-11-05,Dubai - Al Quoz,C0156,7978.86,21,Missing mandatory field (buyer TRN); Issued > 14 business days after delivery
+INV-15848,2026-10-08,Sharjah - Industrial Area,C0069,2414.27,0,TRN not 15 digits
+INV-15850,2026-10-08,Dubai - Al Quoz,C0166,2300.19,0,VAT not 5% of net
+INV-15852,2026-10-08,Dubai - Al Quoz,C0106,20068.93,0,Missing mandatory field (buyer TRN)
+INV-15853,2026-10-08,Sharjah - Industrial Area,C0223,30176.89,0,Missing mandatory field (buyer TRN)
+INV-15856,2026-10-08,Sharjah - Industrial Area,C0058,14578.82,0,TRN not 15 digits
+INV-15857,2026-10-08,Dubai - Al Quoz,C0124,12550.64,0,TRN not 15 digits
+INV-15860,2026-10-09,Sharjah - Industrial Area,C0223,14700.62,0,VAT not 5% of net
+INV-15865,2026-11-18,Sharjah - Industrial Area,C0236,2050.7,28,Issued > 14 business days after delivery
+INV-15867,2026-10-09,Sharjah - Industrial Area,C0290,14544.410000000002,0,TRN not 15 digits
+INV-15873,2026-10-10,Sharjah - Industrial Area,C0056,6606.03,0,TRN not 15 digits
+INV-15875,2026-10-10,Ajman,C0158,7201.93,0,Missing mandatory field (buyer TRN)
+INV-15880,2026-10-10,Dubai - Al Quoz,C0220,9079.34,0,Missing mandatory field (buyer TRN)
+INV-15883,2026-10-10,Ajman,C0269,2224.1,0,Missing mandatory field (buyer TRN)
+INV-15887,2026-11-15,Sharjah - Industrial Area,C0099,9982.970000000001,25,Issued > 14 business days after delivery
+INV-15889,2026-10-12,Dubai - Al Quoz,C0220,17980.57,0,TRN not 15 digits
+INV-15890,2026-10-12,Dubai - Al Quoz,C0065,15909.3,0,VAT not 5% of net
+INV-15912,2026-11-26,Dubai - Al Quoz,C0041,28795.78,32,Issued > 14 business days after delivery
+INV-15934,2026-10-14,Dubai - Al Quoz,C0028,9074.7,0,TRN not 15 digits
+INV-15935,2026-10-14,Ajman,C0240,1694.64,0,Missing mandatory field (buyer TRN)
+INV-15939,2026-10-14,Dubai - Al Quoz,C0106,18957.379999999997,0,VAT not 5% of net
+INV-15941,2026-10-14,Dubai - Al Quoz,C0227,7164.5,0,VAT not 5% of net
+INV-15943,2026-10-15,Sharjah - Industrial Area,C0222,14456.5,0,TRN not 15 digits
+INV-15948,2026-10-15,Ajman,C0234,28890.489999999998,0,Missing mandatory field (buyer TRN)
+INV-15951,2026-10-15,Ajman,C0207,14370.15,0,Missing mandatory field (buyer TRN)
+INV-15958,2026-10-16,Dubai - Al Quoz,C0008,27290.74,0,Missing mandatory field (buyer TRN)
+INV-15961,2026-10-16,Dubai - Al Quoz,C0028,13616.939999999999,0,TRN not 15 digits
+INV-15971,2026-10-16,Ajman,C0076,3690.79,0,VAT not 5% of net
+INV-15973,2026-10-16,Dubai - Al Quoz,C0210,9002.29,0,Missing mandatory field (buyer TRN)
+INV-15979,2026-10-17,Dubai - Al Quoz,C0039,11007.42,0,Missing mandatory field (buyer TRN)
+INV-15995,2026-10-19,Ajman,C0234,14167.18,0,TRN not 15 digits
+INV-16008,2026-10-20,Dubai - Al Quoz,C0193,3370.34,0,Missing mandatory field (buyer TRN)
+INV-16028,2026-10-21,Sharjah - Industrial Area,C0270,16915.52,0,Missing mandatory field (buyer TRN)
+INV-16029,2026-10-21,Sharjah - Industrial Area,C0235,9716.279999999999,0,VAT not 5% of net
+INV-16036,2026-10-21,Dubai - Al Quoz,C0031,13792.710000000001,0,TRN not 15 digits
+INV-16045,2026-10-21,Dubai - Al Quoz,C0277,5622.530000000001,0,TRN not 15 digits
+INV-16047,2026-10-21,Dubai - Al Quoz,C0039,23271.899999999998,0,TRN not 15 digits
+INV-16048,2026-10-21,Ajman,C0184,7772.09,0,Missing mandatory field (buyer TRN)
+INV-16084,2026-10-23,Dubai - Al Quoz,C0055,19914.739999999998,0,Missing mandatory field (buyer TRN)
+INV-16099,2026-10-24,Dubai - Al Quoz,C0217,5471.21,0,TRN not 15 digits
+INV-16100,2026-10-24,Sharjah - Industrial Area,C0077,1027.1,0,TRN not 15 digits
+INV-16138,2026-10-27,Sharjah - Industrial Area,C0069,44002.399999999994,0,Missing mandatory field (buyer TRN)
+INV-16159,2026-10-29,Dubai - Al Quoz,C0282,13478.27,0,TRN not 15 digits
+INV-16180,2026-10-30,Sharjah - Industrial Area,C0183,10016.48,0,VAT not 5% of net
+INV-16188,2026-10-30,Ajman,C0178,15454.83,0,TRN not 15 digits
+INV-16201,2026-10-31,Ajman,C0257,14271.41,0,Missing mandatory field (buyer TRN)
+INV-16209,2026-11-02,Ajman,C0027,23150.03,0,TRN not 15 digits
+INV-16210,2026-11-02,Sharjah - Industrial Area,C0296,17695.56,0,TRN not 15 digits; VAT not 5% of net
+INV-16212,2026-11-02,Sharjah - Industrial Area,C0105,19165.52,0,Missing mandatory field (buyer TRN)
+INV-16220,2026-11-03,Sharjah - Industrial Area,C0099,17892.059999999998,0,VAT not 5% of net
+INV-16226,2026-11-03,Sharjah - Industrial Area,C0223,1195.11,0,Missing mandatory field (buyer TRN)
+INV-16231,2026-11-03,Dubai - Al Quoz,C0179,7541.6900000000005,0,VAT not 5% of net
+INV-16237,2026-11-03,Dubai - Al Quoz,C0031,28400.210000000003,0,VAT not 5% of net
+INV-16245,2026-11-04,Sharjah - Industrial Area,C0278,338.58000000000004,0,VAT not 5% of net
+INV-16255,2026-11-04,Sharjah - Industrial Area,C0148,9302.51,0,Missing mandatory field (buyer TRN)
+INV-16260,2026-11-04,Sharjah - Industrial Area,C0159,4498.66,0,Missing mandatory field (buyer TRN)
+INV-16262,2026-11-04,Dubai - Al Quoz,C0066,65366.64,0,Missing mandatory field (buyer TRN)
+INV-16273,2026-11-05,Dubai - Al Quoz,C0018,8707.1,0,TRN not 15 digits
+INV-16274,2026-11-05,Ajman,C0241,20975.039999999997,0,TRN not 15 digits
+INV-16282,2026-11-05,Dubai - Al Quoz,C0299,31739.619999999995,0,Missing mandatory field (buyer TRN)
+INV-16285,2026-11-05,Sharjah - Industrial Area,C0159,7291.43,0,VAT not 5% of net
+INV-16304,2026-11-06,Ajman,C0207,29814.89,0,Missing mandatory field (buyer TRN)
+INV-16319,2026-11-09,Sharjah - Industrial Area,C0149,26616.800000000003,0,VAT not 5% of net
+INV-16320,2026-11-09,Ajman,C0078,36686.509999999995,0,Missing mandatory field (buyer TRN)
+INV-16329,2026-11-09,Ajman,C0249,24342.14,0,TRN not 15 digits
+INV-16331,2026-11-10,Dubai - Al Quoz,C0086,22915.199999999997,0,VAT not 5% of net
+INV-16332,2026-11-10,Ajman,C0249,13112.599999999999,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-16337,2026-11-10,Dubai - Al Quoz,C0039,4884.94,0,Missing mandatory field (buyer TRN)
+INV-16338,2026-11-10,Dubai - Al Quoz,C0065,6059.64,0,VAT not 5% of net
+INV-16339,2026-11-10,Ajman,C0186,36232.34,0,Missing mandatory field (buyer TRN)
+INV-16346,2026-11-10,Dubai - Al Quoz,C0120,24949.59,0,Missing mandatory field (buyer TRN)
+INV-16352,2026-11-11,Dubai - Al Quoz,C0106,8795.52,0,VAT not 5% of net
+INV-16365,2026-11-11,Sharjah - Industrial Area,C0229,9455.52,0,Missing mandatory field (buyer TRN)
+INV-16366,2026-11-11,Dubai - Al Quoz,C0106,29006.159999999996,0,Missing mandatory field (buyer TRN)
+INV-16367,2026-11-11,Sharjah - Industrial Area,C0099,45271.64,0,TRN not 15 digits
+INV-16374,2026-11-11,Ajman,C0046,16409.41,0,VAT not 5% of net
+INV-16376,2026-11-11,Dubai - Al Quoz,C0220,21343.91,0,Missing mandatory field (buyer TRN)
+INV-16388,2026-11-12,Dubai - Al Quoz,C0028,3545.69,0,Missing mandatory field (buyer TRN)
+INV-16402,2026-11-13,Sharjah - Industrial Area,C0197,15180.17,0,Missing mandatory field (buyer TRN)
+INV-16420,2026-11-14,Sharjah - Industrial Area,C0054,10331.69,0,TRN not 15 digits
+INV-16421,2026-11-14,Dubai - Al Quoz,C0220,29088.47,0,VAT not 5% of net
+INV-16432,2026-11-16,Sharjah - Industrial Area,C0168,35197.55,0,Missing mandatory field (buyer TRN)
+INV-16435,2026-11-16,Sharjah - Industrial Area,C0191,14856.93,0,Missing mandatory field (buyer TRN)
+INV-16437,2026-11-16,Ajman,C0234,22961.36,0,TRN not 15 digits
+INV-16448,2026-11-17,Dubai - Al Quoz,C0086,4772.09,0,TRN not 15 digits
+INV-16461,2026-11-17,Dubai - Al Quoz,C0086,15527.9,0,Missing mandatory field (buyer TRN); VAT not 5% of net
+INV-16465,2026-11-18,Dubai - Al Quoz,C0066,27140.06,0,VAT not 5% of net
+INV-16467,2026-11-18,Ajman,C0241,9912.05,0,Missing mandatory field (buyer TRN)
+INV-16470,2026-11-18,Sharjah - Industrial Area,C0139,7732.530000000001,0,Missing mandatory field (buyer TRN)
+INV-16499,2026-11-20,Sharjah - Industrial Area,C0058,4313.05,0,TRN not 15 digits
+INV-16509,2026-11-20,Ajman,C0234,9412.17,0,Missing mandatory field (buyer TRN)
+INV-16513,2026-11-20,Sharjah - Industrial Area,C0295,6024.6900000000005,0,Missing mandatory field (buyer TRN)
+INV-16578,2026-11-26,Ajman,C0010,11266.03,0,Missing mandatory field (buyer TRN)
+INV-16585,2026-11-26,Sharjah - Industrial Area,C0296,11809.69,0,TRN not 15 digits
+INV-16592,2026-11-27,Ajman,C0237,7916.9400000000005,0,Missing mandatory field (buyer TRN)
+INV-16599,2026-11-27,Sharjah - Industrial Area,C0099,45721.27,0,Missing mandatory field (buyer TRN)
+INV-16611,2026-11-28,Dubai - Al Quoz,C0041,8788.67,0,Missing mandatory field (buyer TRN); TRN not 15 digits
+INV-16617,2026-11-28,Sharjah - Industrial Area,C0196,7639.91,0,VAT not 5% of net
+INV-16619,2026-11-28,Sharjah - Industrial Area,C0159,18669.07,0,Missing mandatory field (buyer TRN)
+INV-16644,2026-11-30,Dubai - Al Quoz,C0106,1998.69,0,TRN not 15 digits

@@ -1,0 +1,143 @@
+invoice_no,invoice_date,delivery_date,branch,customer_id,customer_name,trn,sku,item_name,qty,unit_price,discount_pct,net_aed,vat_aed,total_aed,salesman_id,due_date,reason
+INV-10085,2025-06-10,2025-06-10,Dubai - Al Quoz,C0220,Al Mizan Technical Services LLC,100629795902065,,Falcon Porcelain Tile 60x60,5,53.5,0.0,267.5,13.38,280.88,S06,2025-07-10,missing SKU
+INV-10090,2025-06-10,2025-06-10,Sharjah - Industrial Area,C0097,Palm Coast Building Materials Trading,100913537203518,SKU0039,Emirates Pro Ceramic Wall Tile 30x60,-5,135.61,5.0,-678.05,-33.9,-711.95,S03,2025-09-08,qty <= 0
+INV-10128,2025-06-12,2025-06-12,Ajman,C0203,Sea Breeze Facilities Management LLC,100666469351376,SKU0055,GulfLine Aggregate 20mm 1T,0,68.82,7.5,0.0,0.0,0.0,S08,2025-08-11,qty <= 0
+INV-10148,2025-06-13,2025-06-13,Sharjah - Industrial Area,C0139,Al Waha Projects LLC,100895666597039,SKU0024,Falcon LED Panel 60x60,0,116.72,0.0,0.0,0.0,0.0,S01,2025-07-13,qty <= 0
+INV-10151,2025-06-13,2025-06-13,Sharjah - Industrial Area,C0099,Desert Rose Projects LLC,100647431588247,,Prime Aggregate 20mm 1T,2,126.15,5.0,239.68,11.98,251.66,S02,2025-07-13,missing SKU
+INV-10163,2025-06-16,2025-06-16,Dubai - Al Quoz,C0156,Al Hamra Facilities Management LLC,100930187360056,SKU0067,BuildMax Ready Plaster 25kg,-1,65.26,7.5,-65.26,-3.26,-68.52,S06,2025-08-15,qty <= 0
+INV-10250,2025-06-21,2025-06-21,Dubai - Al Quoz,C0306,AL FAJR BUILDING MATERIALS TRDG,100287573037699,,Oasis WC Set,12,629.45,0.0,7553.4,377.67,7931.07,S05,2025-08-20,missing SKU
+INV-10272,2025-06-24,2025-06-24,Ajman,C0128,Summit Contracting LLC,100045832315689,,Oasis OPC Cement 50kg,36,175.8,10.0,5695.92,284.8,5980.72,S07,2025-08-23,missing SKU
+INV-10299,2025-06-25,2025-06-25,Sharjah - Industrial Area,C0291,Desert Rose Real Estate Development,100300637232274,SKU0098,Oasis MS Angle 50x50,-5,262.6,10.0,-1313.0,-65.65,-1378.65,S02,2025-08-24,qty <= 0
+INV-10303,2025-06-25,2025-06-25,Sharjah - Industrial Area,C0307,SUMMIT GENERAL CONT. CO.,100345953674428,,Falcon Mosaic Sheet,1,81.7,10.0,73.53,3.68,77.21,S02,2025-07-25,missing SKU
+INV-10380,2025-07-04,2025-07-04,Sharjah - Industrial Area,C0099,Desert Rose Projects LLC,100647431588247,SKU0123,Emirates Pro Porcelain Tile 60x60,-5,115.96,0.0,-579.8,-28.99,-608.79,S02,2025-08-03,qty <= 0
+INV-10539,2025-07-21,2025-07-21,Dubai - Al Quoz,C0106,Pearl Bay Technical Services LLC,100835560316057,SKU0147,Oasis Mosaic Sheet,-5,79.08,7.5,-395.4,-19.77,-415.17,S05,2025-10-19,qty <= 0
+INV-10604,2025-07-25,2025-07-25,Sharjah - Industrial Area,C0202,Coral Contracting LLC,100691195045256,,BuildMax Sand Washed 1T,1,161.63,0.0,161.63,8.08,169.71,S01,2025-08-24,missing SKU
+INV-10694,2025-08-05,2025-08-05,Sharjah - Industrial Area,C0030,Horizon Contracting LLC,100087003678310,,Oasis Mosaic Sheet,4,36.26,7.5,134.16,6.71,140.87,S03,2025-09-04,missing SKU
+INV-10735,2025-08-09,2025-08-09,Sharjah - Industrial Area,C0099,Desert Rose Projects LLC,100647431588247,SKU0054,Emirates Pro MCB 32A,-1,185.57,0.0,-185.57,-9.28,-194.85,S02,2025-09-08,qty <= 0
+INV-10761,2025-08-13,2025-08-13,Ajman,C0241,Al Safa Sanitary Ware Trading,100840783431905,,BuildMax Sand Washed 1T,4,161.63,5.0,614.19,30.71,644.9,S08,2025-09-12,missing SKU
+INV-10770,2025-08-13,2025-08-13,Dubai - Al Quoz,C0055,Bright Way Sanitary Ware Trading,100174813223317,,Prime Ceramic Wall Tile 30x60,1,109.51,0.0,109.51,5.48,114.99,S06,2025-09-12,missing SKU
+INV-10798,2025-08-15,2025-08-15,Sharjah - Industrial Area,C0231,Al Safa Projects LLC,100568933862614,,Falcon Waterproofing 20kg,22,376.03,2.5,8065.84,403.29,8469.13,S03,2025-09-14,missing SKU
+INV-10812,2025-08-18,2025-08-18,Ajman,C0237,Gateway Real Estate Development,100591493617258,,Oasis MCB 32A,19,159.22,0.0,3025.18,151.26,3176.44,S08,2025-10-17,missing SKU
+INV-10823,2025-08-19,2025-08-19,Ajman,C0123,Coral Sanitary Ware Trading,100325995147533,SKU0066,Falcon Switch Socket 13A,0,183.74,5.0,0.0,0.0,0.0,S08,2025-11-17,qty <= 0
+INV-10833,2025-08-19,2025-08-19,Dubai - Al Quoz,C0262,Union Real Estate Development,100306951528636,SKU0102,GulfLine Switch Socket 13A,-1,368.66,7.5,-368.66,-18.43,-387.09,S06,2025-09-18,qty <= 0
+INV-10928,2025-08-27,2025-08-27,Sharjah - Industrial Area,C0307,SUMMIT GENERAL CONT. CO.,100345953674428,SKU0079,Falcon White Cement 40kg,0,61.87,10.0,0.0,0.0,0.0,S02,2025-09-26,qty <= 0
+INV-10968,2025-09-01,2025-09-01,Dubai - Al Quoz,C0144,Metro Contracting LLC,100629954816672,SKU0087,Oasis Mosaic Sheet,-5,36.26,0.0,-181.3,-9.07,-190.37,S04,2025-10-01,qty <= 0
+INV-10989,2025-09-02,2025-09-02,Sharjah - Industrial Area,C0118,Al Bustan Technical Services LLC,100509416392552,,Falcon Mosaic Sheet,32,81.7,2.5,2549.04,127.45,2676.49,S03,2025-10-02,missing SKU
+INV-11005,2025-09-03,2025-09-03,Sharjah - Industrial Area,C0242,Summit Building Contracting LLC,100624818255683,SKU0136,Prime Primer 18L,-5,80.37,0.0,-401.85,-20.09,-421.94,S01,2025-12-02,qty <= 0
+INV-11030,2025-09-06,2025-09-06,Sharjah - Industrial Area,C0268,Union Projects LLC,100742957539394,SKU0054,Emirates Pro MCB 32A,0,185.57,5.0,0.0,0.0,0.0,S02,2025-10-06,qty <= 0
+INV-11032,2025-09-06,2025-09-06,Ajman,C0128,Summit Contracting LLC,100045832315689,,Falcon Rebar 10mm 12m,30,258.79,2.5,7569.61,378.48,7948.09,S07,2025-11-05,missing SKU
+INV-11049,2025-09-09,2025-09-09,Ajman,C0240,Desert Rose Contracting LLC,100036213871589,,Falcon Waterproofing 20kg,6,193.17,10.0,1043.12,52.16,1095.28,S08,2025-11-08,missing SKU
+INV-11069,2025-09-10,2025-09-10,Sharjah - Industrial Area,C0212,Silver Line Sanitary Ware Trading,100427960473770,,Falcon Waterproofing 20kg,2,162.6,0.0,325.2,16.26,341.46,S01,2025-11-09,missing SKU
+INV-11110,2025-09-12,2025-09-12,Sharjah - Industrial Area,C0159,Al Waha Contracting LLC,100072611789641,SKU0091,Prime Aggregate 20mm 1T,-1,126.15,2.5,-126.15,-6.31,-132.46,S01,2025-12-11,qty <= 0
+INV-11114,2025-09-12,2025-09-12,Dubai - Al Quoz,C0302,GREEN VALLEY PROJECTS,100358402053161,SKU0024,Falcon LED Panel 60x60,-1,116.72,7.5,-116.72,-5.84,-122.56,S04,2025-10-12,qty <= 0
+INV-11131,2025-09-15,2025-09-15,Sharjah - Industrial Area,C0026,Horizon Sanitary Ware Trading,100047182167611,,Prime Ceramic Wall Tile 30x60,25,109.51,2.5,2669.31,133.47,2802.78,S03,2025-10-15,missing SKU
+INV-11136,2025-09-16,2025-09-16,Ajman,C0123,Coral Sanitary Ware Trading,100325995147533,SKU0102,GulfLine Switch Socket 13A,-5,368.66,2.5,-1843.3,-92.16,-1935.46,S08,2025-12-15,qty <= 0
+INV-11273,2025-09-25,2025-09-25,Dubai - Al Quoz,C0073,Silver Line Building Contracting LLC,100169136665660,,Emirates Pro MS Angle 50x50,28,120.98,2.5,3302.75,165.14,3467.89,S04,2025-11-24,missing SKU
+INV-11290,2025-09-26,2025-09-26,Ajman,C0110,Sea Breeze Projects LLC,100159431329510,,Oasis MS Angle 50x50,46,262.6,2.5,11777.61,588.88,12366.49,S07,2025-10-26,missing SKU
+INV-11413,2025-10-06,2025-10-06,Ajman,C0294,Silver Line Facilities Management LLC,100650119053090,SKU0147,Oasis Mosaic Sheet,-5,79.08,0.0,-395.4,-19.77,-415.17,S07,2025-12-05,qty <= 0
+INV-11445,2025-10-07,2025-10-07,Sharjah - Industrial Area,C0072,Al Safa Contracting LLC,100896688087237,SKU0114,Falcon Cable 2.5mm 100m,-1,478.04,2.5,-478.04,-23.9,-501.94,S03,2025-11-06,qty <= 0
+INV-11468,2025-10-09,2025-10-09,Sharjah - Industrial Area,C0069,Twin Towers Sanitary Ware Trading,100477272403947,,Prime Binding Wire 20kg,5,168.17,0.0,840.85,42.04,882.89,S01,2025-12-08,missing SKU
+INV-11479,2025-10-09,2025-10-09,Dubai - Al Quoz,C0220,Al Mizan Technical Services LLC,100629795902065,,Oasis Mosaic Sheet,4,36.26,0.0,145.04,7.25,152.29,S06,2025-11-08,missing SKU
+INV-11515,2025-10-11,2025-10-11,Dubai - Al Quoz,C0014,Al Manar Hardware Trading LLC,100141183557728,,Prime Mosaic Sheet,3,59.6,2.5,174.33,8.72,183.05,S04,2025-11-10,missing SKU
+INV-11522,2025-10-11,2025-10-11,Dubai - Al Quoz,C0025,Skyline Sanitary Ware Trading,100271464626662,,Falcon Porcelain Tile 60x60,14,53.5,0.0,749.0,37.45,786.45,S06,2025-12-10,missing SKU
+INV-11530,2025-10-13,2025-10-13,Sharjah - Industrial Area,C0118,Al Bustan Technical Services LLC,100509416392552,,GulfLine Switch Socket 13A,4,368.66,0.0,1474.64,73.73,1548.37,S03,2025-11-12,missing SKU
+INV-11546,2025-10-13,2025-10-13,Sharjah - Industrial Area,C0040,Al Manar General Contracting Co.,100815169069831,SKU0091,Prime Aggregate 20mm 1T,-1,126.15,0.0,-126.15,-6.31,-132.46,S02,2026-01-11,qty <= 0
+INV-11558,2025-10-14,2025-10-14,Ajman,C0207,Al Reem Sanitary Ware Trading,100245433960970,SKU0102,GulfLine Switch Socket 13A,-5,368.66,0.0,-1843.3,-92.16,-1935.46,S07,2025-12-13,qty <= 0
+INV-11563,2025-10-14,2025-10-14,Sharjah - Industrial Area,C0307,SUMMIT GENERAL CONT. CO.,100345953674428,SKU0049,Emirates Pro Sand Washed 1T,-1,39.1,0.0,-39.1,-1.96,-41.06,S02,2025-11-13,qty <= 0
+INV-11564,2025-10-14,2025-10-14,Ajman,C0237,Gateway Real Estate Development,100591493617258,,BuildMax Conduit 20mm,2,177.23,5.0,336.74,16.84,353.58,S08,2025-12-13,missing SKU
+INV-11573,2025-10-15,2025-10-15,Dubai - Al Quoz,C0104,Royal Arch Contracting LLC,100256869803301,SKU0028,BuildMax Putty 20kg,-1,93.55,0.0,-93.55,-4.68,-98.23,S04,2025-11-14,qty <= 0
+INV-11583,2025-10-15,2025-10-15,Dubai - Al Quoz,C0106,Pearl Bay Technical Services LLC,100835560316057,SKU0091,Prime Aggregate 20mm 1T,-1,126.15,0.0,-126.15,-6.31,-132.46,S05,2026-01-13,qty <= 0
+INV-11591,2025-10-15,2025-10-15,Dubai - Al Quoz,C0217,Emirates Star Sanitary Ware Trading,100890665048268,,Oasis MS Angle 50x50,14,154.25,7.5,1997.54,99.88,2097.42,S04,2025-11-14,missing SKU
+INV-11592,2025-10-15,2025-10-15,Dubai - Al Quoz,C0133,Sea Breeze Contracting LLC,100659435870472,SKU0005,Emirates Pro UPVC Pipe 110mm,-5,319.22,2.5,-1596.1,-79.81,-1675.91,S04,2025-12-14,qty <= 0
+INV-11613,2025-10-17,2025-10-17,Ajman,C0094,Pearl Bay Sanitary Ware Trading,100593070778481,SKU0073,GulfLine OPC Cement 50kg,0,83.49,2.5,0.0,0.0,0.0,S08,2025-12-16,qty <= 0
+INV-11614,2025-10-17,2025-10-17,Dubai - Al Quoz,C0106,Pearl Bay Technical Services LLC,100835560316057,,Oasis WC Set,28,476.1,2.5,12997.53,649.88,13647.41,S05,2026-01-15,missing SKU
+INV-11634,2025-10-20,2025-10-20,Ajman,C0269,Twin Towers Projects LLC,100200648608459,,Prime Primer 18L,11,80.37,0.0,884.07,44.2,928.27,S07,2025-11-19,missing SKU
+INV-11742,2025-10-28,2025-10-28,Sharjah - Industrial Area,C0117,Crescent Technical Services LLC,100641990998265,,BuildMax Ready Plaster 25kg,71,137.55,0.0,9766.05,488.3,10254.35,S02,2026-01-26,missing SKU
+INV-11766,2025-10-29,2025-10-29,Sharjah - Industrial Area,C0090,Metro General Contracting Co.,100514124883359,SKU0129,GulfLine Ceramic Wall Tile 30x60,-1,81.88,0.0,-81.88,-4.09,-85.97,S01,2026-01-27,qty <= 0
+INV-11808,2025-10-31,2025-10-31,Ajman,C0264,Al Bustan Sanitary Ware Trading,100971681818717,,Falcon Rebar 10mm 12m,15,258.79,2.5,3784.8,189.24,3974.04,S08,2026-01-29,missing SKU
+INV-11820,2025-11-01,2025-11-01,Sharjah - Industrial Area,C0056,Green Valley Building Materials Trading,100223311243372,,Emirates Pro Porcelain Tile 60x60,9,56.53,0.0,508.77,25.44,534.21,S03,2026-01-30,missing SKU
+INV-11842,2025-11-04,2025-11-04,Ajman,C0189,Al Reem Building Contracting LLC,100194340328047,SKU0079,Falcon White Cement 40kg,-1,61.87,7.5,-61.87,-3.09,-64.96,S07,2025-12-04,qty <= 0
+INV-11902,2025-11-07,2025-11-07,Dubai - Al Quoz,C0073,Silver Line Building Contracting LLC,100169136665660,,BuildMax Conduit 20mm,6,177.23,7.5,983.63,49.18,1032.81,S04,2026-01-06,missing SKU
+INV-12092,2025-11-21,2025-11-21,Dubai - Al Quoz,C0179,Al Safa Building Materials Trading,100067645739889,SKU0091,Prime Aggregate 20mm 1T,-1,126.15,0.0,-126.15,-6.31,-132.46,S05,2026-01-20,qty <= 0
+INV-12102,2025-11-21,2025-11-21,Dubai - Al Quoz,C0220,Al Mizan Technical Services LLC,100629795902065,SKU0141,Prime Tile Grout 5kg,-5,120.61,7.5,-603.05,-30.15,-633.2,S06,2025-12-21,qty <= 0
+INV-12164,2025-11-26,2025-11-26,Sharjah - Industrial Area,C0099,Desert Rose Projects LLC,100647431588247,SKU0069,Falcon Ceramic Wall Tile 30x60,-5,101.95,2.5,-509.75,-25.49,-535.24,S02,2025-12-26,qty <= 0
+INV-12182,2025-11-27,2025-11-27,Sharjah - Industrial Area,C0043,Desert Rose Sanitary Ware Trading,100118728027378,,Prime Aggregate 20mm 1T,44,126.15,10.0,4995.54,249.78,5245.32,S01,2025-12-27,missing SKU
+INV-12189,2025-11-27,2025-11-27,Sharjah - Industrial Area,C0138,Al Bustan Contracting LLC,100165292076840,SKU0073,GulfLine OPC Cement 50kg,-5,83.49,0.0,-417.45,-20.87,-438.32,S01,2025-12-27,qty <= 0
+INV-12293,2025-12-09,2025-12-09,Sharjah - Industrial Area,C0280,Bright Way Real Estate Development,100939615800050,SKU0049,Emirates Pro Sand Washed 1T,0,39.1,10.0,0.0,0.0,0.0,S01,2026-02-07,qty <= 0
+INV-12294,2025-12-09,2025-12-09,Sharjah - Industrial Area,C0060,Twin Towers Contracting LLC,100712698429239,,Prime Primer 18L,3,80.37,0.0,241.11,12.06,253.17,S03,2026-03-09,missing SKU
+INV-12379,2025-12-15,2025-12-15,Ajman,C0158,Green Valley Facilities Management LLC,100959840020219,SKU0101,Oasis WC Set,0,629.45,0.0,0.0,0.0,0.0,S08,2026-02-13,qty <= 0
+INV-12484,2025-12-23,2025-12-23,Dubai - Al Quoz,C0144,Metro Contracting LLC,100629954816672,,GulfLine Waterproofing 20kg,13,436.2,0.0,5670.6,283.53,5954.13,S04,2026-01-22,missing SKU
+INV-12507,2025-12-25,2025-12-25,Dubai - Al Quoz,C0104,Royal Arch Contracting LLC,100256869803301,SKU0112,Falcon Waterproofing 20kg,-1,162.6,2.5,-162.6,-8.13,-170.73,S04,2026-01-24,qty <= 0
+INV-12527,2025-12-26,2025-12-26,Sharjah - Industrial Area,C0037,Skyline Contracting LLC,100034905989189,,Oasis Mosaic Sheet,30,79.08,0.0,2372.4,118.62,2491.02,S02,2026-01-25,missing SKU
+INV-12545,2025-12-29,2025-12-29,Ajman,C0251,Royal Arch Real Estate Development,100364000557819,,GulfLine Ceramic Wall Tile 30x60,9,81.88,0.0,736.92,36.85,773.77,S08,2026-02-27,missing SKU
+INV-12606,2026-01-02,2026-01-02,Ajman,C0257,Blue Gulf Sanitary Ware Trading,100934932125816,,Prime Aggregate 20mm 1T,40,126.15,10.0,4541.4,227.07,4768.47,S08,2026-03-03,missing SKU
+INV-12669,2026-01-08,2026-01-08,Sharjah - Industrial Area,C0057,Bright Way Building Contracting LLC,100209346608694,,GulfLine Aggregate 20mm 1T,19,68.82,7.5,1209.51,60.48,1269.99,S02,2026-03-09,missing SKU
+INV-12748,2026-01-13,2026-01-13,Dubai - Al Quoz,C0277,Summit Facilities Management LLC,100470188834027,SKU0013,Falcon Sand Washed 1T,-5,65.23,7.5,-326.15,-16.31,-342.46,S04,2026-03-14,qty <= 0
+INV-12749,2026-01-13,2026-01-13,Ajman,C0237,Gateway Real Estate Development,100591493617258,,Oasis MCB 32A,11,159.22,2.5,1707.63,85.38,1793.01,S08,2026-03-14,missing SKU
+INV-12819,2026-01-17,2026-01-17,Dubai - Al Quoz,C0126,Horizon Building Contracting LLC,100514786703685,,Falcon Rebar 10mm 12m,4,258.79,10.0,931.64,46.58,978.22,S04,2026-03-18,missing SKU
+INV-12880,2026-01-21,2026-01-21,Sharjah - Industrial Area,C0105,Skyline General Contracting Co.,100070223932111,,Emirates Pro Ceramic Wall Tile 30x60,19,118.58,0.0,2253.02,112.65,2365.67,S02,2026-02-20,missing SKU
+INV-12897,2026-01-23,2026-01-23,Dubai - Al Quoz,C0062,Royal Arch Hardware Trading LLC,100146429029707,,Prime Aggregate 20mm 1T,27,126.15,2.5,3320.9,166.04,3486.94,S05,2026-04-23,missing SKU
+INV-12981,2026-01-29,2026-01-29,Sharjah - Industrial Area,C0290,Pearl Bay Facilities Management LLC,100502345837972,SKU0060,Falcon LED Panel 60x60,-5,465.25,7.5,-2326.25,-116.31,-2442.56,S01,2026-02-28,qty <= 0
+INV-13151,2026-02-10,2026-02-10,Dubai - Al Quoz,C0126,Horizon Building Contracting LLC,100514786703685,,Prime Aggregate 20mm 1T,28,126.15,2.5,3443.9,172.2,3616.1,S04,2026-04-11,missing SKU
+INV-13204,2026-02-13,2026-02-13,Sharjah - Industrial Area,C0122,Royal Arch Building Materials Trading,100676033898543,SKU0013,Falcon Sand Washed 1T,-5,65.23,0.0,-326.15,-16.31,-342.46,S01,2026-03-15,qty <= 0
+INV-13229,2026-02-16,2026-02-16,Sharjah - Industrial Area,C0283,Twin Towers Real Estate Development,100176579356843,,Falcon Waterproofing 20kg,45,252.24,0.0,11350.8,567.54,11918.34,S02,2026-03-18,missing SKU
+INV-13261,2026-02-17,2026-02-17,Ajman,C0046,Metro Projects LLC,100912008917509,,Oasis MCB 32A,5,159.22,0.0,796.1,39.81,835.91,S08,2026-05-18,missing SKU
+INV-13318,2026-02-23,2026-02-23,Sharjah - Industrial Area,C0223,Al Hamra Real Estate Development,100199820992060,SKU0024,Falcon LED Panel 60x60,0,116.72,0.0,0.0,0.0,0.0,S01,2026-04-24,qty <= 0
+INV-13344,2026-02-26,2026-02-26,Ajman,C0076,Al Waha General Contracting Co.,100461336342712,,Emirates Pro Sand Washed 1T,18,39.1,0.0,703.8,35.19,738.99,S08,2026-03-28,missing SKU
+INV-13412,2026-03-04,2026-03-04,Sharjah - Industrial Area,C0069,Twin Towers Sanitary Ware Trading,100477272403947,SKU0103,BuildMax Ready Plaster 25kg,-1,137.55,7.5,-137.55,-6.88,-144.43,S01,2026-05-03,qty <= 0
+INV-13437,2026-03-06,2026-03-06,Sharjah - Industrial Area,C0159,Al Waha Contracting LLC,100072611789641,,Oasis Granite Tile 60x60,13,116.71,5.0,1441.37,72.07,1513.44,S01,2026-06-04,missing SKU
+INV-13464,2026-03-10,2026-03-10,Sharjah - Industrial Area,C0252,Coral General Contracting Co.,100669729601920,SKU0148,Prime Putty 20kg,-1,134.89,2.5,-134.89,-6.74,-141.63,S03,2026-03-10,qty <= 0
+INV-13497,2026-03-13,2026-03-13,Dubai - Al Quoz,C0144,Metro Contracting LLC,100629954816672,SKU0146,Prime Rebar 10mm 12m,-1,139.42,0.0,-139.42,-6.97,-146.39,S04,2026-04-12,qty <= 0
+INV-13584,2026-03-24,2026-03-24,Sharjah - Industrial Area,C0069,Twin Towers Sanitary Ware Trading,100477272403947,SKU0052,GulfLine Waterproofing 20kg,-1,436.2,0.0,-436.2,-21.81,-458.01,S01,2026-05-23,qty <= 0
+INV-13626,2026-03-27,2026-03-27,Sharjah - Industrial Area,C0122,Royal Arch Building Materials Trading,100676033898543,SKU0073,GulfLine OPC Cement 50kg,-1,83.49,5.0,-83.49,-4.17,-87.66,S01,2026-04-26,qty <= 0
+INV-13755,2026-04-06,2026-04-06,Sharjah - Industrial Area,C0159,Al Waha Contracting LLC,100072611789641,,Prime Tile Grout 5kg,11,120.61,7.5,1227.21,61.36,1288.57,S01,2026-07-05,missing SKU
+INV-13457,2026-04-08,2026-03-09,Dubai - Al Quoz,C0220,Al Mizan Technical Services LLC,100629795902065,SKU0066,Falcon Switch Socket 13A,-5,183.74,0.0,-918.7,-45.94,-964.64,S06,2026-04-08,qty <= 0
+INV-13875,2026-04-17,2026-04-17,Sharjah - Industrial Area,C0079,Metro Hardware Trading LLC,100710931126826,SKU0021,Emirates Pro Tile Grout 5kg,-1,153.88,0.0,-153.88,-7.69,-161.57,S02,2026-06-16,qty <= 0
+INV-13908,2026-04-20,2026-04-20,Dubai - Al Quoz,C0272,Crescent Building Materials Trading,100887524024409,,Prime Primer 18L,12,80.37,7.5,892.11,44.61,936.72,S05,2026-05-20,missing SKU
+INV-13924,2026-04-21,2026-04-21,Dubai - Al Quoz,C0018,Skyline Real Estate Development,100818963509307,,Emirates Pro Ceramic Wall Tile 30x60,11,118.58,10.0,1173.94,58.7,1232.64,S04,2026-06-20,missing SKU
+INV-13633,2026-04-24,2026-03-27,Ajman,C0237,Gateway Real Estate Development,100591493617258,,GulfLine Aggregate 20mm 1T,40,68.82,0.0,2752.8,137.64,2890.44,S08,2026-05-26,missing SKU
+INV-14029,2026-04-28,2026-04-28,Dubai - Al Quoz,C0126,Horizon Building Contracting LLC,100514786703685,,Falcon Waterproofing 20kg,2,376.03,5.0,714.46,35.72,750.18,S04,2026-06-27,missing SKU
+INV-14038,2026-04-29,2026-04-29,Ajman,C0264,Al Bustan Sanitary Ware Trading,100971681818717,SKU0082,Falcon Waterproofing 20kg,-5,193.17,0.0,-965.85,-48.29,-1014.14,S08,2026-07-28,qty <= 0
+INV-14051,2026-04-29,2026-04-29,Sharjah - Industrial Area,C0122,Royal Arch Building Materials Trading,100676033898543,,Prime White Cement 40kg,10,109.55,10.0,985.95,49.3,1035.25,S01,2026-05-29,missing SKU
+INV-14122,2026-05-06,2026-05-06,Sharjah - Industrial Area,C0278,Emirates Star Real Estate Development,100052357230356,SKU0060,Falcon LED Panel 60x60,0,465.25,0.0,0.0,0.0,0.0,S02,2026-06-05,qty <= 0
+INV-14197,2026-05-12,2026-05-12,Sharjah - Industrial Area,C0223,Al Hamra Real Estate Development,100199820992060,SKU0079,Falcon White Cement 40kg,-1,61.87,7.5,-61.87,-3.09,-64.96,S01,2026-07-11,qty <= 0
+INV-14199,2026-05-12,2026-05-12,Dubai - Al Quoz,C0120,Royal Arch Sanitary Ware Trading,100688911930283,,Oasis Putty 20kg,5,320.89,0.0,1604.45,80.22,1684.67,S05,2026-07-11,missing SKU
+INV-14215,2026-05-13,2026-05-13,Sharjah - Industrial Area,C0090,Metro General Contracting Co.,100514124883359,SKU0045,Oasis Granite Tile 60x60,-1,116.71,5.0,-116.71,-5.84,-122.55,S01,2026-08-11,qty <= 0
+INV-14319,2026-05-21,2026-05-21,Dubai - Al Quoz,C0031,Al Mizan Building Contracting LLC,100372557743342,,Falcon Sand Washed 1T,15,68.35,0.0,1025.25,51.26,1076.51,S06,2026-06-20,missing SKU
+INV-14435,2026-06-03,2026-06-03,Dubai - Al Quoz,C0129,Al Safa Real Estate Development,100523644127873,SKU0150,BuildMax Cable 2.5mm 100m,0,285.81,10.0,0.0,0.0,0.0,S05,2026-09-01,qty <= 0
+INV-14442,2026-06-03,2026-06-03,Dubai - Al Quoz,C0018,Skyline Real Estate Development,100818963509307,SKU0027,Emirates Pro Mosaic Sheet,0,28.34,0.0,0.0,0.0,0.0,S04,2026-08-02,qty <= 0
+INV-14456,2026-06-04,2026-06-04,Sharjah - Industrial Area,C0122,Royal Arch Building Materials Trading,100676033898543,,Oasis Mosaic Sheet,32,36.26,10.0,1044.29,52.21,1096.5,S01,2026-07-04,missing SKU
+INV-14468,2026-06-06,2026-06-06,Dubai - Al Quoz,C0275,Al Reem Facilities Management LLC,100734725009883,SKU0039,Emirates Pro Ceramic Wall Tile 30x60,0,135.61,0.0,0.0,0.0,0.0,S06,2026-07-06,qty <= 0
+INV-14483,2026-06-08,2026-06-08,Sharjah - Industrial Area,C0122,Royal Arch Building Materials Trading,100676033898543,SKU0147,Oasis Mosaic Sheet,0,79.08,0.0,0.0,0.0,0.0,S01,2026-07-08,qty <= 0
+INV-14293,2026-06-18,2026-05-20,Dubai - Al Quoz,C0126,Horizon Building Contracting LLC,100514786703685,SKU0025,Falcon Tile Adhesive 20kg,0,147.52,10.0,0.0,0.0,0.0,S04,2026-07-19,qty <= 0
+INV-14629,2026-06-19,2026-06-19,Ajman,C0261,Twin Towers Building Contracting LLC,100672118459028,SKU0067,BuildMax Ready Plaster 25kg,0,65.26,0.0,0.0,0.0,0.0,S07,2026-06-19,qty <= 0
+INV-14699,2026-06-26,2026-06-26,Ajman,C0251,Royal Arch Real Estate Development,100364000557819,,Falcon Sand Washed 1T,13,65.23,2.5,826.79,41.34,868.13,S08,2026-08-25,missing SKU
+INV-14731,2026-06-27,2026-06-27,Ajman,C0297,Silver Line Projects LLC,100642201410601,,Oasis Granite Tile 60x60,12,116.71,0.0,1400.52,70.03,1470.55,S08,2026-08-26,missing SKU
+INV-14746,2026-06-30,2026-06-30,Ajman,C0265,Desert Rose Building Contracting LLC,100491272844470,SKU0036,BuildMax Conduit 20mm,-5,177.23,0.0,-886.15,-44.31,-930.46,S07,2026-09-28,qty <= 0
+INV-14905,2026-07-16,2026-07-16,Dubai - Al Quoz,C0066,Coral Facilities Management LLC,100257137490789,SKU0091,Prime Aggregate 20mm 1T,0,126.15,10.0,0.0,0.0,0.0,S05,2026-09-14,qty <= 0
+INV-14992,2026-07-25,2026-07-25,Dubai - Al Quoz,C0219,Al Fajr Hardware Trading LLC,100361473187677,SKU0082,Falcon Waterproofing 20kg,-1,193.17,5.0,-193.17,-9.66,-202.83,S05,2026-08-24,qty <= 0
+INV-15052,2026-07-31,2026-07-31,Sharjah - Industrial Area,C0052,Al Bustan General Contracting Co.,100227660590448,,GulfLine Tile Grout 5kg,27,114.31,0.0,3086.37,154.32,3240.69,S02,2026-09-29,missing SKU
+INV-15081,2026-08-03,2026-08-03,Sharjah - Industrial Area,C0127,Al Nakheel Technical Services LLC,100533082948118,,BuildMax UPVC Pipe 110mm,30,248.98,5.0,7095.93,354.8,7450.73,S02,2026-11-01,missing SKU
+INV-15162,2026-08-11,2026-08-11,Sharjah - Industrial Area,C0051,Palm Coast Sanitary Ware Trading,100291797181545,,BuildMax GI Sheet 1.2mm,9,56.75,10.0,459.68,22.98,482.66,S02,2026-10-10,missing SKU
+INV-15276,2026-08-21,2026-08-21,Dubai - Al Quoz,C0171,Al Safa Facilities Management LLC,100542701593434,SKU0026,Prime MS Angle 50x50,-1,187.35,0.0,-187.35,-9.37,-196.72,S06,2026-11-19,qty <= 0
+INV-15292,2026-08-24,2026-08-24,Dubai - Al Quoz,C0262,Union Real Estate Development,100306951528636,,Oasis MCB 32A,1,159.22,2.5,155.24,7.76,163.0,S06,2026-09-23,missing SKU
+INV-15294,2026-08-24,2026-08-24,Dubai - Al Quoz,C0055,Bright Way Sanitary Ware Trading,100174813223317,SKU0123,Emirates Pro Porcelain Tile 60x60,0,115.96,0.0,0.0,0.0,0.0,S06,2026-09-23,qty <= 0
+INV-15399,2026-09-03,2026-09-03,Ajman,C0241,Al Safa Sanitary Ware Trading,100840783431905,SKU0099,Emirates Pro Ceramic Wall Tile 30x60,-1,118.58,2.5,-118.58,-5.93,-124.51,S08,2026-10-03,qty <= 0
+INV-15401,2026-09-03,2026-09-03,Sharjah - Industrial Area,C0222,Gateway Building Contracting LLC,100596686352361,SKU0118,Oasis Putty 20kg,0,320.89,10.0,0.0,0.0,0.0,S01,2026-12-02,qty <= 0
+INV-15456,2026-09-08,2026-09-08,Sharjah - Industrial Area,C0181,Coral Real Estate Development,100222363356089,,Falcon Tile Adhesive 20kg,8,147.52,10.0,1062.14,53.11,1115.25,S02,2026-10-08,missing SKU
+INV-15495,2026-09-10,2026-09-10,Dubai - Al Quoz,C0220,Al Mizan Technical Services LLC,100629795902065,SKU0110,Falcon Rebar 10mm 12m,0,258.79,0.0,0.0,0.0,0.0,S06,2026-10-10,qty <= 0
+INV-15518,2026-09-11,2026-09-11,Ajman,C0146,Al Manar Real Estate Development,100527003765513,SKU0052,GulfLine Waterproofing 20kg,-5,436.2,0.0,-2181.0,-109.05,-2290.05,S08,2026-10-11,qty <= 0
+INV-15565,2026-09-16,2026-09-16,Sharjah - Industrial Area,C0215,Gateway General Contracting Co.,100846498708735,,GulfLine Waterproofing 20kg,29,436.2,0.0,12649.8,632.49,13282.29,S02,2026-09-16,missing SKU
+INV-15574,2026-09-16,2026-09-16,Dubai - Al Quoz,C0253,Palm Coast General Contracting Co.,100650473312961,,Falcon Sand Washed 1T,21,65.23,10.0,1232.85,61.64,1294.49,S06,2026-10-16,missing SKU
+INV-15710,2026-09-28,2026-09-28,Ajman,C0075,Royal Arch Technical Services LLC,100499545142105,SKU0029,GulfLine WC Set,0,774.78,10.0,0.0,0.0,0.0,S07,2026-11-27,qty <= 0
+INV-15733,2026-09-30,2026-09-30,Sharjah - Industrial Area,C0057,Bright Way Building Contracting LLC,100209346608694,,Falcon Ceramic Wall Tile 30x60,11,101.95,7.5,1037.34,51.87,1089.21,S02,2026-11-29,missing SKU
+INV-15740,2026-09-30,2026-09-30,Dubai - Al Quoz,C0144,Metro Contracting LLC,100629954816672,SKU0009,Prime Ceramic Wall Tile 30x60,-1,109.51,7.5,-109.51,-5.48,-114.99,S04,2026-10-30,qty <= 0
+INV-15849,2026-10-08,2026-10-08,Sharjah - Industrial Area,C0159,Al Waha Contracting LLC,100072611789641,,Oasis Granite Tile 60x60,35,116.71,0.0,4084.85,204.24,4289.09,S01,2027-01-06,missing SKU
+INV-16002,2026-10-19,2026-10-19,Sharjah - Industrial Area,C0242,Summit Building Contracting LLC,100624818255683,SKU0066,Falcon Switch Socket 13A,-5,183.74,2.5,-918.7,-45.94,-964.64,S01,2027-01-17,qty <= 0
+INV-16083,2026-10-23,2026-10-23,Dubai - Al Quoz,C0302,GREEN VALLEY PROJECTS,100358402053161,,Oasis Porcelain Tile 60x60,43,79.55,2.5,3335.13,166.76,3501.89,S04,2026-11-22,missing SKU
+INV-16114,2026-10-27,2026-10-27,Dubai - Al Quoz,C0126,Horizon Building Contracting LLC,100514786703685,,BuildMax Water Heater 50L,30,23.66,0.0,709.8,35.49,745.29,S04,2026-12-26,missing SKU
+INV-16341,2026-11-10,2026-11-10,Dubai - Al Quoz,C0220,Al Mizan Technical Services LLC,100629795902065,,Falcon Waterproofing 20kg,3,376.03,0.0,1128.09,56.4,1184.49,S06,2026-12-10,missing SKU
+INV-16342,2026-11-10,2026-11-10,Ajman,C0002,Green Valley General Contracting Co.,100252948632732,SKU0142,Falcon Waterproofing 20kg,-1,376.03,0.0,-376.03,-18.8,-394.83,S07,2026-12-10,qty <= 0
+INV-16377,2026-11-11,2026-11-11,Dubai - Al Quoz,C0133,Sea Breeze Contracting LLC,100659435870472,SKU0112,Falcon Waterproofing 20kg,0,162.6,0.0,0.0,0.0,0.0,S04,2027-01-10,qty <= 0
+INV-16403,2026-11-13,2026-11-13,Dubai - Al Quoz,C0195,Royal Arch Facilities Management LLC,100959088942518,,Falcon Waterproofing 20kg,6,376.03,0.0,2256.18,112.81,2368.99,S04,2026-11-13,missing SKU
+INV-16433,2026-11-16,2026-11-16,Sharjah - Industrial Area,C0138,Al Bustan Contracting LLC,100165292076840,SKU0026,Prime MS Angle 50x50,-5,187.35,7.5,-936.75,-46.84,-983.59,S01,2026-12-16,qty <= 0

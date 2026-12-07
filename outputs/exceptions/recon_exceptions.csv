@@ -1,0 +1,78 @@
+txn_id,value_date,customer_id,amount_aed,type,detail
+BNK000104,2025-08-09,C0122,2729.45,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK000125,2025-08-15,C0220,-21304.0,RETURNED_CHEQUE,Cheque 500036 returned; receipt reversed
+BNK000283,2025-09-08,C0002,10176.88,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK000314,2025-09-12,C0197,-5451.49,RETURNED_CHEQUE,Cheque 500086 returned; receipt reversed
+BNK000400,2025-09-22,C0059,5419.3,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK000588,2025-10-10,C0073,6568.64,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK000646,2025-10-15,C0073,2479.72,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK000744,2025-10-25,C0003,1248.95,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK000808,2025-10-31,C0073,1347.76,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK000818,2025-11-01,C0206,-7200.74,RETURNED_CHEQUE,Cheque 500114 returned; receipt reversed
+BNK000918,2025-11-11,C0007,3461.57,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK000927,2025-11-12,C0134,28743.82,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK000974,2025-11-16,C0106,-8817.29,RETURNED_CHEQUE,Cheque 500097 returned; receipt reversed
+BNK001121,2025-11-29,C0023,8714.19,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK001144,2025-12-01,C0105,-55854.44,RETURNED_CHEQUE,Cheque 500198 returned; receipt reversed
+BNK001357,2025-12-20,C0106,-17162.32,RETURNED_CHEQUE,Cheque 500140 returned; receipt reversed
+BNK001398,2025-12-22,C0006,-11802.07,RETURNED_CHEQUE,Cheque 500155 returned; receipt reversed
+BNK001489,2025-12-28,C0007,19338.89,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK001809,2026-01-20,C0073,10474.22,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK001894,2026-01-26,C0029,8738.92,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK001979,2026-02-01,C0063,7370.08,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK001984,2026-02-02,C0106,-13267.4,RETURNED_CHEQUE,Cheque 500213 returned; receipt reversed
+BNK001994,2026-02-02,C0024,4150.76,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK002075,2026-02-10,C0058,-3267.55,RETURNED_CHEQUE,Cheque 500210 returned; receipt reversed
+BNK002103,2026-02-13,C0087,3691.25,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK002189,2026-02-20,C0063,3180.36,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK002263,2026-02-27,C0073,9776.28,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK002286,2026-03-01,C0073,-16674.56,RETURNED_CHEQUE,Cheque 500315 returned; receipt reversed
+BNK002398,2026-03-09,C0073,2803.64,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK002469,2026-03-15,C0087,8913.2,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK002551,2026-03-22,C0206,2104.02,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK002645,2026-03-29,C0023,55633.23,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK002666,2026-03-31,C0063,529.83,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK002702,2026-04-03,C0073,16120.91,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK002756,2026-04-07,C0040,-6899.49,RETURNED_CHEQUE,Cheque 500323 returned; receipt reversed
+BNK002759,2026-04-07,C0023,23631.23,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK002792,2026-04-10,C0023,12251.5,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK002846,2026-04-14,C0218,-12307.5,RETURNED_CHEQUE,Cheque 500336 returned; receipt reversed
+BNK002870,2026-04-16,C0023,13731.39,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK002877,2026-04-16,C0073,822.28,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK002934,2026-04-21,C0073,6282.2,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK003105,2026-05-07,C0073,44612.48,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK003112,2026-05-07,C0023,3031.1,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK003179,2026-05-14,C0023,3959.16,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK003188,2026-05-14,C0024,4901.66,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK003244,2026-05-19,C0029,10543.21,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK003297,2026-05-24,C0008,-2982.27,RETURNED_CHEQUE,Cheque 500409 returned; receipt reversed
+BNK003385,2026-06-02,C0206,10347.26,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK003402,2026-06-04,C0024,3105.65,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK003491,2026-06-12,C0233,-18189.51,RETURNED_CHEQUE,Cheque 500467 returned; receipt reversed
+BNK003825,2026-07-10,C0040,-7087.1,RETURNED_CHEQUE,Cheque 500455 returned; receipt reversed
+BNK003858,2026-07-14,C0073,18144.35,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK003917,2026-07-20,C0159,-45810.8,RETURNED_CHEQUE,Cheque 500461 returned; receipt reversed
+BNK003921,2026-07-20,C0057,33261.09,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK003922,2026-07-20,C0073,7502.79,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK003953,2026-07-23,C0007,46227.62,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK003989,2026-07-26,C0073,26592.95,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK003992,2026-07-26,C0057,2675.21,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK004096,2026-08-05,C0002,2833.45,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK004170,2026-08-12,C0023,4447.48,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK004189,2026-08-13,C0002,6923.17,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK004222,2026-08-16,C0002,1211.64,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK004225,2026-08-17,C0023,7321.58,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK004293,2026-08-23,C0057,12831.04,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK004355,2026-08-29,C0058,-13050.1,RETURNED_CHEQUE,Cheque 500547 returned; receipt reversed
+BNK004422,2026-09-05,C0023,6893.46,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK004638,2026-09-25,C0036,-16510.61,RETURNED_CHEQUE,Cheque 500595 returned; receipt reversed
+BNK004667,2026-09-27,C0086,-4712.94,RETURNED_CHEQUE,Cheque 500645 returned; receipt reversed
+BNK004683,2026-09-29,C0159,-2678.09,RETURNED_CHEQUE,Cheque 500564 returned; receipt reversed
+BNK004906,2026-10-22,C0126,-8900.69,RETURNED_CHEQUE,Cheque 500641 returned; receipt reversed
+BNK004957,2026-10-28,C0197,-10370.64,RETURNED_CHEQUE,Cheque 500670 returned; receipt reversed
+BNK005105,2026-11-10,C0076,-2032.46,RETURNED_CHEQUE,Cheque 500674 returned; receipt reversed
+BNK005228,2026-11-21,C0073,4220.22,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK005229,2026-11-21,C0073,7004.88,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK005243,2026-11-23,C0141,14355.6,UNAPPLIED_CASH,Customer has no open invoices; held on account
+BNK005284,2026-11-26,C0173,474.7,UNAPPLIED_CASH,Paid more than open invoices; held on account
+BNK005303,2026-11-28,C0044,-7504.69,RETURNED_CHEQUE,Cheque 500671 returned; receipt reversed

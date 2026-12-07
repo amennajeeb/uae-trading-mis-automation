@@ -1,0 +1,8 @@
+pandas
+numpy
+faker
+rapidfuzz
+openpyxl
+sqlalchemy
+psycopg2-binary
+statsmodels

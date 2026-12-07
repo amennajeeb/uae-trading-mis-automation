@@ -1,0 +1,5 @@
+method,allocations,receipts,amount_aed,share_of_receipts_aed_pct
+COMBINED,128,60,1703390.89,2.3
+EXACT_AMOUNT,3045,3045,43560878.47,59.8
+FIFO,493,328,2902133.45,4.0
+INVOICE_REF,1857,1857,24127365.84,33.1

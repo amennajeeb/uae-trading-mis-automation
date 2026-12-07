@@ -1,0 +1,21 @@
+supplier_id,supplier_name,country,lead_time_days
+SUP001,Supplier 01 (India),India,22
+SUP002,Supplier 02 (China),China,53
+SUP003,Supplier 03 (India),India,30
+SUP004,Supplier 04 (India),India,25
+SUP005,Supplier 05 (UAE),UAE,3
+SUP006,Supplier 06 (Turkey),Turkey,39
+SUP007,Supplier 07 (India),India,26
+SUP008,Supplier 08 (India),India,33
+SUP009,Supplier 09 (UAE),UAE,7
+SUP010,Supplier 10 (China),China,54
+SUP011,Supplier 11 (China),China,53
+SUP012,Supplier 12 (Turkey),Turkey,27
+SUP013,Supplier 13 (China),China,44
+SUP014,Supplier 14 (India),India,27
+SUP015,Supplier 15 (China),China,47
+SUP016,Supplier 16 (UAE),UAE,3
+SUP017,Supplier 17 (China),China,48
+SUP018,Supplier 18 (UAE),UAE,4
+SUP019,Supplier 19 (India),India,31
+SUP020,Supplier 20 (China),China,52

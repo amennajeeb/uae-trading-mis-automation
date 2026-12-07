@@ -1,0 +1,16 @@
+issue,file,rows_affected,how_to_detect
+"Duplicate customer records (variant names, same TRN)",customers.csv / erp_sales.csv,12,Same TRN on two customer_ids; fuzzy name match
+Missing buyer TRN,erp_sales.csv,470,trn blank
+Wrong-length TRN (13 digits instead of 15),erp_sales.csv,230,len(trn) != 15
+VAT not 5% of net,erp_sales.csv,235,abs(vat - net*0.05) > 0.01
+Invoices issued >14 business days after delivery,erp_sales.csv,132,business days between delivery_date and invoice_date > 14
+Zero or negative quantity,erp_sales.csv,71,qty <= 0
+Missing SKU,erp_sales.csv,71,sku blank
+Exact duplicate invoice lines,erp_sales.csv,235,df.duplicated()
+Bank receipts with no invoice number in description,bank_statement.csv,3461,Match on customer + amount + date window
+Combined payments (one transfer for several invoices),bank_statement.csv,61,Amount equals sum of open invoices
+Returned (bounced) PDCs,bank_statement.csv,24,Negative RETURNED CHQ row; reverse the receipt
+Mixed date formats in CRM sheets,crm_salesman.xlsx,1835,Standardise to ISO dates
+"Inconsistent status spelling (Lost/lost, Pending/PENDING)",crm_salesman.xlsx,682,Normalise case before counting
+"Dead-stock SKUs (opening stock, no sales)",stock_movements.csv,12,No SALE movement in last 180 days
+Over-ordered POs (about 2.5x normal),purchase_orders.csv,151,PO qty far above previous month's sales

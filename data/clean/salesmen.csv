@@ -1,0 +1,9 @@
+salesman_id,salesman_name,branch,monthly_target_aed,commission_rate_note
+S01,Rashid Khan,Sharjah - Industrial Area,760000,"slab: <80%=0, 80-100%=1%, >100%=1.5% of collected"
+S02,Anil Menon,Sharjah - Industrial Area,700000,"slab: <80%=0, 80-100%=1%, >100%=1.5% of collected"
+S03,Omar Haddad,Sharjah - Industrial Area,640000,"slab: <80%=0, 80-100%=1%, >100%=1.5% of collected"
+S04,Faisal Iqbal,Dubai - Al Quoz,820000,"slab: <80%=0, 80-100%=1%, >100%=1.5% of collected"
+S05,Joseph Varghese,Dubai - Al Quoz,720000,"slab: <80%=0, 80-100%=1%, >100%=1.5% of collected"
+S06,Tariq Saeed,Dubai - Al Quoz,660000,"slab: <80%=0, 80-100%=1%, >100%=1.5% of collected"
+S07,Suresh Pillai,Ajman,600000,"slab: <80%=0, 80-100%=1%, >100%=1.5% of collected"
+S08,Bilal Ahmed,Ajman,560000,"slab: <80%=0, 80-100%=1%, >100%=1.5% of collected"
