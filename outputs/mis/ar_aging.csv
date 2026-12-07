@@ -1,0 +1,257 @@
+customer_id,customer_name,emirate,customer_type,salesman_id,payment_terms_days,credit_limit_aed,current_aed,d1_30_aed,d31_60_aed,d61_90_aed,d90_plus_aed,total_open_aed,credit_flag
+C0220,Al Mizan Technical Services LLC,Sharjah,contractor,S06,30,50000,302870.81000000006,72333.15,33553.69,11792.89,312589.4700000001,733140.0100000001,OVER LIMIT
+C0236,Silver Line Building Materials Trading,Ajman,retailer,S03,30,100000,169384.05,54136.45,4614.31,47632.25,248434.85,524201.9100000002,OVER LIMIT
+C0172,Union Building Materials Trading,Umm Al Quwain,retailer,S08,60,50000,370868.0,36926.79,14762.75,0.0,205367.40999999995,627924.9500000002,OVER LIMIT
+C0106,Pearl Bay Technical Services LLC,Sharjah,contractor,S05,90,250000,377559.45,3420.25,0.0,0.0,175656.75999999998,556636.46,OVER LIMIT
+C0159,Al Waha Contracting LLC,Dubai,contractor,S01,90,100000,509296.8099999999,18470.04,0.0,29843.73,148561.9,706172.4799999999,OVER LIMIT
+C0218,Pearl Bay Building Contracting LLC,Umm Al Quwain,contractor,S03,90,100000,176272.81,0.0,0.0,0.0,119088.45,295361.25999999995,OVER LIMIT
+C0120,Royal Arch Sanitary Ware Trading,Sharjah,retailer,S05,60,50000,85087.72,7492.39,0.0,0.0,108564.42,201144.53,OVER LIMIT
+C0123,Coral Sanitary Ware Trading,Sharjah,retailer,S08,90,50000,138518.89,0.0,0.0,0.0,105641.06,244159.95,OVER LIMIT
+C0145,Bright Way Building Materials Trading,Dubai,retailer,S02,0,0,0.0,16518.03,0.0,0.0,88137.74,104655.77,
+C0181,Coral Real Estate Development,Ajman,project,S02,30,100000,44989.979999999996,0.0,0.0,0.0,86260.54,131250.52,OVER LIMIT
+C0039,Al Safa Building Contracting LLC,Sharjah,contractor,S04,60,250000,94148.34,0.0,0.0,0.0,80096.6,174244.94,
+C0037,Skyline Contracting LLC,Dubai,contractor,S02,30,100000,0.0,623.83,0.0,34617.96,72885.08,108126.87000000001,OVER LIMIT
+C0235,Union Technical Services LLC,Sharjah,contractor,S03,60,100000,9716.28,15433.65,0.0,0.0,72116.01,97265.93999999999,
+C0058,Al Waha Building Contracting LLC,Fujairah,contractor,S01,60,500000,57909.3,44686.5,0.0,4876.21,69128.81999999999,176600.83,
+C0054,Al Safa Technical Services LLC,Sharjah,contractor,S01,30,50000,66245.74,0.0,13194.05,0.0,67113.67,146553.46,OVER LIMIT
+C0197,Summit General Contracting Co.,Sharjah,contractor,S02,30,500000,59976.880000000005,55488.119999999995,32038.809999999998,0.0,67037.8,214541.61000000002,
+C0223,Al Hamra Real Estate Development,Dubai,project,S01,60,250000,154989.95,5069.45,0.0,0.0,65996.25,226055.65000000005,
+C0005,Al Reem Technical Services LLC,Ajman,contractor,S01,0,0,0.0,2900.09,0.0,0.0,63713.19,66613.28,
+C0195,Royal Arch Facilities Management LLC,Dubai,project,S04,0,0,0.0,35116.939999999995,14340.84,0.0,63482.64,112940.42,
+C0065,Al Mizan Sanitary Ware Trading,Sharjah,retailer,S06,90,100000,147823.86000000002,74474.76,0.0,0.0,63268.58,285567.19999999995,OVER LIMIT
+C0233,Green Valley Technical Services LLC,Dubai,contractor,S05,60,50000,14150.62,0.0,0.0,0.0,61637.3,75787.92,OVER LIMIT
+C0010,Emirates Star Contracting LLC,Ajman,contractor,S08,60,500000,81932.79,0.0,0.0,0.0,58080.490000000005,140013.28000000003,
+C0095,Emirates Star General Contracting Co.,Sharjah,contractor,S06,0,0,0.0,0.0,0.0,0.0,55339.49,55339.49,
+C0179,Al Safa Building Materials Trading,Dubai,retailer,S05,60,250000,29048.18,0.0,0.0,8180.61,54561.03,91789.82,
+C0193,Union Hardware Trading LLC,Dubai,retailer,S04,60,100000,8201.27,12499.05,0.0,0.0,51103.48000000001,71803.8,
+C0099,Desert Rose Projects LLC,Sharjah,project,S02,30,50000,328509.69,30943.66,15886.220000000001,0.0,49341.06,424680.63,OVER LIMIT
+C0257,Blue Gulf Sanitary Ware Trading,Umm Al Quwain,retailer,S08,60,50000,126195.88,58817.64,0.0,5637.5,48783.420000000006,239434.44,OVER LIMIT
+C0258,Horizon General Contracting Co.,Ajman,contractor,S06,60,500000,12398.67,0.0,0.0,0.0,48177.630000000005,60576.3,
+C0126,Horizon Building Contracting LLC,Sharjah,contractor,S04,60,250000,39860.45,0.0,8900.69,0.0,48107.3,96868.43999999999,
+C0105,Skyline General Contracting Co.,Dubai,contractor,S02,30,250000,30474.440000000002,0.0,0.0,18609.05,45561.28,94644.77,
+C0225,Metro Building Materials Trading,Abu Dhabi,retailer,S01,30,250000,0.0,0.0,0.0,0.0,43571.950000000004,43571.950000000004,
+C0040,Al Manar General Contracting Co.,Dubai,contractor,S02,90,50000,67585.27,0.0,0.0,1374.03,42108.689999999995,111067.99,OVER LIMIT
+C0134,Metro Sanitary Ware Trading,Sharjah,retailer,S07,0,0,0.0,0.0,0.0,0.0,41674.78,41674.78,
+C0092,Green Valley Contracting LLC,Sharjah,contractor,S02,30,50000,20654.05,0.0,0.0,0.0,41580.87,62234.92,OVER LIMIT
+C0158,Green Valley Facilities Management LLC,Dubai,project,S08,60,250000,339785.86,112491.37999999999,0.0,0.0,40635.420000000006,492912.66000000003,OVER LIMIT
+C0272,Crescent Building Materials Trading,Dubai,retailer,S05,30,100000,28353.32,22638.28,13847.26,0.0,37562.56,102401.42000000001,OVER LIMIT
+C0281,Metro Facilities Management LLC,Dubai,project,S02,60,500000,82512.55,7386.78,0.0,0.0,35594.67,125494.0,
+C0207,Al Reem Sanitary Ware Trading,Umm Al Quwain,retailer,S07,60,100000,102504.93999999999,27648.68,0.0,0.0,34718.55,164872.17000000004,OVER LIMIT
+C0290,Pearl Bay Facilities Management LLC,Sharjah,project,S01,30,250000,14922.52,10232.22,10621.1,8040.54,34689.57,78505.95,
+C0189,Al Reem Building Contracting LLC,Dubai,contractor,S07,30,100000,21071.03,5801.82,0.0,0.0,34525.05,61397.9,
+C0056,Green Valley Building Materials Trading,Ajman,retailer,S03,90,100000,83029.10999999999,0.0,0.0,0.0,34049.43,117078.53999999998,OVER LIMIT
+C0045,Al Reem Hardware Trading LLC,Ras Al Khaimah,retailer,S02,90,50000,36487.270000000004,0.0,22496.01,0.0,33819.909999999996,92803.19,OVER LIMIT
+C0091,Metro Technical Services LLC,Abu Dhabi,contractor,S01,60,250000,20243.03,0.0,0.0,0.0,32798.92,53041.95,
+C0261,Twin Towers Building Contracting LLC,Sharjah,contractor,S07,0,0,0.0,0.0,0.0,0.0,31547.57,31547.57,
+C0178,Al Bustan Facilities Management LLC,Sharjah,project,S08,90,100000,97399.37,0.0,0.0,0.0,30702.440000000002,128101.81,OVER LIMIT
+C0175,Pearl Bay General Contracting Co.,Dubai,contractor,S05,30,100000,116568.82,50952.21000000001,0.0,0.0,29724.95,197245.97999999998,OVER LIMIT
+C0069,Twin Towers Sanitary Ware Trading,Dubai,retailer,S01,60,250000,95140.89,0.0,0.0,0.0,29511.04,124651.93000000001,
+C0262,Union Real Estate Development,Dubai,project,S06,30,50000,10882.43,0.0,0.0,0.0,29283.79,40166.22,
+C0014,Al Manar Hardware Trading LLC,Dubai,retailer,S04,30,250000,66618.7,7896.05,0.0,0.0,28999.870000000003,103514.62000000001,
+C0036,Al Bustan Building Contracting LLC,Sharjah,contractor,S02,30,500000,0.0,4546.95,0.0,20458.46,28361.59,53367.0,
+C0149,Al Waha Facilities Management LLC,Sharjah,project,S01,60,250000,26616.8,0.0,0.0,0.0,26929.27,53546.07,
+C0128,Summit Contracting LLC,Sharjah,contractor,S07,60,50000,64436.729999999996,12725.63,0.0,0.0,26204.48,103366.84,OVER LIMIT
+C0049,Al Nakheel Contracting LLC,Sharjah,contractor,S08,60,250000,26611.269999999997,0.0,48013.11,3471.46,25727.97,103823.81,
+C0043,Desert Rose Sanitary Ware Trading,Sharjah,retailer,S01,30,100000,45076.94,1172.33,0.0,0.0,25544.25,71793.51999999999,
+C0026,Horizon Sanitary Ware Trading,Fujairah,retailer,S03,30,50000,9933.13,0.0,0.0,0.0,25498.309999999998,35431.439999999995,
+C0266,Coral Building Materials Trading,Dubai,retailer,S01,30,100000,0.0,59575.21,0.0,0.0,25362.72,84937.93,
+C0006,Al Fajr Contracting LLC,Sharjah,contractor,S01,30,500000,11867.5,36171.4,0.0,5983.4,25020.309999999998,79042.61,
+C0245,Al Fajr Facilities Management LLC,Sharjah,project,S01,30,50000,20764.739999999998,33476.759999999995,0.0,0.0,24940.89,79182.38999999998,OVER LIMIT
+C0267,Green Valley Projects LLC,Sharjah,project,S04,30,100000,0.0,0.0,0.0,0.0,24712.989999999998,24712.989999999998,
+C0122,Royal Arch Building Materials Trading,Sharjah,retailer,S01,30,100000,47273.03999999999,29718.86,0.0,0.0,24612.7,101604.6,OVER LIMIT
+C0174,Emirates Star Hardware Trading LLC,Ajman,retailer,S07,60,250000,0.0,0.0,0.0,0.0,24561.72,24561.72,
+C0237,Gateway Real Estate Development,Dubai,project,S08,60,100000,217056.5,0.0,0.0,0.0,23217.7,240274.2,OVER LIMIT
+C0284,Skyline Facilities Management LLC,Dubai,project,S08,90,250000,43509.0,6297.92,0.0,0.0,23011.78,72818.7,
+C0066,Coral Facilities Management LLC,Fujairah,project,S05,60,100000,154379.83000000002,0.0,15382.289999999999,4189.85,22770.86,196722.83000000002,OVER LIMIT
+C0144,Metro Contracting LLC,Umm Al Quwain,contractor,S04,30,250000,15707.68,0.0,22336.33,91.71,21951.17,60086.88999999999,
+C0035,Palm Coast Building Contracting LLC,Sharjah,contractor,S04,30,500000,0.0,0.0,0.0,0.0,21837.87,21837.87,
+C0070,Golden Sands Technical Services LLC,Sharjah,contractor,S03,90,50000,168899.08,9256.18,0.0,7507.09,21470.99,207133.33999999997,OVER LIMIT
+C0280,Bright Way Real Estate Development,Sharjah,project,S01,60,100000,13595.880000000001,4621.3,0.0,0.0,21387.510000000002,39604.69,
+C0115,Al Rawda Sanitary Ware Trading,Sharjah,retailer,S03,90,250000,149820.79,57275.89,0.0,1488.5,21216.12,229801.3,
+C0278,Emirates Star Real Estate Development,Sharjah,project,S02,30,250000,14412.16,38562.21,478.77,0.0,20976.02,74429.16,
+C0004,Al Bustan Hardware Trading LLC,Abu Dhabi,retailer,S03,90,100000,29999.95,8444.89,0.0,0.0,20821.440000000002,59266.28,
+C0082,Palm Coast Hardware Trading LLC,Umm Al Quwain,retailer,S01,90,1000000,91334.09000000001,4321.42,0.0,0.0,20650.9,116306.41000000002,
+C0191,Al Hamra Hardware Trading LLC,Dubai,retailer,S03,0,0,0.0,40278.16,48514.189999999995,4335.45,20379.510000000002,113507.31000000001,
+C0291,Desert Rose Real Estate Development,Dubai,project,S02,60,500000,0.0,0.0,0.0,0.0,19772.26,19772.26,
+C0170,Royal Arch Building Contracting LLC,Sharjah,contractor,S03,60,100000,90532.82999999999,500.13,0.0,443.48,19759.6,111236.04,OVER LIMIT
+C0009,Al Mizan Real Estate Development,Dubai,project,S03,90,250000,87052.33,0.0,27598.0,0.0,18691.42,133341.75,
+C0192,Blue Gulf Building Contracting LLC,Sharjah,contractor,S04,60,500000,20035.82,0.0,0.0,0.0,18521.02,38556.84,
+C0086,Al Reem General Contracting Co.,Dubai,contractor,S06,30,100000,99763.75999999998,0.0,1153.14,4712.94,18506.92,124136.75999999998,OVER LIMIT
+C0269,Twin Towers Projects LLC,Sharjah,project,S07,30,50000,341.89,8904.7,0.0,0.0,18195.34,27441.93,
+C0160,Al Reem Contracting LLC,Sharjah,contractor,S03,90,50000,144888.0,0.0,0.0,0.0,17829.56,162717.56,OVER LIMIT
+C0229,Gateway Building Materials Trading,Dubai,retailer,S01,90,100000,99406.43000000001,0.0,0.0,7418.47,17563.53,124388.43000000001,OVER LIMIT
+C0180,Crescent Contracting LLC,Sharjah,contractor,S01,0,0,17320.62,0.0,42867.22,0.0,17347.12,77534.95999999999,
+C0227,Al Fajr Building Materials Trading,Sharjah,retailer,S05,60,500000,80499.45999999999,0.0,0.0,0.0,17015.87,97515.33000000002,
+C0018,Skyline Real Estate Development,Dubai,project,S04,60,250000,33084.56,28670.969999999998,1838.99,0.0,16936.74,80531.26000000002,
+C0125,Al Hamra Building Materials Trading,Sharjah,retailer,S01,90,500000,11772.21,0.0,0.0,0.0,16788.870000000003,28561.08,
+C0140,Sea Breeze Real Estate Development,Dubai,project,S07,60,250000,132.46,0.0,0.0,0.0,16230.04,16362.5,
+C0016,Bright Way Contracting LLC,Dubai,contractor,S01,90,50000,46695.58,11565.54,0.0,0.0,15916.84,74177.95999999999,OVER LIMIT
+C0021,Emirates Star Building Materials Trading,Dubai,retailer,S07,30,250000,367.74,4832.38,0.0,0.0,15806.95,21007.070000000003,
+C0276,Desert Rose Facilities Management LLC,Sharjah,project,S02,90,500000,94787.02,11726.48,0.0,0.0,15785.39,122298.89000000001,
+C0118,Al Bustan Technical Services LLC,Dubai,contractor,S03,30,1000000,57070.25,0.0,0.0,11440.64,15724.849999999999,84235.73999999999,
+C0293,Al Nakheel Projects LLC,Abu Dhabi,project,S06,60,50000,9436.07,0.0,0.0,0.0,15242.06,24678.129999999997,
+C0153,Horizon Technical Services LLC,Ras Al Khaimah,contractor,S03,30,100000,7397.33,0.0,11398.23,0.0,15069.24,33864.8,
+C0186,Gateway Technical Services LLC,Dubai,contractor,S08,90,250000,37517.07,0.0,0.0,0.0,14815.97,52333.04,
+C0064,Al Safa General Contracting Co.,Sharjah,contractor,S04,30,250000,0.0,0.0,0.0,0.0,14661.75,14661.75,
+C0264,Al Bustan Sanitary Ware Trading,Ras Al Khaimah,retailer,S08,90,50000,194422.23,43443.490000000005,0.0,0.0,14040.169999999998,251905.88999999998,OVER LIMIT
+C0017,Al Nakheel General Contracting Co.,Dubai,contractor,S01,30,100000,9747.66,9389.49,0.0,0.0,13783.3,32920.45,
+C0240,Desert Rose Contracting LLC,Sharjah,contractor,S08,60,50000,1694.64,0.0,0.0,0.0,13563.79,15258.43,
+C0085,Al Fajr Projects LLC,Abu Dhabi,project,S02,60,100000,19289.55,65104.39,0.0,0.0,13532.87,97926.81000000001,
+C0060,Twin Towers Contracting LLC,Sharjah,contractor,S03,90,100000,3588.82,1794.83,0.0,0.0,13233.64,18617.29,
+C0104,Royal Arch Contracting LLC,Dubai,contractor,S04,30,100000,0.0,0.0,0.0,0.0,13199.08,13199.08,
+C0268,Union Projects LLC,Sharjah,project,S02,30,100000,928.27,4097.92,21265.739999999998,0.0,12853.2,39145.13,
+C0067,Silver Line Real Estate Development,Sharjah,project,S03,30,250000,0.0,4794.26,0.0,7504.63,12789.84,25088.730000000003,
+C0241,Al Safa Sanitary Ware Trading,Ajman,retailer,S08,30,250000,30887.09,47996.2,19625.58,0.0,12348.099999999999,110856.97000000002,
+C0196,Al Hamra Sanitary Ware Trading,Ajman,retailer,S01,30,500000,18163.28,16703.55,0.0,0.0,12166.2,47033.03,
+C0050,Golden Sands Sanitary Ware Trading,Ras Al Khaimah,retailer,S08,60,100000,0.0,2049.58,0.0,0.0,11702.95,13752.53,
+C0282,Bright Way Projects LLC,Fujairah,project,S06,60,50000,74192.01000000001,0.0,8824.48,0.0,11407.94,94424.43000000001,OVER LIMIT
+C0228,Al Rawda Building Materials Trading,Sharjah,retailer,S02,60,100000,5175.59,0.0,0.0,0.0,10671.49,15847.08,
+C0286,Green Valley Real Estate Development,Dubai,project,S05,90,50000,123808.83,0.0,572.17,0.0,10504.77,134885.77000000002,OVER LIMIT
+C0044,Skyline Technical Services LLC,Sharjah,contractor,S02,0,0,0.0,9292.94,0.0,7504.69,10181.5,26979.129999999997,
+C0077,Summit Real Estate Development,Ras Al Khaimah,project,S01,30,50000,0.0,13154.41,0.0,0.0,10060.06,23214.469999999998,
+C0231,Al Safa Projects LLC,Sharjah,project,S03,30,100000,13213.07,0.0,0.0,0.0,8640.73,21853.8,
+C0154,Blue Gulf General Contracting Co.,Abu Dhabi,contractor,S02,30,50000,0.0,0.0,0.0,0.0,8405.87,8405.87,
+C0168,Al Hamra Projects LLC,Sharjah,project,S03,60,250000,96147.26000000001,0.0,0.0,17984.75,8289.59,122421.59999999999,
+C0080,Emirates Star Building Contracting LLC,Ajman,contractor,S08,0,0,0.0,0.0,0.0,0.0,8071.969999999999,8071.969999999999,
+C0097,Palm Coast Building Materials Trading,Sharjah,retailer,S03,90,100000,54187.740000000005,0.0,0.0,0.0,8019.950000000001,62207.69,
+C0285,Silver Line General Contracting Co.,Umm Al Quwain,contractor,S06,0,0,0.0,0.0,0.0,0.0,7234.61,7234.61,
+C0008,Al Manar Technical Services LLC,Dubai,contractor,S06,60,50000,27290.74,12648.42,0.0,0.0,7017.49,46956.65,
+C0242,Summit Building Contracting LLC,Dubai,contractor,S01,90,250000,48204.55,18339.3,0.0,0.0,6951.77,73495.62,
+C0239,Al Waha Building Materials Trading,Ajman,retailer,S01,60,250000,4320.47,0.0,0.0,0.0,6864.73,11185.2,
+C0177,Skyline Building Materials Trading,Dubai,retailer,S05,30,1000000,6648.6,0.0,0.0,0.0,6555.78,13204.380000000001,
+C0199,Al Manar Facilities Management LLC,Sharjah,project,S02,90,100000,41817.62,0.0,0.0,0.0,6359.85,48177.47,
+C0210,Gateway Sanitary Ware Trading,Sharjah,retailer,S04,60,250000,21851.65,1403.6,0.0,10189.36,6300.0,39744.61,
+C0252,Coral General Contracting Co.,Dubai,contractor,S03,0,0,0.0,9364.36,0.0,0.0,6019.25,15383.61,
+C0176,Twin Towers Building Materials Trading,Abu Dhabi,retailer,S07,90,50000,108062.11,24141.65,0.0,16719.58,5937.84,154861.18,OVER LIMIT
+C0289,Palm Coast Projects LLC,Dubai,project,S05,60,500000,30332.120000000003,0.0,0.0,0.0,5888.44,36220.56,
+C0212,Silver Line Sanitary Ware Trading,Sharjah,retailer,S01,60,100000,51182.55,0.0,15893.23,0.0,5581.92,72657.70000000001,
+C0216,Al Manar Building Materials Trading,Dubai,retailer,S02,90,500000,15620.61,0.0,0.0,0.0,5419.3,21039.91,
+C0076,Al Waha General Contracting Co.,Umm Al Quwain,contractor,S08,30,100000,19895.97,33127.96,2032.46,0.0,5061.6900000000005,60118.08,
+C0238,Al Nakheel Hardware Trading LLC,Sharjah,retailer,S04,60,250000,39542.03,14206.39,10315.07,9409.52,4784.17,78257.18,
+C0256,Emirates Star Facilities Management LLC,Fujairah,project,S01,60,50000,0.0,1842.2,0.0,0.0,4695.65,6537.849999999999,
+C0079,Metro Hardware Trading LLC,Sharjah,retailer,S02,60,250000,8466.65,1917.76,0.0,735.76,4534.12,15654.29,
+C0062,Royal Arch Hardware Trading LLC,Sharjah,retailer,S05,90,100000,333.9,0.0,0.0,0.0,4494.31,4828.21,
+C0171,Al Safa Facilities Management LLC,Dubai,project,S06,90,100000,32439.410000000003,0.0,0.0,20003.66,4282.450000000001,56725.52,
+C0025,Skyline Sanitary Ware Trading,Sharjah,retailer,S06,60,250000,52507.49,77326.06,0.0,24177.96,4072.26,158083.77,
+C0274,Al Reem Real Estate Development,Sharjah,project,S01,60,50000,14828.43,0.0,0.0,0.0,3966.84,18795.27,
+C0024,Green Valley Building Contracting LLC,Sharjah,contractor,S08,30,50000,35373.42,0.0,50521.84,12763.96,3920.48,102579.7,OVER LIMIT
+C0209,Sea Breeze Hardware Trading LLC,Sharjah,retailer,S05,0,0,0.0,35427.77,0.0,0.0,3672.49,39100.259999999995,
+C0108,Union General Contracting Co.,Umm Al Quwain,contractor,S03,60,250000,80413.56,0.0,0.0,0.0,3430.46,83844.01999999999,
+C0249,Al Mizan Building Materials Trading,Dubai,retailer,S07,60,500000,46024.479999999996,0.0,0.0,2175.15,3368.37,51568.0,
+C0041,Al Rawda Contracting LLC,Dubai,contractor,S05,90,250000,84008.8,0.0,0.0,0.0,3298.98,87307.78,
+C0098,Crescent General Contracting Co.,Dubai,contractor,S07,30,500000,20039.120000000003,2208.99,0.0,0.0,3298.51,25546.62,
+C0074,Summit Technical Services LLC,Dubai,contractor,S03,60,250000,87862.14,0.0,12447.310000000001,233.7,3277.54,103820.69,
+C0031,Al Mizan Building Contracting LLC,Sharjah,contractor,S06,30,250000,28400.21,0.0,0.0,10080.44,3244.65,41725.3,
+C0283,Twin Towers Real Estate Development,Dubai,project,S02,30,100000,1304.02,9517.74,16196.94,0.0,3206.56,30225.260000000002,
+C0046,Metro Projects LLC,Dubai,project,S08,90,100000,39885.94,2307.29,0.0,0.0,3086.45,45279.68,
+C0234,Metro Real Estate Development,Sharjah,project,S07,90,1000000,272543.71,0.0,0.0,3824.61,3014.18,279382.50000000006,
+C0150,Emirates Star Technical Services LLC,Dubai,contractor,S02,30,50000,1980.35,0.0,0.0,0.0,2962.02,4942.37,
+C0055,Bright Way Sanitary Ware Trading,Ajman,retailer,S06,30,50000,0.0,7418.17,0.0,0.0,2571.57,9989.74,
+C0187,Twin Towers Technical Services LLC,Dubai,contractor,S05,90,50000,14448.9,3629.31,10452.27,0.0,2489.39,31019.870000000003,
+C0147,Blue Gulf Hardware Trading LLC,Dubai,retailer,S06,90,100000,13788.949999999999,15632.92,0.0,0.0,2290.05,31711.92,
+C0111,Al Mizan General Contracting Co.,Ajman,contractor,S05,60,1000000,84985.37,14195.44,0.0,0.0,2193.89,101374.7,
+C0204,Gateway Hardware Trading LLC,Ras Al Khaimah,retailer,S04,90,250000,159286.33,0.0,0.0,0.0,2157.66,161443.99,
+C0198,Al Hamra General Contracting Co.,Umm Al Quwain,contractor,S03,30,100000,0.0,502.45,0.0,0.0,2140.95,2643.3999999999996,
+C0135,Al Waha Technical Services LLC,Ajman,contractor,S04,30,100000,9929.26,0.0,0.0,0.0,2049.29,11978.55,
+C0103,Blue Gulf Building Materials Trading,Sharjah,retailer,S01,60,250000,0.0,2510.94,0.0,0.0,2010.35,4521.29,
+C0090,Metro General Contracting Co.,Sharjah,contractor,S01,90,100000,29766.249999999996,0.0,0.0,0.0,1804.26,31570.51,
+C0217,Emirates Star Sanitary Ware Trading,Sharjah,retailer,S04,30,100000,28046.559999999998,47895.06,12499.24,11293.66,1769.65,101504.17000000001,OVER LIMIT
+C0287,Al Bustan Real Estate Development,Fujairah,project,S06,30,250000,14239.53,0.0,0.0,0.0,1315.37,15554.9,
+C0015,Crescent Projects LLC,Ajman,project,S07,30,500000,0.0,23060.04,0.0,0.0,1266.19,24326.23,
+C0248,Pearl Bay Projects LLC,Fujairah,project,S02,0,0,0.0,0.0,0.0,0.0,1260.77,1260.77,
+C0214,Al Mizan Facilities Management LLC,Dubai,project,S07,60,250000,17306.18,0.0,0.0,0.0,1251.51,18557.69,
+C0071,Blue Gulf Real Estate Development,Ajman,project,S01,90,100000,0.0,0.0,0.0,0.0,1249.18,1249.18,
+C0124,Green Valley Hardware Trading LLC,Abu Dhabi,retailer,S04,60,100000,95957.38,0.0,17531.96,0.0,1138.09,114627.43,OVER LIMIT
+C0277,Summit Facilities Management LLC,Sharjah,project,S04,60,250000,74284.87000000001,0.0,0.0,0.0,1116.73,75401.6,
+C0027,Crescent Sanitary Ware Trading,Abu Dhabi,retailer,S07,0,0,0.0,29747.96,0.0,0.0,1027.97,30775.93,
+C0096,Golden Sands Building Contracting LLC,Abu Dhabi,contractor,S01,30,1000000,0.0,0.0,0.0,16290.54,945.42,17235.96,
+C0051,Palm Coast Sanitary Ware Trading,Dubai,retailer,S02,60,100000,0.0,0.0,19829.95,0.0,883.17,20713.12,
+C0203,Sea Breeze Facilities Management LLC,Dubai,project,S08,60,50000,86034.98999999999,0.0,0.0,0.0,694.11,86729.09999999999,OVER LIMIT
+C0075,Royal Arch Technical Services LLC,Dubai,contractor,S07,60,250000,0.0,11392.31,0.0,0.0,663.18,12055.49,
+C0273,Crescent Real Estate Development,Abu Dhabi,project,S03,30,50000,12555.0,0.0,0.0,0.0,510.99,13065.99,
+C0136,Al Manar Sanitary Ware Trading,Sharjah,retailer,S06,30,250000,2455.78,8230.63,0.0,0.0,481.77,11168.18,
+C0011,Crescent Hardware Trading LLC,Sharjah,retailer,S02,60,250000,0.0,811.16,0.0,0.0,402.38,1213.54,
+C0032,Al Mizan Contracting LLC,Umm Al Quwain,contractor,S07,90,50000,0.0,0.0,0.0,0.0,329.11,329.11,
+C0232,Silver Line Hardware Trading LLC,Dubai,retailer,S02,0,0,0.0,0.0,0.0,0.0,271.09,271.09,
+C0162,Palm Coast Technical Services LLC,Sharjah,contractor,S06,90,50000,11109.45,0.0,0.0,0.0,258.45,11367.900000000001,
+C0068,Coral Building Contracting LLC,Sharjah,contractor,S04,60,250000,0.0,0.0,0.0,0.0,151.8,151.8,
+C0222,Gateway Building Contracting LLC,Dubai,contractor,S01,90,50000,244042.42,8782.52,11376.5,0.0,0.0,264201.43999999994,OVER LIMIT
+C0117,Crescent Technical Services LLC,Dubai,contractor,S02,90,250000,153263.57,34524.58,0.0,0.0,0.0,187788.15,
+C0288,Union Facilities Management LLC,Sharjah,project,S03,90,250000,156243.1,3367.94,0.0,12653.91,0.0,172264.94999999998,
+C0132,Al Nakheel Real Estate Development,Sharjah,project,S05,90,50000,126324.84,0.0,0.0,0.0,0.0,126324.84,OVER LIMIT
+C0169,Union Sanitary Ware Trading,Sharjah,retailer,S08,60,250000,123023.43,0.0,0.0,0.0,0.0,123023.43,
+C0163,Bright Way Technical Services LLC,Sharjah,contractor,S05,90,1000000,64057.100000000006,52779.85999999999,1823.29,0.0,0.0,118660.25,
+C0131,Desert Rose Building Materials Trading,Sharjah,retailer,S08,90,50000,97258.82999999999,0.0,13270.18,0.0,0.0,110529.01,OVER LIMIT
+C0002,Green Valley General Contracting Co.,Sharjah,contractor,S07,30,100000,36862.56,0.0,70871.87,0.0,0.0,107734.43,OVER LIMIT
+C0038,Coral Technical Services LLC,Dubai,contractor,S01,30,500000,12825.77,4125.13,0.0,78813.9,0.0,95764.8,
+C0121,Blue Gulf Contracting LLC,Dubai,contractor,S02,60,500000,1232.28,13061.32,79785.98999999999,0.0,0.0,94079.59,
+C0167,Sea Breeze Building Materials Trading,Sharjah,retailer,S03,30,500000,37043.68,13309.330000000002,37748.57,0.0,0.0,88101.58,
+C0296,Summit Hardware Trading LLC,Dubai,retailer,S03,60,100000,56580.4,22482.47,0.0,0.0,0.0,79062.87000000001,
+C0137,Al Fajr Sanitary Ware Trading,Ajman,retailer,S02,30,100000,71370.04,0.0,0.0,0.0,0.0,71370.04,
+C0047,Horizon Real Estate Development,Ras Al Khaimah,project,S02,90,50000,44635.95999999999,22208.13,0.0,0.0,0.0,66844.09,OVER LIMIT
+C0164,Silver Line Contracting LLC,Sharjah,contractor,S06,90,50000,62321.38,0.0,0.0,0.0,0.0,62321.38,OVER LIMIT
+C0184,Al Rawda General Contracting Co.,Dubai,contractor,S08,30,100000,57249.69,0.0,0.0,0.0,0.0,57249.69,
+C0107,Gateway Contracting LLC,Abu Dhabi,contractor,S07,60,50000,52585.619999999995,0.0,0.0,0.0,0.0,52585.619999999995,OVER LIMIT
+C0299,Blue Gulf Projects LLC,Sharjah,project,S05,90,50000,52040.38,0.0,0.0,0.0,0.0,52040.38,OVER LIMIT
+C0255,Palm Coast Facilities Management LLC,Sharjah,project,S05,30,50000,1873.42,46032.47,0.0,0.0,0.0,47905.89,
+C0028,Al Fajr Technical Services LLC,Dubai,contractor,S04,90,100000,46690.69,0.0,0.0,0.0,0.0,46690.69,
+C0084,Royal Arch General Contracting Co.,Dubai,contractor,S01,90,500000,45670.340000000004,0.0,0.0,0.0,0.0,45670.340000000004,
+C0078,Emirates Star Projects LLC,Dubai,project,S08,60,250000,36686.51,0.0,0.0,4070.91,0.0,40757.42,
+C0063,Al Fajr Building Contracting LLC,Sharjah,contractor,S06,90,500000,16366.86,22689.91,0.0,0.0,0.0,39056.770000000004,
+C0221,Desert Rose Hardware Trading LLC,Umm Al Quwain,retailer,S06,90,50000,38833.130000000005,0.0,0.0,0.0,0.0,38833.130000000005,
+C0081,Al Manar Contracting LLC,Sharjah,contractor,S02,0,0,0.0,38606.58,0.0,0.0,0.0,38606.58,
+C0156,Al Hamra Facilities Management LLC,Sharjah,project,S06,60,100000,38446.74,0.0,0.0,0.0,0.0,38446.74,
+C0206,Crescent Building Contracting LLC,Ajman,contractor,S02,60,500000,34853.82,168.78,0.0,0.0,0.0,35022.6,
+C0260,Pearl Bay Hardware Trading LLC,Ajman,retailer,S02,60,100000,34271.07,0.0,0.0,0.0,0.0,34271.07,
+C0270,Al Rawda Facilities Management LLC,Abu Dhabi,project,S03,60,50000,31662.920000000002,0.0,0.0,0.0,0.0,31662.920000000002,
+C0146,Al Manar Real Estate Development,Ajman,project,S08,30,100000,4508.3,25571.629999999997,0.0,0.0,0.0,30079.929999999997,
+C0247,Al Safa Hardware Trading LLC,Sharjah,retailer,S06,60,50000,5806.4,22931.94,0.0,0.0,0.0,28738.339999999997,
+C0265,Desert Rose Building Contracting LLC,Abu Dhabi,contractor,S07,90,1000000,28375.989999999998,0.0,0.0,0.0,0.0,28375.989999999998,
+C0259,Blue Gulf Facilities Management LLC,Abu Dhabi,project,S05,90,250000,0.0,0.0,0.0,24418.8,0.0,24418.8,
+C0138,Al Bustan Contracting LLC,Sharjah,contractor,S01,30,50000,22613.129999999997,0.0,0.0,0.0,0.0,22613.129999999997,
+C0275,Al Reem Facilities Management LLC,Sharjah,project,S06,30,250000,0.0,21859.19,0.0,0.0,0.0,21859.19,
+C0007,Pearl Bay Building Materials Trading,Umm Al Quwain,retailer,S03,60,100000,21833.92,0.0,0.0,0.0,0.0,21833.92,
+C0057,Bright Way Building Contracting LLC,Umm Al Quwain,contractor,S02,60,500000,15175.83,6348.14,0.0,0.0,0.0,21523.969999999998,
+C0246,Al Waha Sanitary Ware Trading,Sharjah,retailer,S03,60,100000,20357.440000000002,0.0,0.0,0.0,0.0,20357.440000000002,
+C0052,Al Bustan General Contracting Co.,Dubai,contractor,S02,60,50000,19799.4,0.0,0.0,0.0,0.0,19799.4,
+C0139,Al Waha Projects LLC,Sharjah,project,S01,30,250000,7732.53,11278.81,0.0,0.0,0.0,19011.34,
+C0254,Al Rawda Real Estate Development,Sharjah,project,S01,90,250000,18979.84,0.0,0.0,0.0,0.0,18979.84,
+C0297,Silver Line Projects LLC,Ajman,project,S08,60,50000,18084.94,0.0,0.0,0.0,0.0,18084.94,
+C0165,Bright Way Hardware Trading LLC,Sharjah,retailer,S07,30,100000,7468.62,10277.25,0.0,0.0,0.0,17745.87,
+C0183,Horizon Hardware Trading LLC,Sharjah,retailer,S03,90,100000,11838.789999999999,0.0,0.0,5798.74,0.0,17637.53,
+C0243,Palm Coast Real Estate Development,Sharjah,project,S06,0,0,0.0,16902.54,0.0,0.0,0.0,16902.54,
+C0129,Al Safa Real Estate Development,Dubai,project,S05,90,500000,16889.7,0.0,0.0,0.0,0.0,16889.7,
+C0113,Twin Towers Hardware Trading LLC,Ajman,retailer,S06,30,500000,14592.05,0.0,0.0,0.0,0.0,14592.05,
+C0208,Al Nakheel Building Materials Trading,Dubai,retailer,S03,60,100000,0.0,14355.6,0.0,0.0,0.0,14355.6,
+C0133,Sea Breeze Contracting LLC,Abu Dhabi,contractor,S04,60,250000,13964.88,0.0,0.0,0.0,0.0,13964.88,
+C0219,Al Fajr Hardware Trading LLC,Sharjah,retailer,S05,30,100000,0.0,13640.16,0.0,0.0,0.0,13640.16,
+C0263,Twin Towers Facilities Management LLC,Sharjah,project,S03,60,50000,11974.68,0.0,0.0,0.0,0.0,11974.68,
+C0211,Blue Gulf Technical Services LLC,Sharjah,contractor,S04,30,250000,11774.99,0.0,0.0,0.0,0.0,11774.99,
+C0250,Al Waha Real Estate Development,Ajman,project,S08,90,50000,11555.51,0.0,0.0,0.0,0.0,11555.51,
+C0294,Silver Line Facilities Management LLC,Abu Dhabi,project,S07,60,50000,0.0,11460.85,0.0,0.0,0.0,11460.85,
+C0188,Al Hamra Contracting LLC,Sharjah,contractor,S03,60,100000,11376.79,0.0,0.0,0.0,0.0,11376.79,
+C0112,Al Manar Projects LLC,Ajman,project,S02,60,250000,11220.2,0.0,0.0,0.0,0.0,11220.2,
+C0201,Royal Arch Projects LLC,Sharjah,project,S08,30,50000,0.0,11037.18,0.0,0.0,0.0,11037.18,
+C0142,Al Rawda Technical Services LLC,Abu Dhabi,contractor,S07,60,50000,6490.25,4329.1,0.0,0.0,0.0,10819.35,
+C0020,Skyline Building Contracting LLC,Umm Al Quwain,contractor,S04,90,250000,747.05,0.0,8917.8,520.78,0.0,10185.63,
+C0003,Al Rawda Building Contracting LLC,Dubai,contractor,S07,0,0,0.0,0.0,0.0,9744.33,0.0,9744.33,
+C0083,Golden Sands Hardware Trading LLC,Dubai,retailer,S06,60,100000,0.0,9440.92,110.85,0.0,0.0,9551.77,
+C0012,Palm Coast Contracting LLC,Dubai,contractor,S06,30,1000000,9011.55,0.0,0.0,0.0,0.0,9011.55,
+C0042,Al Mizan Hardware Trading LLC,Abu Dhabi,retailer,S04,90,100000,8496.66,0.0,0.0,0.0,0.0,8496.66,
+C0230,Horizon Facilities Management LLC,Umm Al Quwain,project,S03,30,500000,8318.5,0.0,0.0,0.0,0.0,8318.5,
+C0073,Silver Line Building Contracting LLC,Dubai,contractor,S04,60,100000,8088.29,0.0,0.0,0.0,0.0,8088.29,
+C0089,Golden Sands Real Estate Development,Ras Al Khaimah,project,S04,90,100000,6905.25,0.0,0.0,0.0,0.0,6905.25,
+C0295,Summit Projects LLC,Ajman,project,S02,30,50000,6024.69,0.0,0.0,0.0,0.0,6024.69,
+C0182,Skyline Projects LLC,Sharjah,project,S02,60,50000,5999.15,0.0,0.0,0.0,0.0,5999.15,
+C0029,Sea Breeze Building Contracting LLC,Sharjah,contractor,S08,90,500000,5901.37,0.0,0.0,0.0,0.0,5901.37,
+C0157,Twin Towers General Contracting Co.,Dubai,contractor,S08,30,250000,0.0,5191.6,668.78,0.0,0.0,5860.38,
+C0100,Gateway Facilities Management LLC,Dubai,project,S08,30,50000,5564.82,0.0,0.0,0.0,0.0,5564.82,
+C0190,Crescent Facilities Management LLC,Abu Dhabi,project,S04,60,500000,5535.55,0.0,0.0,0.0,0.0,5535.55,
+C0109,Pearl Bay Contracting LLC,Sharjah,contractor,S02,90,250000,0.0,0.0,0.0,4069.31,0.0,4069.31,
+C0151,Coral Hardware Trading LLC,Sharjah,retailer,S03,60,50000,1993.47,1320.28,0.0,0.0,0.0,3313.75,
+C0251,Royal Arch Real Estate Development,Dubai,project,S08,60,50000,0.0,0.0,0.0,3012.5,0.0,3012.5,
+C0253,Palm Coast General Contracting Co.,Sharjah,contractor,S06,30,50000,0.0,0.0,2971.25,0.0,0.0,2971.25,
+C0279,Summit Sanitary Ware Trading,Sharjah,retailer,S01,60,250000,2696.78,0.0,0.0,0.0,0.0,2696.78,
+C0088,Al Nakheel Sanitary Ware Trading,Dubai,retailer,S02,60,100000,2399.66,0.0,0.0,0.0,0.0,2399.66,
+C0166,Summit Building Materials Trading,Abu Dhabi,retailer,S05,90,100000,2300.19,0.0,0.0,0.0,0.0,2300.19,
+C0202,Coral Contracting LLC,Dubai,contractor,S01,30,50000,675.69,0.0,0.0,0.0,0.0,675.69,

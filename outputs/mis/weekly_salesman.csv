@@ -1,0 +1,9 @@
+month,salesman_id,salesman_name,branch,monthly_target_aed,invoiced_aed,collected_net_aed,achievement_pct,commission_rate,commission_aed,customers_overdue_90_plus_aed
+2026-11,S08,Bilal Ahmed,Ajman,560000,925443.12,710297.91,126.8,0.015,10654.47,648473.0
+2026-11,S04,Faisal Iqbal,Dubai - Al Quoz,820000,460289.37,856895.05,104.5,0.015,12853.43,423078.0
+2026-11,S01,Rashid Khan,Sharjah - Industrial Area,760000,745267.58,770094.15,101.3,0.015,11551.41,887230.0
+2026-11,S02,Anil Menon,Sharjah - Industrial Area,700000,961101.01,684615.88,97.8,0.01,6846.16,728167.0
+2026-11,S06,Tariq Saeed,Dubai - Al Quoz,660000,628723.31,585574.62,88.7,0.01,5855.75,586585.0
+2026-11,S03,Omar Haddad,Sharjah - Industrial Area,640000,847581.3,510665.1,79.8,0.0,0.0,736503.0
+2026-11,S05,Joseph Varghese,Dubai - Al Quoz,720000,789228.8,380683.76,52.9,0.0,0.0,546592.0
+2026-11,S07,Suresh Pillai,Ajman,600000,461604.26,236731.12,39.5,0.0,0.0,263621.0

@@ -1,0 +1,451 @@
+sku,item_name_en,category,branch,qty_on_hand,stock_value_aed,last_sale_date,days_since_last_sale,avg_daily_sales_90d,days_of_cover,lead_time_days,stock_status
+SKU0123,Emirates Pro Porcelain Tile 60x60,Tiles & Ceramics,Sharjah - Industrial Area,-1.0,-89.38,2026-11-25,5,2.02,0.0,22,Negative stock - check postings
+SKU0107,Falcon Mixer Tap,Plumbing,Dubai - Al Quoz,-3.0,-228.96,2026-11-11,19,0.62,-5.0,48,Negative stock - check postings
+SKU0096,Falcon LED Panel 60x60,Electrical,Ajman,-1.0,-431.83,2026-11-30,0,2.71,0.0,27,Negative stock - check postings
+SKU0100,Emirates Pro Enamel Paint 3.6L,Paints & Coatings,Dubai - Al Quoz,-7.0,-1536.92,2026-11-03,27,0.1,-70.0,47,Negative stock - check postings
+SKU0018,Falcon MCB 32A,Electrical,Ajman,-11.0,-2392.28,2026-11-30,0,0.2,-55.0,44,Negative stock - check postings
+SKU0075,Falcon Granite Tile 60x60,Tiles & Ceramics,Dubai - Al Quoz,-25.0,-2601.0,2026-10-24,37,1.17,-21.0,52,Negative stock - check postings
+SKU0072,GulfLine Conduit 20mm,Electrical,Sharjah - Industrial Area,-24.0,-2981.04,2026-11-30,0,1.11,-22.0,4,Negative stock - check postings
+SKU0051,GulfLine Tile Grout 5kg,Tiles & Ceramics,Ajman,-35.0,-3108.35,2026-11-30,0,1.86,-19.0,47,Negative stock - check postings
+SKU0046,Oasis Primer 18L,Paints & Coatings,Ajman,-29.0,-3705.33,2026-10-23,38,0.88,-33.0,53,Negative stock - check postings
+SKU0095,BuildMax Water Heater 50L,Plumbing,Ajman,-18.0,-4981.5,2026-10-30,31,1.56,-12.0,54,Negative stock - check postings
+SKU0021,Emirates Pro Tile Grout 5kg,Tiles & Ceramics,Ajman,-79.0,-9231.94,2026-11-26,4,1.98,-40.0,44,Negative stock - check postings
+SKU0026,Prime MS Angle 50x50,Steel & Rebar,Ajman,-96.0,-17060.16,2026-11-19,11,2.42,-40.0,52,Negative stock - check postings
+SKU0064,GulfLine Emulsion Paint 18L,Paints & Coatings,Ajman,-58.0,-18688.76,2026-10-07,54,2.16,-27.0,53,Negative stock - check postings
+SKU0090,Oasis MCB 32A,Electrical,Ajman,-212.0,-26733.2,2026-11-30,0,9.49,-22.0,54,Negative stock - check postings
+SKU0092,Prime Binding Wire 20kg,Steel & Rebar,Dubai - Al Quoz,-217.0,-29188.67,2026-11-13,17,4.86,-45.0,25,Negative stock - check postings
+SKU0108,BuildMax Conduit 20mm,Electrical,Ajman,231.0,72570.96,,547,0.0,,3,Dead stock
+SKU0108,BuildMax Conduit 20mm,Electrical,Sharjah - Industrial Area,213.0,66916.08,,547,0.0,,3,Dead stock
+SKU0023,Oasis Water Heater 50L,Plumbing,Dubai - Al Quoz,214.0,64330.54,2026-04-20,224,0.0,,27,Dead stock
+SKU0020,Prime Binding Wire 20kg,Steel & Rebar,Ajman,239.0,60000.95,,547,0.0,,48,Dead stock
+SKU0044,GulfLine Rebar 12mm 12m,Steel & Rebar,Dubai - Al Quoz,254.0,52430.68,,547,0.0,,39,Dead stock
+SKU0008,BuildMax Rebar 12mm 12m,Steel & Rebar,Dubai - Al Quoz,321.0,50926.65,,547,0.0,,47,Dead stock
+SKU0044,GulfLine Rebar 12mm 12m,Steel & Rebar,Ajman,243.0,50160.06,,547,0.0,,39,Dead stock
+SKU0130,BuildMax Enamel Paint 3.6L,Paints & Coatings,Sharjah - Industrial Area,176.0,44496.32,,547,0.0,,52,Dead stock
+SKU0061,Falcon Tile Adhesive 20kg,Cement & Aggregates,Ajman,254.0,40076.12,,547,0.0,,31,Dead stock
+SKU0061,Falcon Tile Adhesive 20kg,Cement & Aggregates,Dubai - Al Quoz,235.0,37078.3,,547,0.0,,31,Dead stock
+SKU0037,Falcon OPC Cement 50kg,Cement & Aggregates,Ajman,257.0,36270.41,,547,0.0,,3,Dead stock
+SKU0108,BuildMax Conduit 20mm,Electrical,Dubai - Al Quoz,111.0,34871.76,,547,0.0,,3,Dead stock
+SKU0007,Falcon White Cement 40kg,Cement & Aggregates,Ajman,276.0,34138.44,,547,0.0,,7,Dead stock
+SKU0020,Prime Binding Wire 20kg,Steel & Rebar,Sharjah - Industrial Area,126.0,31632.3,,547,0.0,,48,Dead stock
+SKU0072,GulfLine Conduit 20mm,Electrical,Ajman,241.0,29934.61,2026-05-15,199,0.0,,4,Dead stock
+SKU0044,GulfLine Rebar 12mm 12m,Steel & Rebar,Sharjah - Industrial Area,138.0,28485.96,,547,0.0,,39,Dead stock
+SKU0130,BuildMax Enamel Paint 3.6L,Paints & Coatings,Ajman,111.0,28063.02,,547,0.0,,52,Dead stock
+SKU0135,GulfLine Granite Tile 60x60,Tiles & Ceramics,Sharjah - Industrial Area,238.0,24611.58,,547,0.0,,52,Dead stock
+SKU0037,Falcon OPC Cement 50kg,Cement & Aggregates,Sharjah - Industrial Area,170.0,23992.1,,547,0.0,,3,Dead stock
+SKU0130,BuildMax Enamel Paint 3.6L,Paints & Coatings,Dubai - Al Quoz,94.0,23765.08,,547,0.0,,52,Dead stock
+SKU0135,GulfLine Granite Tile 60x60,Tiles & Ceramics,Dubai - Al Quoz,229.0,23680.89,,547,0.0,,52,Dead stock
+SKU0020,Prime Binding Wire 20kg,Steel & Rebar,Dubai - Al Quoz,87.0,21841.35,,547,0.0,,48,Dead stock
+SKU0008,BuildMax Rebar 12mm 12m,Steel & Rebar,Ajman,129.0,20465.85,,547,0.0,,47,Dead stock
+SKU0037,Falcon OPC Cement 50kg,Cement & Aggregates,Dubai - Al Quoz,144.0,20322.72,,547,0.0,,3,Dead stock
+SKU0139,Falcon Ready Plaster 25kg,Cement & Aggregates,Dubai - Al Quoz,269.0,20051.26,,547,0.0,,44,Dead stock
+SKU0133,Oasis Tile Adhesive 20kg,Cement & Aggregates,Dubai - Al Quoz,135.0,18328.95,2026-05-05,209,0.0,,7,Dead stock
+SKU0006,Falcon Cable 2.5mm 100m,Electrical,Sharjah - Industrial Area,234.0,16904.16,,547,0.0,,3,Dead stock
+SKU0061,Falcon Tile Adhesive 20kg,Cement & Aggregates,Sharjah - Industrial Area,107.0,16882.46,,547,0.0,,31,Dead stock
+SKU0016,Prime Primer 18L,Paints & Coatings,Dubai - Al Quoz,235.0,16372.45,,547,0.0,,54,Dead stock
+SKU0139,Falcon Ready Plaster 25kg,Cement & Aggregates,Ajman,210.0,15653.4,,547,0.0,,44,Dead stock
+SKU0007,Falcon White Cement 40kg,Cement & Aggregates,Dubai - Al Quoz,126.0,15584.94,,547,0.0,,7,Dead stock
+SKU0040,GulfLine Enamel Paint 3.6L,Paints & Coatings,Ajman,85.0,12495.0,2026-05-22,192,0.0,,3,Dead stock
+SKU0097,GulfLine Tile Adhesive 20kg,Cement & Aggregates,Ajman,163.0,11928.34,2026-04-15,229,0.0,,33,Dead stock
+SKU0016,Prime Primer 18L,Paints & Coatings,Ajman,169.0,11774.23,,547,0.0,,54,Dead stock
+SKU0006,Falcon Cable 2.5mm 100m,Electrical,Ajman,153.0,11052.72,,547,0.0,,3,Dead stock
+SKU0007,Falcon White Cement 40kg,Cement & Aggregates,Sharjah - Industrial Area,81.0,10018.89,,547,0.0,,7,Dead stock
+SKU0135,GulfLine Granite Tile 60x60,Tiles & Ceramics,Ajman,87.0,8996.67,,547,0.0,,52,Dead stock
+SKU0053,Falcon Ball Valve 1in,Plumbing,Dubai - Al Quoz,91.0,7957.95,2026-02-28,275,0.0,,3,Dead stock
+SKU0006,Falcon Cable 2.5mm 100m,Electrical,Dubai - Al Quoz,103.0,7440.72,,547,0.0,,3,Dead stock
+SKU0129,GulfLine Ceramic Wall Tile 30x60,Tiles & Ceramics,Dubai - Al Quoz,110.0,7299.6,2025-08-20,467,0.0,,4,Dead stock
+SKU0008,BuildMax Rebar 12mm 12m,Steel & Rebar,Sharjah - Industrial Area,46.0,7297.9,,547,0.0,,47,Dead stock
+SKU0016,Prime Primer 18L,Paints & Coatings,Sharjah - Industrial Area,92.0,6409.64,,547,0.0,,54,Dead stock
+SKU0093,Oasis Porcelain Tile 60x60,Tiles & Ceramics,Sharjah - Industrial Area,66.0,4501.2,2025-11-26,369,0.0,,22,Dead stock
+SKU0093,Oasis Porcelain Tile 60x60,Tiles & Ceramics,Dubai - Al Quoz,62.0,4228.4,2026-06-01,182,0.0,,22,Dead stock
+SKU0139,Falcon Ready Plaster 25kg,Cement & Aggregates,Sharjah - Industrial Area,55.0,4099.7,,547,0.0,,44,Dead stock
+SKU0068,Prime GI Sheet 1.2mm,Steel & Rebar,Ajman,106.0,3176.82,2026-02-13,290,0.0,,53,Dead stock
+SKU0129,GulfLine Ceramic Wall Tile 30x60,Tiles & Ceramics,Ajman,43.0,2853.48,2025-10-09,417,0.0,,4,Dead stock
+SKU0068,Prime GI Sheet 1.2mm,Steel & Rebar,Sharjah - Industrial Area,86.0,2577.42,2026-03-17,258,0.0,,53,Dead stock
+SKU0102,GulfLine Switch Socket 13A,Electrical,Ajman,230.0,70833.1,2026-11-30,0,11.86,19.0,54,Reorder now
+SKU0091,Prime Aggregate 20mm 1T,Cement & Aggregates,Dubai - Al Quoz,542.0,62611.84,2026-11-30,0,27.97,19.0,44,Reorder now
+SKU0088,Prime Putty 20kg,Paints & Coatings,Sharjah - Industrial Area,123.0,48626.82,2026-09-28,63,2.78,44.0,52,Reorder now
+SKU0090,Oasis MCB 32A,Electrical,Dubai - Al Quoz,368.0,46404.8,2026-11-30,0,8.26,45.0,54,Reorder now
+SKU0114,Falcon Cable 2.5mm 100m,Electrical,Ajman,111.0,44755.2,2026-11-28,2,4.54,24.0,33,Reorder now
+SKU0106,Prime Primer 18L,Paints & Coatings,Dubai - Al Quoz,78.0,32671.08,2026-11-30,0,3.67,21.0,47,Reorder now
+SKU0066,Falcon Switch Socket 13A,Electrical,Ajman,191.0,29242.1,2026-11-11,19,5.34,36.0,53,Reorder now
+SKU0146,Prime Rebar 10mm 12m,Steel & Rebar,Sharjah - Industrial Area,222.0,28935.48,2026-11-28,2,4.37,51.0,54,Reorder now
+SKU0066,Falcon Switch Socket 13A,Electrical,Dubai - Al Quoz,181.0,27711.1,2026-11-30,0,3.52,51.0,53,Reorder now
+SKU0066,Falcon Switch Socket 13A,Electrical,Sharjah - Industrial Area,174.0,26639.4,2026-11-30,0,6.53,27.0,53,Reorder now
+SKU0146,Prime Rebar 10mm 12m,Steel & Rebar,Ajman,153.0,19942.02,2026-11-26,4,4.47,34.0,54,Reorder now
+SKU0013,Falcon Sand Washed 1T,Cement & Aggregates,Dubai - Al Quoz,328.0,19440.56,2026-11-30,0,15.59,21.0,48,Reorder now
+SKU0064,GulfLine Emulsion Paint 18L,Paints & Coatings,Dubai - Al Quoz,56.0,18044.32,2026-11-27,3,1.52,37.0,53,Reorder now
+SKU0062,Emirates Pro MS Angle 50x50,Steel & Rebar,Ajman,149.0,16826.57,2026-11-30,0,3.9,38.0,53,Reorder now
+SKU0049,Emirates Pro Sand Washed 1T,Cement & Aggregates,Ajman,442.0,15987.14,2026-11-30,0,9.74,45.0,54,Reorder now
+SKU0002,Emirates Pro Rebar 10mm 12m,Steel & Rebar,Dubai - Al Quoz,110.0,14888.5,2026-11-12,18,4.67,24.0,25,Reorder now
+SKU0009,Prime Ceramic Wall Tile 30x60,Tiles & Ceramics,Sharjah - Industrial Area,171.0,14736.78,2026-11-30,0,4.42,39.0,47,Reorder now
+SKU0069,Falcon Ceramic Wall Tile 30x60,Tiles & Ceramics,Sharjah - Industrial Area,166.0,12997.8,2026-11-30,0,4.08,41.0,52,Reorder now
+SKU0099,Emirates Pro Ceramic Wall Tile 30x60,Tiles & Ceramics,Sharjah - Industrial Area,140.0,12940.2,2026-11-30,0,5.8,24.0,25,Reorder now
+SKU0076,Oasis Primer 18L,Paints & Coatings,Dubai - Al Quoz,37.0,12719.86,2026-11-24,6,3.71,10.0,39,Reorder now
+SKU0009,Prime Ceramic Wall Tile 30x60,Tiles & Ceramics,Ajman,121.0,10427.78,2026-11-30,0,3.0,40.0,47,Reorder now
+SKU0075,Falcon Granite Tile 60x60,Tiles & Ceramics,Sharjah - Industrial Area,95.0,9883.8,2026-11-17,13,1.87,51.0,52,Reorder now
+SKU0095,BuildMax Water Heater 50L,Plumbing,Dubai - Al Quoz,31.0,8579.25,2026-11-23,7,0.88,35.0,54,Reorder now
+SKU0105,Prime Granite Tile 60x60,Tiles & Ceramics,Ajman,76.0,8487.68,2026-11-27,3,2.49,31.0,48,Reorder now
+SKU0095,BuildMax Water Heater 50L,Plumbing,Sharjah - Industrial Area,30.0,8302.5,2026-11-11,19,4.29,7.0,54,Reorder now
+SKU0001,Oasis OPC Cement 50kg,Cement & Aggregates,Sharjah - Industrial Area,44.0,7679.76,2026-11-25,5,2.01,22.0,52,Reorder now
+SKU0062,Emirates Pro MS Angle 50x50,Steel & Rebar,Dubai - Al Quoz,67.0,7566.31,2026-11-20,10,6.3,11.0,53,Reorder now
+SKU0049,Emirates Pro Sand Washed 1T,Cement & Aggregates,Dubai - Al Quoz,206.0,7451.02,2026-11-27,3,12.09,17.0,54,Reorder now
+SKU0073,GulfLine OPC Cement 50kg,Cement & Aggregates,Sharjah - Industrial Area,87.0,6504.99,2026-11-27,3,8.04,11.0,52,Reorder now
+SKU0115,Prime White Cement 40kg,Cement & Aggregates,Ajman,63.0,6095.88,2026-11-10,20,2.41,26.0,30,Reorder now
+SKU0128,GulfLine Binding Wire 20kg,Steel & Rebar,Ajman,34.0,5550.5,2026-11-05,25,0.91,37.0,52,Reorder now
+SKU0094,Oasis Emulsion Paint 18L,Paints & Coatings,Dubai - Al Quoz,45.0,3649.5,2026-11-28,2,1.42,32.0,47,Reorder now
+SKU0147,Oasis Mosaic Sheet,Tiles & Ceramics,Ajman,54.0,3361.5,2026-11-27,3,3.97,14.0,54,Reorder now
+SKU0031,Emirates Pro Ready Plaster 25kg,Cement & Aggregates,Dubai - Al Quoz,23.0,3300.5,2026-11-28,2,2.92,8.0,54,Reorder now
+SKU0131,BuildMax Water Heater 50L,Plumbing,Dubai - Al Quoz,14.0,2954.14,2026-11-13,17,2.32,6.0,33,Reorder now
+SKU0140,BuildMax GI Sheet 1.2mm,Steel & Rebar,Ajman,47.0,2496.64,2026-11-23,7,2.49,19.0,54,Reorder now
+SKU0050,GulfLine Rebar 16mm 12m,Steel & Rebar,Dubai - Al Quoz,33.0,1847.34,2026-11-12,18,0.72,46.0,53,Reorder now
+SKU0033,Emirates Pro Porcelain Tile 60x60,Tiles & Ceramics,Dubai - Al Quoz,35.0,1583.05,2026-11-21,9,0.91,38.0,54,Reorder now
+SKU0083,Oasis PPR Pipe 25mm,Plumbing,Ajman,6.0,1312.86,2026-11-03,27,1.51,4.0,47,Reorder now
+SKU0121,BuildMax Sand Washed 1T,Cement & Aggregates,Sharjah - Industrial Area,9.0,1293.57,2026-11-23,7,5.1,2.0,53,Reorder now
+SKU0121,BuildMax Sand Washed 1T,Cement & Aggregates,Dubai - Al Quoz,6.0,862.38,2026-11-25,5,1.53,4.0,53,Reorder now
+SKU0076,Oasis Primer 18L,Paints & Coatings,Ajman,2.0,687.56,2026-11-27,3,3.87,1.0,39,Reorder now
+SKU0140,BuildMax GI Sheet 1.2mm,Steel & Rebar,Dubai - Al Quoz,8.0,424.96,2026-11-30,0,7.14,1.0,54,Reorder now
+SKU0050,GulfLine Rebar 16mm 12m,Steel & Rebar,Ajman,3.0,167.94,2026-10-23,38,0.17,18.0,53,Reorder now
+SKU0023,Oasis Water Heater 50L,Plumbing,Sharjah - Industrial Area,0.0,0.0,2026-11-06,24,1.74,0.0,27,Reorder now
+SKU0074,Prime Rebar 10mm 12m,Steel & Rebar,Sharjah - Industrial Area,285.0,62945.1,2026-08-10,112,0.0,,53,Slow moving
+SKU0070,Emirates Pro Enamel Paint 3.6L,Paints & Coatings,Ajman,240.0,37783.2,2026-06-08,175,0.0,,7,Slow moving
+SKU0023,Oasis Water Heater 50L,Plumbing,Ajman,100.0,30061.0,2026-06-27,156,0.0,,27,Slow moving
+SKU0100,Emirates Pro Enamel Paint 3.6L,Paints & Coatings,Sharjah - Industrial Area,78.0,17125.68,2026-08-13,109,0.0,,47,Slow moving
+SKU0133,Oasis Tile Adhesive 20kg,Cement & Aggregates,Ajman,102.0,13848.54,2026-08-03,119,0.0,,7,Slow moving
+SKU0093,Oasis Porcelain Tile 60x60,Tiles & Ceramics,Ajman,122.0,8320.4,2026-06-04,179,0.0,,22,Slow moving
+SKU0120,GulfLine Cable 4mm 100m,Electrical,Ajman,141.0,6976.68,2026-08-29,93,0.0,,53,Slow moving
+SKU0059,BuildMax Water Heater 50L,Plumbing,Ajman,103.0,2003.35,2026-07-04,149,0.0,,54,Slow moving
+SKU0027,Emirates Pro Mosaic Sheet,Tiles & Ceramics,Ajman,65.0,1445.6,2026-08-03,119,0.0,,48,Slow moving
+SKU0102,GulfLine Switch Socket 13A,Electrical,Dubai - Al Quoz,1359.0,418531.23,2026-11-30,0,8.6,158.0,54,Healthy
+SKU0110,Falcon Rebar 10mm 12m,Steel & Rebar,Sharjah - Industrial Area,1727.0,412753.0,2026-11-30,0,12.5,138.0,27,Healthy
+SKU0142,Falcon Waterproofing 20kg,Paints & Coatings,Sharjah - Industrial Area,1199.0,367589.42,2026-11-28,2,6.8,176.0,27,Healthy
+SKU0102,GulfLine Switch Socket 13A,Electrical,Sharjah - Industrial Area,1130.0,348006.1,2026-11-30,0,14.51,78.0,54,Healthy
+SKU0118,Oasis Putty 20kg,Paints & Coatings,Sharjah - Industrial Area,1284.0,347244.96,2026-11-30,0,6.79,189.0,4,Healthy
+SKU0052,GulfLine Waterproofing 20kg,Paints & Coatings,Sharjah - Industrial Area,933.0,321502.47,2026-11-28,2,9.64,97.0,44,Healthy
+SKU0101,Oasis WC Set,Plumbing,Dubai - Al Quoz,671.0,314564.8,2026-11-30,0,2.59,259.0,4,Healthy
+SKU0101,Oasis WC Set,Plumbing,Sharjah - Industrial Area,659.0,308939.2,2026-11-30,0,4.08,162.0,4,Healthy
+SKU0029,GulfLine WC Set,Plumbing,Ajman,491.0,295547.63,2026-10-30,31,2.31,212.0,7,Healthy
+SKU0042,Emirates Pro Cable 2.5mm 100m,Electrical,Sharjah - Industrial Area,588.0,280117.32,2026-11-19,11,1.13,519.0,26,Healthy
+SKU0060,Falcon LED Panel 60x60,Electrical,Sharjah - Industrial Area,693.0,265897.17,2026-11-30,0,2.46,282.0,47,Healthy
+SKU0098,Oasis MS Angle 50x50,Steel & Rebar,Sharjah - Industrial Area,1083.0,265324.17,2026-11-28,2,2.27,478.0,22,Healthy
+SKU0065,Oasis WC Set,Plumbing,Dubai - Al Quoz,659.0,256766.17,2026-11-24,6,1.7,388.0,53,Healthy
+SKU0110,Falcon Rebar 10mm 12m,Steel & Rebar,Dubai - Al Quoz,1063.0,254057.0,2026-11-30,0,9.79,109.0,27,Healthy
+SKU0118,Oasis Putty 20kg,Paints & Coatings,Dubai - Al Quoz,881.0,238257.64,2026-11-30,0,6.88,128.0,4,Healthy
+SKU0142,Falcon Waterproofing 20kg,Paints & Coatings,Ajman,705.0,216138.9,2026-11-20,10,1.66,426.0,27,Healthy
+SKU0029,GulfLine WC Set,Plumbing,Sharjah - Industrial Area,355.0,213685.15,2026-10-30,31,0.46,779.0,7,Healthy
+SKU0091,Prime Aggregate 20mm 1T,Cement & Aggregates,Ajman,1759.0,203199.68,2026-11-30,0,14.69,120.0,44,Healthy
+SKU0101,Oasis WC Set,Plumbing,Ajman,425.0,199240.0,2026-10-21,40,1.34,316.0,4,Healthy
+SKU0084,Oasis Cable 4mm 100m,Electrical,Dubai - Al Quoz,629.0,198342.57,2026-11-24,6,3.32,189.0,48,Healthy
+SKU0052,GulfLine Waterproofing 20kg,Paints & Coatings,Dubai - Al Quoz,573.0,197450.07,2026-11-30,0,6.92,83.0,44,Healthy
+SKU0112,Falcon Waterproofing 20kg,Paints & Coatings,Sharjah - Industrial Area,1550.0,196602.0,2026-11-28,2,11.27,138.0,4,Healthy
+SKU0052,GulfLine Waterproofing 20kg,Paints & Coatings,Ajman,568.0,195727.12,2026-11-25,5,3.72,153.0,44,Healthy
+SKU0078,BuildMax Cable 2.5mm 100m,Electrical,Sharjah - Industrial Area,453.0,186857.97,2026-11-12,18,0.67,679.0,27,Healthy
+SKU0029,GulfLine WC Set,Plumbing,Dubai - Al Quoz,302.0,181782.86,2026-11-23,7,1.8,168.0,7,Healthy
+SKU0091,Prime Aggregate 20mm 1T,Cement & Aggregates,Sharjah - Industrial Area,1510.0,174435.2,2026-11-30,0,24.81,61.0,44,Healthy
+SKU0119,Prime PPR Pipe 25mm,Plumbing,Sharjah - Industrial Area,286.0,164627.32,2026-11-16,14,1.41,203.0,25,Healthy
+SKU0106,Prime Primer 18L,Paints & Coatings,Sharjah - Industrial Area,382.0,160004.52,2026-11-25,5,4.58,83.0,47,Healthy
+SKU0065,Oasis WC Set,Plumbing,Sharjah - Industrial Area,404.0,157410.52,2026-11-30,0,3.68,110.0,53,Healthy
+SKU0098,Oasis MS Angle 50x50,Steel & Rebar,Dubai - Al Quoz,629.0,154098.71,2026-11-27,3,2.41,261.0,22,Healthy
+SKU0013,Falcon Sand Washed 1T,Cement & Aggregates,Sharjah - Industrial Area,2560.0,151731.2,2026-11-30,0,14.61,175.0,48,Healthy
+SKU0118,Oasis Putty 20kg,Paints & Coatings,Ajman,554.0,149823.76,2026-11-19,11,3.86,144.0,4,Healthy
+SKU0058,BuildMax Putty 20kg,Paints & Coatings,Sharjah - Industrial Area,371.0,146251.91,2026-11-27,3,3.13,118.0,7,Healthy
+SKU0114,Falcon Cable 2.5mm 100m,Electrical,Dubai - Al Quoz,333.0,134265.6,2026-11-17,13,1.51,220.0,33,Healthy
+SKU0143,Emirates Pro Mixer Tap,Plumbing,Dubai - Al Quoz,926.0,131695.72,2026-11-10,20,0.38,2451.0,30,Healthy
+SKU0112,Falcon Waterproofing 20kg,Paints & Coatings,Dubai - Al Quoz,1023.0,129757.32,2026-11-23,7,7.77,132.0,4,Healthy
+SKU0138,GulfLine Switch Socket 13A,Electrical,Ajman,361.0,129252.44,2026-11-25,5,0.78,464.0,27,Healthy
+SKU0084,Oasis Cable 4mm 100m,Electrical,Sharjah - Industrial Area,394.0,124240.02,2026-11-26,4,3.08,128.0,48,Healthy
+SKU0142,Falcon Waterproofing 20kg,Paints & Coatings,Dubai - Al Quoz,397.0,121712.26,2026-11-17,13,3.68,108.0,27,Healthy
+SKU0060,Falcon LED Panel 60x60,Electrical,Dubai - Al Quoz,317.0,121629.73,2026-11-19,11,1.72,184.0,47,Healthy
+SKU0012,GulfLine Cable 4mm 100m,Electrical,Sharjah - Industrial Area,586.0,116989.04,2026-11-26,4,1.27,463.0,54,Healthy
+SKU0136,Prime Primer 18L,Paints & Coatings,Sharjah - Industrial Area,1855.0,116382.7,2026-11-30,0,14.52,128.0,25,Healthy
+SKU0096,Falcon LED Panel 60x60,Electrical,Dubai - Al Quoz,264.0,114003.12,2026-11-13,17,4.06,65.0,27,Healthy
+SKU0004,Prime Emulsion Paint 18L,Paints & Coatings,Sharjah - Industrial Area,364.0,110874.4,2026-11-17,13,0.59,618.0,4,Healthy
+SKU0138,GulfLine Switch Socket 13A,Electrical,Sharjah - Industrial Area,302.0,108128.08,2026-11-30,0,1.43,211.0,27,Healthy
+SKU0045,Oasis Granite Tile 60x60,Tiles & Ceramics,Ajman,1138.0,107165.46,2026-11-30,0,2.81,405.0,48,Healthy
+SKU0010,Prime Enamel Paint 3.6L,Paints & Coatings,Sharjah - Industrial Area,383.0,106998.71,2026-11-30,0,2.2,174.0,3,Healthy
+SKU0119,Prime PPR Pipe 25mm,Plumbing,Dubai - Al Quoz,183.0,105338.46,2026-11-13,17,0.66,279.0,25,Healthy
+SKU0036,BuildMax Conduit 20mm,Electrical,Sharjah - Industrial Area,749.0,104335.7,2026-11-28,2,6.84,109.0,39,Healthy
+SKU0004,Prime Emulsion Paint 18L,Paints & Coatings,Ajman,337.0,102650.2,2026-11-07,23,0.67,505.0,4,Healthy
+SKU0032,Falcon GI Sheet 1.2mm,Steel & Rebar,Sharjah - Industrial Area,412.0,101100.68,2026-11-27,3,4.51,91.0,3,Healthy
+SKU0134,Oasis MS Angle 50x50,Steel & Rebar,Sharjah - Industrial Area,680.0,97478.0,2026-11-27,3,3.03,224.0,25,Healthy
+SKU0045,Oasis Granite Tile 60x60,Tiles & Ceramics,Sharjah - Industrial Area,995.0,93699.15,2026-11-30,0,10.04,99.0,48,Healthy
+SKU0076,Oasis Primer 18L,Paints & Coatings,Sharjah - Industrial Area,263.0,90414.14,2026-11-30,0,5.81,45.0,39,Healthy
+SKU0058,BuildMax Putty 20kg,Paints & Coatings,Dubai - Al Quoz,228.0,89879.88,2026-11-30,0,0.84,270.0,7,Healthy
+SKU0062,Emirates Pro MS Angle 50x50,Steel & Rebar,Sharjah - Industrial Area,787.0,88875.91,2026-11-30,0,6.71,117.0,53,Healthy
+SKU0058,BuildMax Putty 20kg,Paints & Coatings,Ajman,225.0,88697.25,2026-11-09,21,1.17,193.0,7,Healthy
+SKU0114,Falcon Cable 2.5mm 100m,Electrical,Sharjah - Industrial Area,218.0,87897.6,2026-11-26,4,4.46,49.0,33,Healthy
+SKU0039,Emirates Pro Ceramic Wall Tile 30x60,Tiles & Ceramics,Sharjah - Industrial Area,849.0,87141.36,2026-11-28,2,3.12,272.0,26,Healthy
+SKU0106,Prime Primer 18L,Paints & Coatings,Ajman,199.0,83353.14,2026-11-12,18,2.06,97.0,47,Healthy
+SKU0042,Emirates Pro Cable 2.5mm 100m,Electrical,Ajman,174.0,82891.86,2026-09-02,89,0.34,505.0,26,Healthy
+SKU0150,BuildMax Cable 2.5mm 100m,Electrical,Sharjah - Industrial Area,342.0,82018.44,2026-11-25,5,2.7,127.0,4,Healthy
+SKU0131,BuildMax Water Heater 50L,Plumbing,Sharjah - Industrial Area,388.0,81871.88,2026-11-24,6,2.32,167.0,33,Healthy
+SKU0084,Oasis Cable 4mm 100m,Electrical,Ajman,259.0,81670.47,2026-11-27,3,1.79,145.0,48,Healthy
+SKU0022,Falcon Waterproofing 20kg,Paints & Coatings,Sharjah - Industrial Area,391.0,81328.0,2026-11-27,3,1.11,352.0,3,Healthy
+SKU0060,Falcon LED Panel 60x60,Electrical,Ajman,211.0,80958.59,2026-11-05,25,1.02,206.0,47,Healthy
+SKU0138,GulfLine Switch Socket 13A,Electrical,Dubai - Al Quoz,225.0,80559.0,2026-11-23,7,1.09,207.0,27,Healthy
+SKU0002,Emirates Pro Rebar 10mm 12m,Steel & Rebar,Sharjah - Industrial Area,591.0,79991.85,2026-11-20,10,1.43,412.0,25,Healthy
+SKU0137,Prime WC Set,Plumbing,Sharjah - Industrial Area,354.0,78768.54,2026-11-18,12,1.74,203.0,4,Healthy
+SKU0098,Oasis MS Angle 50x50,Steel & Rebar,Ajman,310.0,75946.9,2026-11-07,23,0.54,569.0,22,Healthy
+SKU0096,Falcon LED Panel 60x60,Electrical,Sharjah - Industrial Area,174.0,75138.42,2026-11-25,5,1.84,94.0,27,Healthy
+SKU0065,Oasis WC Set,Plumbing,Ajman,191.0,74419.33,2026-11-09,21,1.46,131.0,53,Healthy
+SKU0010,Prime Enamel Paint 3.6L,Paints & Coatings,Dubai - Al Quoz,265.0,74033.05,2026-11-30,0,2.66,100.0,3,Healthy
+SKU0110,Falcon Rebar 10mm 12m,Steel & Rebar,Ajman,306.0,73134.0,2026-11-17,13,10.36,30.0,27,Healthy
+SKU0078,BuildMax Cable 2.5mm 100m,Electrical,Dubai - Al Quoz,175.0,72185.75,2026-11-11,19,0.37,477.0,27,Healthy
+SKU0090,Oasis MCB 32A,Electrical,Sharjah - Industrial Area,561.0,70742.1,2026-11-26,4,8.3,68.0,54,Healthy
+SKU0082,Falcon Waterproofing 20kg,Paints & Coatings,Ajman,467.0,69723.1,2026-11-23,7,1.79,261.0,47,Healthy
+SKU0045,Oasis Granite Tile 60x60,Tiles & Ceramics,Dubai - Al Quoz,740.0,69685.8,2026-11-30,0,14.08,53.0,48,Healthy
+SKU0136,Prime Primer 18L,Paints & Coatings,Dubai - Al Quoz,1108.0,69515.92,2026-11-30,0,21.93,51.0,25,Healthy
+SKU0036,BuildMax Conduit 20mm,Electrical,Dubai - Al Quoz,489.0,68117.7,2026-11-27,3,5.44,90.0,39,Healthy
+SKU0017,Falcon Ball Valve 1in,Plumbing,Dubai - Al Quoz,206.0,67912.02,2026-11-20,10,0.03,6186.0,27,Healthy
+SKU0150,BuildMax Cable 2.5mm 100m,Electrical,Ajman,281.0,67389.42,2026-11-27,3,1.9,148.0,4,Healthy
+SKU0113,Falcon UPVC Pipe 110mm,Plumbing,Dubai - Al Quoz,111.0,67004.04,2026-10-30,31,0.33,333.0,53,Healthy
+SKU0010,Prime Enamel Paint 3.6L,Paints & Coatings,Ajman,224.0,62578.88,2026-11-09,21,1.37,164.0,3,Healthy
+SKU0116,BuildMax Rebar 12mm 12m,Steel & Rebar,Sharjah - Industrial Area,269.0,60530.38,2026-11-26,4,0.54,494.0,7,Healthy
+SKU0137,Prime WC Set,Plumbing,Dubai - Al Quoz,265.0,58965.15,2026-11-23,7,1.18,225.0,4,Healthy
+SKU0112,Falcon Waterproofing 20kg,Paints & Coatings,Ajman,456.0,57839.04,2026-11-27,3,4.14,110.0,4,Healthy
+SKU0036,BuildMax Conduit 20mm,Electrical,Ajman,406.0,56555.8,2026-11-16,14,3.3,123.0,39,Healthy
+SKU0021,Emirates Pro Tile Grout 5kg,Tiles & Ceramics,Sharjah - Industrial Area,483.0,56443.38,2026-11-30,0,1.66,292.0,44,Healthy
+SKU0103,BuildMax Ready Plaster 25kg,Cement & Aggregates,Sharjah - Industrial Area,433.0,55103.58,2026-11-20,10,1.32,327.0,4,Healthy
+SKU0064,GulfLine Emulsion Paint 18L,Paints & Coatings,Sharjah - Industrial Area,168.0,54132.96,2026-11-28,2,0.58,291.0,53,Healthy
+SKU0032,Falcon GI Sheet 1.2mm,Steel & Rebar,Ajman,215.0,52758.85,2026-11-07,23,0.79,273.0,3,Healthy
+SKU0004,Prime Emulsion Paint 18L,Paints & Coatings,Dubai - Al Quoz,172.0,52391.2,2026-10-29,32,0.58,298.0,4,Healthy
+SKU0056,Prime Binding Wire 20kg,Steel & Rebar,Sharjah - Industrial Area,331.0,51460.57,2026-10-27,34,1.08,307.0,53,Healthy
+SKU0022,Falcon Waterproofing 20kg,Paints & Coatings,Dubai - Al Quoz,245.0,50960.0,2026-11-04,26,1.0,245.0,3,Healthy
+SKU0011,BuildMax PPR Pipe 25mm,Plumbing,Sharjah - Industrial Area,249.0,50581.86,2026-11-25,5,4.53,55.0,33,Healthy
+SKU0150,BuildMax Cable 2.5mm 100m,Electrical,Dubai - Al Quoz,209.0,50122.38,2026-11-25,5,2.02,103.0,4,Healthy
+SKU0024,Falcon LED Panel 60x60,Electrical,Sharjah - Industrial Area,554.0,49743.66,2026-11-30,0,6.41,86.0,7,Healthy
+SKU0025,Falcon Tile Adhesive 20kg,Cement & Aggregates,Sharjah - Industrial Area,374.0,49693.38,2026-11-26,4,2.99,125.0,54,Healthy
+SKU0136,Prime Primer 18L,Paints & Coatings,Ajman,773.0,48498.02,2026-11-30,0,11.97,65.0,25,Healthy
+SKU0113,Falcon UPVC Pipe 110mm,Plumbing,Ajman,79.0,47687.56,2026-11-14,16,0.24,323.0,53,Healthy
+SKU0113,Falcon UPVC Pipe 110mm,Plumbing,Sharjah - Industrial Area,78.0,47083.92,2026-11-27,3,0.38,206.0,53,Healthy
+SKU0137,Prime WC Set,Plumbing,Ajman,208.0,46282.08,2026-11-28,2,2.4,87.0,4,Healthy
+SKU0079,Falcon White Cement 40kg,Cement & Aggregates,Dubai - Al Quoz,813.0,46154.01,2026-11-30,0,5.11,159.0,30,Healthy
+SKU0051,GulfLine Tile Grout 5kg,Tiles & Ceramics,Sharjah - Industrial Area,519.0,46092.39,2026-11-30,0,2.76,188.0,47,Healthy
+SKU0082,Falcon Waterproofing 20kg,Paints & Coatings,Dubai - Al Quoz,306.0,45685.8,2026-11-24,6,1.71,179.0,47,Healthy
+SKU0032,Falcon GI Sheet 1.2mm,Steel & Rebar,Dubai - Al Quoz,185.0,45397.15,2026-11-26,4,2.91,64.0,3,Healthy
+SKU0031,Emirates Pro Ready Plaster 25kg,Cement & Aggregates,Ajman,311.0,44628.5,2026-11-28,2,0.34,903.0,54,Healthy
+SKU0079,Falcon White Cement 40kg,Cement & Aggregates,Sharjah - Industrial Area,777.0,44110.29,2026-11-30,0,8.49,92.0,30,Healthy
+SKU0088,Prime Putty 20kg,Paints & Coatings,Dubai - Al Quoz,110.0,43487.4,2026-11-26,4,0.63,174.0,52,Healthy
+SKU0103,BuildMax Ready Plaster 25kg,Cement & Aggregates,Dubai - Al Quoz,339.0,43141.14,2026-11-09,21,1.38,246.0,4,Healthy
+SKU0134,Oasis MS Angle 50x50,Steel & Rebar,Ajman,297.0,42574.95,2026-11-26,4,2.9,102.0,25,Healthy
+SKU0082,Falcon Waterproofing 20kg,Paints & Coatings,Sharjah - Industrial Area,279.0,41654.7,2026-11-30,0,4.39,64.0,47,Healthy
+SKU0025,Falcon Tile Adhesive 20kg,Cement & Aggregates,Dubai - Al Quoz,311.0,41322.57,2026-11-18,12,0.8,389.0,54,Healthy
+SKU0048,Oasis Cable 4mm 100m,Electrical,Sharjah - Industrial Area,414.0,41031.54,2026-11-28,2,3.2,129.0,53,Healthy
+SKU0145,Oasis OPC Cement 50kg,Cement & Aggregates,Dubai - Al Quoz,263.0,40228.48,2026-11-23,7,1.18,223.0,52,Healthy
+SKU0017,Falcon Ball Valve 1in,Plumbing,Sharjah - Industrial Area,121.0,39890.07,2026-11-03,27,0.3,403.0,27,Healthy
+SKU0005,Emirates Pro UPVC Pipe 110mm,Plumbing,Sharjah - Industrial Area,155.0,39797.8,2026-11-17,13,1.39,112.0,53,Healthy
+SKU0089,GulfLine Ball Valve 1in,Plumbing,Dubai - Al Quoz,102.0,39692.28,2026-11-27,3,0.31,328.0,47,Healthy
+SKU0077,BuildMax UPVC Pipe 110mm,Plumbing,Sharjah - Industrial Area,413.0,38978.94,2026-11-26,4,1.14,361.0,47,Healthy
+SKU0146,Prime Rebar 10mm 12m,Steel & Rebar,Dubai - Al Quoz,299.0,38971.66,2026-11-14,16,2.24,133.0,54,Healthy
+SKU0012,GulfLine Cable 4mm 100m,Electrical,Ajman,193.0,38530.52,2026-11-20,10,0.99,195.0,54,Healthy
+SKU0013,Falcon Sand Washed 1T,Cement & Aggregates,Ajman,650.0,38525.5,2026-11-25,5,5.29,123.0,48,Healthy
+SKU0024,Falcon LED Panel 60x60,Electrical,Ajman,429.0,38519.91,2026-11-28,2,1.98,217.0,7,Healthy
+SKU0149,BuildMax UPVC Pipe 110mm,Plumbing,Sharjah - Industrial Area,190.0,37145.0,2026-11-11,19,0.46,417.0,22,Healthy
+SKU0116,BuildMax Rebar 12mm 12m,Steel & Rebar,Ajman,165.0,37128.3,2026-10-22,39,0.32,512.0,7,Healthy
+SKU0145,Oasis OPC Cement 50kg,Cement & Aggregates,Sharjah - Industrial Area,241.0,36863.36,2026-11-20,10,1.27,190.0,52,Healthy
+SKU0127,Emirates Pro Aggregate 20mm 1T,Cement & Aggregates,Sharjah - Industrial Area,453.0,36774.54,2026-11-27,3,4.47,101.0,3,Healthy
+SKU0083,Oasis PPR Pipe 25mm,Plumbing,Sharjah - Industrial Area,164.0,35884.84,2026-10-19,42,0.66,250.0,47,Healthy
+SKU0099,Emirates Pro Ceramic Wall Tile 30x60,Tiles & Ceramics,Dubai - Al Quoz,388.0,35862.84,2026-11-28,2,2.67,145.0,25,Healthy
+SKU0049,Emirates Pro Sand Washed 1T,Cement & Aggregates,Sharjah - Industrial Area,987.0,35699.79,2026-11-30,0,8.12,122.0,54,Healthy
+SKU0086,GulfLine Rebar 16mm 12m,Steel & Rebar,Dubai - Al Quoz,187.0,35208.36,2026-10-30,31,0.71,263.0,4,Healthy
+SKU0092,Prime Binding Wire 20kg,Steel & Rebar,Ajman,261.0,35107.11,2026-11-27,3,0.21,1236.0,25,Healthy
+SKU0047,Oasis PPR Pipe 25mm,Plumbing,Sharjah - Industrial Area,284.0,34957.56,2026-11-25,5,0.22,1278.0,52,Healthy
+SKU0132,BuildMax LED Panel 60x60,Electrical,Ajman,165.0,34730.85,2026-11-18,12,0.49,337.0,4,Healthy
+SKU0147,Oasis Mosaic Sheet,Tiles & Ceramics,Dubai - Al Quoz,547.0,34050.75,2026-11-30,0,8.16,67.0,54,Healthy
+SKU0078,BuildMax Cable 2.5mm 100m,Electrical,Ajman,82.0,33824.18,2026-11-09,21,0.43,189.0,27,Healthy
+SKU0012,GulfLine Cable 4mm 100m,Electrical,Dubai - Al Quoz,169.0,33739.16,2026-11-26,4,1.64,103.0,54,Healthy
+SKU0018,Falcon MCB 32A,Electrical,Dubai - Al Quoz,155.0,33709.4,2026-11-06,24,0.06,2788.0,44,Healthy
+SKU0104,Falcon GI Sheet 1.2mm,Steel & Rebar,Dubai - Al Quoz,352.0,33232.32,2026-11-17,13,1.76,201.0,3,Healthy
+SKU0115,Prime White Cement 40kg,Cement & Aggregates,Sharjah - Industrial Area,343.0,33188.68,2026-11-26,4,4.87,70.0,30,Healthy
+SKU0014,BuildMax Rebar 16mm 12m,Steel & Rebar,Ajman,210.0,32739.0,2026-11-02,28,1.08,195.0,22,Healthy
+SKU0014,BuildMax Rebar 16mm 12m,Steel & Rebar,Sharjah - Industrial Area,205.0,31959.5,2026-11-25,5,2.2,93.0,22,Healthy
+SKU0011,BuildMax PPR Pipe 25mm,Plumbing,Ajman,157.0,31892.98,2026-11-28,2,1.58,100.0,33,Healthy
+SKU0147,Oasis Mosaic Sheet,Tiles & Ceramics,Sharjah - Industrial Area,507.0,31560.75,2026-11-30,0,6.73,75.0,54,Healthy
+SKU0089,GulfLine Ball Valve 1in,Plumbing,Sharjah - Industrial Area,80.0,31131.2,2026-11-26,4,0.43,185.0,47,Healthy
+SKU0067,BuildMax Ready Plaster 25kg,Cement & Aggregates,Sharjah - Industrial Area,516.0,30872.28,2026-11-18,12,2.32,222.0,27,Healthy
+SKU0031,Emirates Pro Ready Plaster 25kg,Cement & Aggregates,Sharjah - Industrial Area,215.0,30852.5,2026-11-25,5,1.52,141.0,54,Healthy
+SKU0149,BuildMax UPVC Pipe 110mm,Plumbing,Dubai - Al Quoz,156.0,30498.0,2026-11-17,13,0.47,334.0,22,Healthy
+SKU0011,BuildMax PPR Pipe 25mm,Plumbing,Dubai - Al Quoz,150.0,30471.0,2026-11-12,18,2.62,57.0,33,Healthy
+SKU0009,Prime Ceramic Wall Tile 30x60,Tiles & Ceramics,Dubai - Al Quoz,349.0,30076.82,2026-11-30,0,2.58,135.0,47,Healthy
+SKU0026,Prime MS Angle 50x50,Steel & Rebar,Sharjah - Industrial Area,165.0,29322.15,2026-11-17,13,1.14,144.0,52,Healthy
+SKU0089,GulfLine Ball Valve 1in,Plumbing,Ajman,75.0,29185.5,2026-11-04,26,0.04,1689.0,47,Healthy
+SKU0057,Falcon Mosaic Sheet,Tiles & Ceramics,Sharjah - Industrial Area,474.0,28795.5,2026-11-30,0,4.79,99.0,4,Healthy
+SKU0017,Falcon Ball Valve 1in,Plumbing,Ajman,87.0,28681.29,2026-11-04,26,0.22,392.0,27,Healthy
+SKU0021,Emirates Pro Tile Grout 5kg,Tiles & Ceramics,Dubai - Al Quoz,241.0,28163.26,2026-11-11,19,3.6,67.0,44,Healthy
+SKU0025,Falcon Tile Adhesive 20kg,Cement & Aggregates,Ajman,211.0,28035.57,2026-11-17,13,1.29,164.0,54,Healthy
+SKU0131,BuildMax Water Heater 50L,Plumbing,Ajman,130.0,27431.3,2026-11-19,11,1.04,124.0,33,Healthy
+SKU0149,BuildMax UPVC Pipe 110mm,Plumbing,Ajman,140.0,27370.0,2026-11-03,27,0.24,573.0,22,Healthy
+SKU0100,Emirates Pro Enamel Paint 3.6L,Paints & Coatings,Ajman,124.0,27225.44,2026-11-09,21,0.26,485.0,47,Healthy
+SKU0015,Emirates Pro Granite Tile 60x60,Tiles & Ceramics,Sharjah - Industrial Area,269.0,27177.07,2026-11-06,24,0.82,327.0,52,Healthy
+SKU0039,Emirates Pro Ceramic Wall Tile 30x60,Tiles & Ceramics,Dubai - Al Quoz,261.0,26789.04,2026-11-04,26,1.86,141.0,26,Healthy
+SKU0128,GulfLine Binding Wire 20kg,Steel & Rebar,Dubai - Al Quoz,164.0,26773.0,2026-11-28,2,0.57,289.0,52,Healthy
+SKU0086,GulfLine Rebar 16mm 12m,Steel & Rebar,Ajman,141.0,26547.48,2026-09-08,83,0.13,1058.0,4,Healthy
+SKU0028,BuildMax Putty 20kg,Paints & Coatings,Sharjah - Industrial Area,354.0,26482.74,2026-11-30,0,3.74,95.0,31,Healthy
+SKU0141,Prime Tile Grout 5kg,Tiles & Ceramics,Dubai - Al Quoz,259.0,25058.25,2026-11-20,10,2.78,93.0,7,Healthy
+SKU0140,BuildMax GI Sheet 1.2mm,Steel & Rebar,Sharjah - Industrial Area,467.0,24807.04,2026-11-24,6,4.19,111.0,54,Healthy
+SKU0042,Emirates Pro Cable 2.5mm 100m,Electrical,Dubai - Al Quoz,52.0,24772.28,2026-11-24,6,0.97,54.0,26,Healthy
+SKU0121,BuildMax Sand Washed 1T,Cement & Aggregates,Ajman,171.0,24577.83,2026-11-18,12,1.29,133.0,53,Healthy
+SKU0043,Oasis White Cement 40kg,Cement & Aggregates,Dubai - Al Quoz,150.0,24315.0,2026-11-30,0,2.01,75.0,3,Healthy
+SKU0092,Prime Binding Wire 20kg,Steel & Rebar,Sharjah - Industrial Area,180.0,24211.8,2026-11-10,20,1.17,154.0,25,Healthy
+SKU0088,Prime Putty 20kg,Paints & Coatings,Ajman,61.0,24115.74,2026-10-26,35,0.32,189.0,52,Healthy
+SKU0057,Falcon Mosaic Sheet,Tiles & Ceramics,Dubai - Al Quoz,394.0,23935.5,2026-11-30,0,1.9,207.0,4,Healthy
+SKU0018,Falcon MCB 32A,Electrical,Sharjah - Industrial Area,110.0,23922.8,2026-11-26,4,0.31,354.0,44,Healthy
+SKU0026,Prime MS Angle 50x50,Steel & Rebar,Dubai - Al Quoz,134.0,23813.14,2026-11-30,0,0.94,142.0,52,Healthy
+SKU0094,Oasis Emulsion Paint 18L,Paints & Coatings,Sharjah - Industrial Area,289.0,23437.9,2026-11-20,10,0.64,448.0,47,Healthy
+SKU0022,Falcon Waterproofing 20kg,Paints & Coatings,Ajman,112.0,23296.0,2026-11-19,11,0.92,121.0,3,Healthy
+SKU0103,BuildMax Ready Plaster 25kg,Cement & Aggregates,Ajman,183.0,23288.58,2026-11-12,18,2.13,86.0,4,Healthy
+SKU0141,Prime Tile Grout 5kg,Tiles & Ceramics,Ajman,237.0,22929.75,2026-11-25,5,1.96,121.0,7,Healthy
+SKU0080,Emirates Pro Rebar 12mm 12m,Steel & Rebar,Dubai - Al Quoz,186.0,22872.42,2026-11-30,0,0.48,389.0,31,Healthy
+SKU0099,Emirates Pro Ceramic Wall Tile 30x60,Tiles & Ceramics,Ajman,247.0,22830.21,2026-11-26,4,4.08,61.0,25,Healthy
+SKU0116,BuildMax Rebar 12mm 12m,Steel & Rebar,Dubai - Al Quoz,101.0,22727.02,2026-09-07,84,0.54,186.0,7,Healthy
+SKU0034,Oasis Emulsion Paint 18L,Paints & Coatings,Sharjah - Industrial Area,522.0,22613.04,2026-11-18,12,2.9,180.0,25,Healthy
+SKU0143,Emirates Pro Mixer Tap,Plumbing,Sharjah - Industrial Area,159.0,22612.98,2026-11-30,0,0.88,181.0,30,Healthy
+SKU0054,Emirates Pro MCB 32A,Electrical,Sharjah - Industrial Area,151.0,22446.15,2026-11-13,17,0.57,266.0,33,Healthy
+SKU0047,Oasis PPR Pipe 25mm,Plumbing,Ajman,182.0,22402.38,2026-11-11,19,0.18,1024.0,52,Healthy
+SKU0127,Emirates Pro Aggregate 20mm 1T,Cement & Aggregates,Ajman,274.0,22243.32,2026-10-16,45,0.51,536.0,3,Healthy
+SKU0077,BuildMax UPVC Pipe 110mm,Plumbing,Dubai - Al Quoz,235.0,22179.3,2026-11-11,19,1.78,132.0,47,Healthy
+SKU0053,Falcon Ball Valve 1in,Plumbing,Ajman,251.0,21949.95,2026-10-27,34,0.41,611.0,3,Healthy
+SKU0043,Oasis White Cement 40kg,Cement & Aggregates,Sharjah - Industrial Area,135.0,21883.5,2026-11-04,26,0.29,467.0,3,Healthy
+SKU0127,Emirates Pro Aggregate 20mm 1T,Cement & Aggregates,Dubai - Al Quoz,268.0,21756.24,2026-11-30,0,4.31,62.0,3,Healthy
+SKU0074,Prime Rebar 10mm 12m,Steel & Rebar,Dubai - Al Quoz,96.0,21202.56,2026-10-29,32,0.83,115.0,53,Healthy
+SKU0123,Emirates Pro Porcelain Tile 60x60,Tiles & Ceramics,Ajman,236.0,21093.68,2026-11-11,19,0.42,559.0,22,Healthy
+SKU0133,Oasis Tile Adhesive 20kg,Cement & Aggregates,Sharjah - Industrial Area,155.0,21044.35,2026-10-24,37,2.02,77.0,7,Healthy
+SKU0048,Oasis Cable 4mm 100m,Electrical,Dubai - Al Quoz,211.0,20912.21,2026-11-30,0,2.6,81.0,53,Healthy
+SKU0019,Falcon Aggregate 20mm 1T,Cement & Aggregates,Dubai - Al Quoz,283.0,20596.74,2026-11-11,19,0.96,296.0,33,Healthy
+SKU0087,Oasis Mosaic Sheet,Tiles & Ceramics,Sharjah - Industrial Area,741.0,20525.7,2026-11-26,4,8.02,92.0,53,Healthy
+SKU0079,Falcon White Cement 40kg,Cement & Aggregates,Ajman,360.0,20437.2,2026-11-27,3,3.24,111.0,30,Healthy
+SKU0080,Emirates Pro Rebar 12mm 12m,Steel & Rebar,Sharjah - Industrial Area,165.0,20290.05,2026-11-19,11,0.94,175.0,31,Healthy
+SKU0001,Oasis OPC Cement 50kg,Cement & Aggregates,Dubai - Al Quoz,116.0,20246.64,2026-11-23,7,0.68,171.0,52,Healthy
+SKU0128,GulfLine Binding Wire 20kg,Steel & Rebar,Sharjah - Industrial Area,124.0,20243.0,2026-11-04,26,2.34,53.0,52,Healthy
+SKU0046,Oasis Primer 18L,Paints & Coatings,Sharjah - Industrial Area,157.0,20059.89,2026-11-23,7,0.47,336.0,53,Healthy
+SKU0073,GulfLine OPC Cement 50kg,Cement & Aggregates,Dubai - Al Quoz,264.0,19739.28,2026-11-27,3,1.37,193.0,52,Healthy
+SKU0134,Oasis MS Angle 50x50,Steel & Rebar,Dubai - Al Quoz,136.0,19495.6,2026-11-27,3,2.84,48.0,25,Healthy
+SKU0069,Falcon Ceramic Wall Tile 30x60,Tiles & Ceramics,Dubai - Al Quoz,248.0,19418.4,2026-11-30,0,1.99,125.0,52,Healthy
+SKU0005,Emirates Pro UPVC Pipe 110mm,Plumbing,Dubai - Al Quoz,73.0,18743.48,2026-11-28,2,1.11,66.0,53,Healthy
+SKU0070,Emirates Pro Enamel Paint 3.6L,Paints & Coatings,Sharjah - Industrial Area,119.0,18734.17,2026-11-04,26,0.14,824.0,7,Healthy
+SKU0015,Emirates Pro Granite Tile 60x60,Tiles & Ceramics,Ajman,184.0,18589.52,2026-11-27,3,0.6,307.0,52,Healthy
+SKU0054,Emirates Pro MCB 32A,Electrical,Dubai - Al Quoz,122.0,18135.3,2026-10-14,47,0.31,392.0,33,Healthy
+SKU0055,GulfLine Aggregate 20mm 1T,Cement & Aggregates,Ajman,299.0,17975.88,2026-10-21,40,0.52,573.0,53,Healthy
+SKU0105,Prime Granite Tile 60x60,Tiles & Ceramics,Sharjah - Industrial Area,159.0,17757.12,2026-11-17,13,1.58,101.0,48,Healthy
+SKU0039,Emirates Pro Ceramic Wall Tile 30x60,Tiles & Ceramics,Ajman,172.0,17654.08,2026-11-30,0,0.77,224.0,26,Healthy
+SKU0132,BuildMax LED Panel 60x60,Electrical,Sharjah - Industrial Area,83.0,17470.67,2026-11-13,17,1.11,75.0,4,Healthy
+SKU0124,Oasis Emulsion Paint 18L,Paints & Coatings,Sharjah - Industrial Area,189.0,17416.35,2026-11-20,10,1.1,172.0,48,Healthy
+SKU0083,Oasis PPR Pipe 25mm,Plumbing,Dubai - Al Quoz,78.0,17067.18,2026-11-23,7,1.29,61.0,47,Healthy
+SKU0124,Oasis Emulsion Paint 18L,Paints & Coatings,Dubai - Al Quoz,185.0,17047.75,2026-11-12,18,1.66,112.0,48,Healthy
+SKU0141,Prime Tile Grout 5kg,Tiles & Ceramics,Sharjah - Industrial Area,176.0,17028.0,2026-11-30,0,4.6,38.0,7,Healthy
+SKU0144,Prime Conduit 20mm,Electrical,Dubai - Al Quoz,200.0,16928.0,2026-11-14,16,0.76,265.0,33,Healthy
+SKU0081,BuildMax Tile Grout 5kg,Tiles & Ceramics,Sharjah - Industrial Area,326.0,16756.4,2026-11-03,27,0.91,358.0,25,Healthy
+SKU0115,Prime White Cement 40kg,Cement & Aggregates,Dubai - Al Quoz,173.0,16739.48,2026-11-20,10,1.58,110.0,30,Healthy
+SKU0014,BuildMax Rebar 16mm 12m,Steel & Rebar,Dubai - Al Quoz,107.0,16681.3,2026-11-26,4,1.79,60.0,22,Healthy
+SKU0148,Prime Putty 20kg,Paints & Coatings,Dubai - Al Quoz,159.0,16640.94,2026-11-20,10,0.57,281.0,7,Healthy
+SKU0056,Prime Binding Wire 20kg,Steel & Rebar,Dubai - Al Quoz,106.0,16479.82,2026-11-16,14,0.52,203.0,53,Healthy
+SKU0071,Falcon Mixer Tap,Plumbing,Sharjah - Industrial Area,453.0,16267.23,2026-11-30,0,2.03,223.0,3,Healthy
+SKU0057,Falcon Mosaic Sheet,Tiles & Ceramics,Ajman,267.0,16220.25,2026-11-27,3,3.34,80.0,4,Healthy
+SKU0067,BuildMax Ready Plaster 25kg,Cement & Aggregates,Dubai - Al Quoz,271.0,16213.93,2026-11-25,5,2.06,132.0,27,Healthy
+SKU0148,Prime Putty 20kg,Paints & Coatings,Ajman,151.0,15803.66,2026-10-26,35,0.79,191.0,7,Healthy
+SKU0024,Falcon LED Panel 60x60,Electrical,Dubai - Al Quoz,172.0,15443.88,2026-11-30,0,5.01,34.0,7,Healthy
+SKU0056,Prime Binding Wire 20kg,Steel & Rebar,Ajman,99.0,15391.53,2026-11-04,26,0.74,133.0,53,Healthy
+SKU0124,Oasis Emulsion Paint 18L,Paints & Coatings,Ajman,165.0,15204.75,2026-10-22,39,0.09,1856.0,48,Healthy
+SKU0126,GulfLine MCB 32A,Electrical,Dubai - Al Quoz,100.0,15043.0,2026-10-21,40,0.09,1125.0,27,Healthy
+SKU0073,GulfLine OPC Cement 50kg,Cement & Aggregates,Ajman,199.0,14879.23,2026-11-26,4,1.7,117.0,52,Healthy
+SKU0040,GulfLine Enamel Paint 3.6L,Paints & Coatings,Sharjah - Industrial Area,99.0,14553.0,2026-11-20,10,0.73,135.0,3,Healthy
+SKU0005,Emirates Pro UPVC Pipe 110mm,Plumbing,Ajman,56.0,14378.56,2026-11-27,3,0.68,83.0,53,Healthy
+SKU0072,GulfLine Conduit 20mm,Electrical,Dubai - Al Quoz,114.0,14159.94,2026-10-14,47,0.91,125.0,4,Healthy
+SKU0048,Oasis Cable 4mm 100m,Electrical,Ajman,142.0,14073.62,2026-11-30,0,2.08,68.0,53,Healthy
+SKU0003,Falcon Porcelain Tile 60x60,Tiles & Ceramics,Sharjah - Industrial Area,339.0,13946.46,2026-11-13,17,0.73,462.0,47,Healthy
+SKU0040,GulfLine Enamel Paint 3.6L,Paints & Coatings,Dubai - Al Quoz,94.0,13818.0,2026-09-21,70,0.01,8468.0,3,Healthy
+SKU0119,Prime PPR Pipe 25mm,Plumbing,Ajman,24.0,13814.88,2026-11-25,5,0.82,29.0,25,Healthy
+SKU0046,Oasis Primer 18L,Paints & Coatings,Dubai - Al Quoz,108.0,13799.16,2026-09-30,61,1.2,90.0,53,Healthy
+SKU0001,Oasis OPC Cement 50kg,Cement & Aggregates,Ajman,79.0,13788.66,2026-11-26,4,0.36,222.0,52,Healthy
+SKU0069,Falcon Ceramic Wall Tile 30x60,Tiles & Ceramics,Ajman,176.0,13780.8,2026-11-28,2,1.28,138.0,52,Healthy
+SKU0145,Oasis OPC Cement 50kg,Cement & Aggregates,Ajman,89.0,13613.44,2026-11-25,5,1.02,87.0,52,Healthy
+SKU0105,Prime Granite Tile 60x60,Tiles & Ceramics,Dubai - Al Quoz,120.0,13401.6,2026-11-30,0,1.06,114.0,48,Healthy
+SKU0055,GulfLine Aggregate 20mm 1T,Cement & Aggregates,Sharjah - Industrial Area,221.0,13286.52,2026-11-23,7,1.5,147.0,53,Healthy
+SKU0117,Prime Mosaic Sheet,Tiles & Ceramics,Dubai - Al Quoz,291.0,13275.42,2026-11-25,5,1.07,273.0,39,Healthy
+SKU0104,Falcon GI Sheet 1.2mm,Steel & Rebar,Ajman,139.0,13122.99,2026-11-11,19,0.19,736.0,3,Healthy
+SKU0126,GulfLine MCB 32A,Electrical,Ajman,87.0,13087.41,2026-10-23,38,0.51,170.0,27,Healthy
+SKU0085,Falcon Sand Washed 1T,Cement & Aggregates,Sharjah - Industrial Area,199.0,12021.59,2026-11-18,12,1.96,102.0,26,Healthy
+SKU0144,Prime Conduit 20mm,Electrical,Ajman,136.0,11511.04,2026-10-31,30,0.52,260.0,33,Healthy
+SKU0122,BuildMax Rebar 16mm 12m,Steel & Rebar,Sharjah - Industrial Area,191.0,11290.01,2026-11-04,26,0.7,273.0,4,Healthy
+SKU0144,Prime Conduit 20mm,Electrical,Sharjah - Industrial Area,132.0,11172.48,2026-11-25,5,2.31,57.0,33,Healthy
+SKU0143,Emirates Pro Mixer Tap,Plumbing,Ajman,78.0,11093.16,2026-11-20,10,1.5,52.0,30,Healthy
+SKU0077,BuildMax UPVC Pipe 110mm,Plumbing,Ajman,116.0,10948.08,2026-11-26,4,1.81,64.0,47,Healthy
+SKU0071,Falcon Mixer Tap,Plumbing,Dubai - Al Quoz,303.0,10880.73,2026-11-28,2,2.09,145.0,3,Healthy
+SKU0125,Oasis Ball Valve 1in,Plumbing,Ajman,127.0,10736.58,2026-10-21,40,0.13,953.0,4,Healthy
+SKU0043,Oasis White Cement 40kg,Cement & Aggregates,Ajman,65.0,10536.5,2026-11-04,26,0.16,418.0,3,Healthy
+SKU0087,Oasis Mosaic Sheet,Tiles & Ceramics,Dubai - Al Quoz,372.0,10304.4,2026-11-30,0,6.41,58.0,53,Healthy
+SKU0054,Emirates Pro MCB 32A,Electrical,Ajman,69.0,10256.85,2026-10-30,31,0.34,200.0,33,Healthy
+SKU0117,Prime Mosaic Sheet,Tiles & Ceramics,Ajman,224.0,10218.88,2026-11-16,14,0.13,1680.0,39,Healthy
+SKU0126,GulfLine MCB 32A,Electrical,Sharjah - Industrial Area,66.0,9928.38,2026-10-01,60,0.04,1486.0,27,Healthy
+SKU0081,BuildMax Tile Grout 5kg,Tiles & Ceramics,Ajman,191.0,9817.4,2026-11-27,3,0.73,260.0,25,Healthy
+SKU0117,Prime Mosaic Sheet,Tiles & Ceramics,Sharjah - Industrial Area,213.0,9717.06,2026-11-27,3,1.51,141.0,39,Healthy
+SKU0067,BuildMax Ready Plaster 25kg,Cement & Aggregates,Ajman,162.0,9692.46,2026-11-19,11,1.02,158.0,27,Healthy
+SKU0041,Oasis UPVC Pipe 110mm,Plumbing,Sharjah - Industrial Area,85.0,9662.8,2026-11-25,5,0.56,153.0,31,Healthy
+SKU0028,BuildMax Putty 20kg,Paints & Coatings,Ajman,129.0,9650.49,2026-11-28,2,2.51,51.0,31,Healthy
+SKU0038,Oasis Rebar 10mm 12m,Steel & Rebar,Sharjah - Industrial Area,284.0,9596.36,2026-11-13,17,1.04,272.0,27,Healthy
+SKU0075,Falcon Granite Tile 60x60,Tiles & Ceramics,Ajman,92.0,9571.68,2026-11-17,13,0.53,173.0,52,Healthy
+SKU0038,Oasis Rebar 10mm 12m,Steel & Rebar,Dubai - Al Quoz,278.0,9393.62,2026-11-14,16,0.5,556.0,27,Healthy
+SKU0123,Emirates Pro Porcelain Tile 60x60,Tiles & Ceramics,Dubai - Al Quoz,105.0,9384.9,2026-11-25,5,0.99,106.0,22,Healthy
+SKU0080,Emirates Pro Rebar 12mm 12m,Steel & Rebar,Ajman,76.0,9345.72,2026-11-27,3,0.29,263.0,31,Healthy
+SKU0003,Falcon Porcelain Tile 60x60,Tiles & Ceramics,Ajman,224.0,9215.36,2026-10-23,38,0.13,1680.0,47,Healthy
+SKU0028,BuildMax Putty 20kg,Paints & Coatings,Dubai - Al Quoz,123.0,9201.63,2026-11-30,0,2.56,48.0,31,Healthy
+SKU0063,Oasis Porcelain Tile 60x60,Tiles & Ceramics,Dubai - Al Quoz,142.0,9130.6,2026-10-12,49,0.59,241.0,3,Healthy
+SKU0051,GulfLine Tile Grout 5kg,Tiles & Ceramics,Dubai - Al Quoz,102.0,9058.62,2026-11-30,0,2.07,49.0,47,Healthy
+SKU0019,Falcon Aggregate 20mm 1T,Cement & Aggregates,Sharjah - Industrial Area,124.0,9024.72,2026-11-30,0,1.71,72.0,33,Healthy
+SKU0109,Oasis OPC Cement 50kg,Cement & Aggregates,Dubai - Al Quoz,169.0,8865.74,2026-11-09,21,1.22,138.0,4,Healthy
+SKU0104,Falcon GI Sheet 1.2mm,Steel & Rebar,Sharjah - Industrial Area,93.0,8780.13,2026-11-30,0,2.6,36.0,3,Healthy
+SKU0035,Oasis Mixer Tap,Plumbing,Ajman,86.0,8431.44,2026-11-12,18,0.21,407.0,30,Healthy
+SKU0063,Oasis Porcelain Tile 60x60,Tiles & Ceramics,Ajman,130.0,8359.0,2026-11-19,11,0.3,433.0,3,Healthy
+SKU0109,Oasis OPC Cement 50kg,Cement & Aggregates,Sharjah - Industrial Area,156.0,8183.76,2026-11-20,10,2.36,66.0,4,Healthy
+SKU0041,Oasis UPVC Pipe 110mm,Plumbing,Dubai - Al Quoz,71.0,8071.28,2026-09-03,88,0.03,2132.0,31,Healthy
+SKU0125,Oasis Ball Valve 1in,Plumbing,Dubai - Al Quoz,92.0,7777.68,2026-10-07,54,1.73,53.0,4,Healthy
+SKU0002,Emirates Pro Rebar 10mm 12m,Steel & Rebar,Ajman,57.0,7714.95,2026-11-26,4,2.01,28.0,25,Healthy
+SKU0094,Oasis Emulsion Paint 18L,Paints & Coatings,Ajman,93.0,7542.3,2026-11-25,5,0.32,289.0,47,Healthy
+SKU0081,BuildMax Tile Grout 5kg,Tiles & Ceramics,Dubai - Al Quoz,144.0,7401.6,2026-11-30,0,1.82,79.0,25,Healthy
+SKU0087,Oasis Mosaic Sheet,Tiles & Ceramics,Ajman,262.0,7257.4,2026-11-30,0,3.84,68.0,53,Healthy
+SKU0035,Oasis Mixer Tap,Plumbing,Dubai - Al Quoz,74.0,7254.96,2026-11-26,4,0.01,6667.0,30,Healthy
+SKU0055,GulfLine Aggregate 20mm 1T,Cement & Aggregates,Dubai - Al Quoz,120.0,7214.4,2026-10-27,34,0.93,129.0,53,Healthy
+SKU0085,Falcon Sand Washed 1T,Cement & Aggregates,Ajman,114.0,6886.74,2026-09-10,81,0.71,160.0,26,Healthy
+SKU0120,GulfLine Cable 4mm 100m,Electrical,Dubai - Al Quoz,138.0,6828.24,2026-11-14,16,0.11,1242.0,53,Healthy
+SKU0034,Oasis Emulsion Paint 18L,Paints & Coatings,Dubai - Al Quoz,157.0,6801.24,2026-11-30,0,2.54,62.0,25,Healthy
+SKU0125,Oasis Ball Valve 1in,Plumbing,Sharjah - Industrial Area,80.0,6763.2,2026-09-17,74,0.01,7207.0,4,Healthy
+SKU0086,GulfLine Rebar 16mm 12m,Steel & Rebar,Sharjah - Industrial Area,35.0,6589.8,2026-11-18,12,2.57,14.0,4,Healthy
+SKU0041,Oasis UPVC Pipe 110mm,Plumbing,Ajman,57.0,6479.76,2026-10-12,49,0.28,205.0,31,Healthy
+SKU0071,Falcon Mixer Tap,Plumbing,Ajman,178.0,6391.98,2026-11-11,19,0.99,180.0,3,Healthy
+SKU0050,GulfLine Rebar 16mm 12m,Steel & Rebar,Sharjah - Industrial Area,113.0,6325.74,2026-11-04,26,0.52,216.0,53,Healthy
+SKU0063,Oasis Porcelain Tile 60x60,Tiles & Ceramics,Sharjah - Industrial Area,98.0,6301.4,2026-11-30,0,0.73,134.0,3,Healthy
+SKU0074,Prime Rebar 10mm 12m,Steel & Rebar,Ajman,28.0,6184.08,2026-10-31,30,0.47,60.0,53,Healthy
+SKU0132,BuildMax LED Panel 60x60,Electrical,Dubai - Al Quoz,28.0,5893.72,2026-11-19,11,1.09,26.0,4,Healthy
+SKU0122,BuildMax Rebar 16mm 12m,Steel & Rebar,Dubai - Al Quoz,99.0,5851.89,2026-09-21,70,0.18,557.0,4,Healthy
+SKU0107,Falcon Mixer Tap,Plumbing,Ajman,67.0,5113.44,2026-10-29,32,0.62,108.0,48,Healthy
+SKU0034,Oasis Emulsion Paint 18L,Paints & Coatings,Ajman,115.0,4981.8,2026-11-20,10,1.49,77.0,25,Healthy
+SKU0097,GulfLine Tile Adhesive 20kg,Cement & Aggregates,Dubai - Al Quoz,66.0,4829.88,2026-11-23,7,0.56,119.0,33,Healthy
+SKU0122,BuildMax Rebar 16mm 12m,Steel & Rebar,Ajman,80.0,4728.8,2026-11-16,14,0.23,343.0,4,Healthy
+SKU0033,Emirates Pro Porcelain Tile 60x60,Tiles & Ceramics,Sharjah - Industrial Area,104.0,4703.92,2026-11-25,5,1.27,82.0,54,Healthy
+SKU0033,Emirates Pro Porcelain Tile 60x60,Tiles & Ceramics,Ajman,101.0,4568.23,2026-11-30,0,0.24,413.0,54,Healthy
+SKU0047,Oasis PPR Pipe 25mm,Plumbing,Dubai - Al Quoz,37.0,4554.33,2026-11-11,19,0.3,123.0,52,Healthy
+SKU0003,Falcon Porcelain Tile 60x60,Tiles & Ceramics,Dubai - Al Quoz,106.0,4360.84,2026-11-19,11,1.16,92.0,47,Healthy
+SKU0038,Oasis Rebar 10mm 12m,Steel & Rebar,Ajman,129.0,4358.91,2026-11-11,19,1.0,129.0,27,Healthy
+SKU0015,Emirates Pro Granite Tile 60x60,Tiles & Ceramics,Dubai - Al Quoz,42.0,4243.26,2026-11-04,26,0.78,54.0,52,Healthy
+SKU0085,Falcon Sand Washed 1T,Cement & Aggregates,Dubai - Al Quoz,70.0,4228.7,2026-11-16,14,1.54,45.0,26,Healthy
+SKU0111,Prime Tile Grout 5kg,Tiles & Ceramics,Dubai - Al Quoz,176.0,4095.52,2026-10-12,49,0.52,337.0,53,Healthy
+SKU0027,Emirates Pro Mosaic Sheet,Tiles & Ceramics,Dubai - Al Quoz,163.0,3625.12,2026-10-19,42,0.29,564.0,48,Healthy
+SKU0111,Prime Tile Grout 5kg,Tiles & Ceramics,Ajman,155.0,3606.85,2026-11-20,10,0.49,317.0,53,Healthy
+SKU0111,Prime Tile Grout 5kg,Tiles & Ceramics,Sharjah - Industrial Area,152.0,3537.04,2026-10-21,40,1.11,137.0,53,Healthy
+SKU0109,Oasis OPC Cement 50kg,Cement & Aggregates,Ajman,66.0,3462.36,2026-11-27,3,0.67,99.0,4,Healthy
+SKU0053,Falcon Ball Valve 1in,Plumbing,Sharjah - Industrial Area,39.0,3410.55,2026-11-30,0,0.79,49.0,3,Healthy
+SKU0129,GulfLine Ceramic Wall Tile 30x60,Tiles & Ceramics,Sharjah - Industrial Area,45.0,2986.2,2026-11-30,0,0.53,84.0,4,Healthy
+SKU0097,GulfLine Tile Adhesive 20kg,Cement & Aggregates,Sharjah - Industrial Area,36.0,2634.48,2026-11-09,21,0.46,79.0,33,Healthy
+SKU0107,Falcon Mixer Tap,Plumbing,Sharjah - Industrial Area,34.0,2594.88,2026-11-25,5,0.69,49.0,48,Healthy
+SKU0027,Emirates Pro Mosaic Sheet,Tiles & Ceramics,Sharjah - Industrial Area,108.0,2401.92,2026-11-25,5,1.14,94.0,48,Healthy
+SKU0068,Prime GI Sheet 1.2mm,Steel & Rebar,Dubai - Al Quoz,78.0,2337.66,2026-11-11,19,0.52,149.0,53,Healthy
+SKU0030,BuildMax Switch Socket 13A,Electrical,Sharjah - Industrial Area,136.0,2286.16,2026-11-30,0,0.49,278.0,26,Healthy
+SKU0035,Oasis Mixer Tap,Plumbing,Sharjah - Industrial Area,23.0,2254.92,2026-11-11,19,0.69,33.0,30,Healthy
+SKU0120,GulfLine Cable 4mm 100m,Electrical,Sharjah - Industrial Area,45.0,2226.6,2026-10-31,30,0.61,74.0,53,Healthy
+SKU0148,Prime Putty 20kg,Paints & Coatings,Sharjah - Industrial Area,18.0,1883.88,2026-11-16,14,2.11,9.0,7,Healthy
+SKU0059,BuildMax Water Heater 50L,Plumbing,Dubai - Al Quoz,91.0,1769.95,2026-10-31,30,0.21,431.0,54,Healthy
+SKU0059,BuildMax Water Heater 50L,Plumbing,Sharjah - Industrial Area,82.0,1594.9,2026-10-31,30,0.71,115.0,54,Healthy
+SKU0019,Falcon Aggregate 20mm 1T,Cement & Aggregates,Ajman,18.0,1310.04,2026-10-16,45,0.17,108.0,33,Healthy
+SKU0030,BuildMax Switch Socket 13A,Electrical,Ajman,58.0,974.98,2026-11-30,0,0.49,119.0,26,Healthy
+SKU0070,Emirates Pro Enamel Paint 3.6L,Paints & Coatings,Dubai - Al Quoz,6.0,944.58,2026-11-11,19,0.14,42.0,7,Healthy
+SKU0030,BuildMax Switch Socket 13A,Electrical,Dubai - Al Quoz,29.0,487.49,2026-10-13,48,0.23,124.0,26,Healthy

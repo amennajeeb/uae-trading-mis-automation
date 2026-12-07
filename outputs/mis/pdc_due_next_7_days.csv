@@ -1,0 +1,5 @@
+salesman_id,customer,cheque_no,cheque_amount,received_date,cheque_date,pdc_status,days_to_cheque_date
+S08,Al Waha General Contracting Co.,500674,2032.46,2026-09-08,2026-11-08,Returned,-22
+S02,Skyline Technical Services LLC,500671,7504.690000000001,2026-09-28,2026-11-26,Returned,-4
+S02,Al Nakheel Technical Services LLC,500621,12763.14,2026-10-04,2026-11-30,Cleared,0
+S06,Al Reem General Contracting Co.,500686,10021.17,2026-09-05,2026-11-30,Cleared,0
