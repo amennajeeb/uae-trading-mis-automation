@@ -1,0 +1,104 @@
+relationship 'Sales to Date (Invoice Date)'
+	fromColumn: Sales.'Invoice Date'
+	toColumn: Date.Date
+
+relationship 'Sales to Branch'
+	fromColumn: Sales.Branch
+	toColumn: Branch.Branch
+
+relationship 'Sales to Customer'
+	fromColumn: Sales.'Customer Key'
+	toColumn: Customer.'Customer Key'
+
+relationship 'Sales to Product'
+	fromColumn: Sales.SKU
+	toColumn: Product.SKU
+
+relationship 'Sales to Salesman'
+	fromColumn: Sales.'Salesman Key'
+	toColumn: Salesman.'Salesman Key'
+
+relationship 'Product to Category'
+	fromColumn: Product.Category
+	toColumn: Category.Category
+
+relationship 'Budget to Date (Month Start)'
+	fromColumn: Budget.'Month Start'
+	toColumn: Date.Date
+
+relationship 'Budget to Branch'
+	fromColumn: Budget.Branch
+	toColumn: Branch.Branch
+
+relationship 'Budget to Category'
+	fromColumn: Budget.Category
+	toColumn: Category.Category
+
+relationship 'Invoices to Date (Invoice Date)'
+	fromColumn: Invoices.'Invoice Date'
+	toColumn: Date.Date
+
+relationship 'Invoices to Branch'
+	fromColumn: Invoices.Branch
+	toColumn: Branch.Branch
+
+relationship 'Invoices to Customer'
+	fromColumn: Invoices.'Customer Key'
+	toColumn: Customer.'Customer Key'
+
+relationship 'Invoices to Salesman'
+	fromColumn: Invoices.'Salesman Key'
+	toColumn: Salesman.'Salesman Key'
+
+relationship 'Collections to Date (Value Date)'
+	fromColumn: Collections.'Value Date'
+	toColumn: Date.Date
+
+relationship 'Collections to Customer'
+	fromColumn: Collections.'Customer Key'
+	toColumn: Customer.'Customer Key'
+
+relationship 'Collections to Salesman'
+	fromColumn: Collections.'Salesman Key'
+	toColumn: Salesman.'Salesman Key'
+
+relationship 'PDC to Date (Cheque Date)'
+	fromColumn: PDC.'Cheque Date'
+	toColumn: Date.Date
+
+relationship 'PDC to Salesman'
+	fromColumn: PDC.'Salesman Key'
+	toColumn: Salesman.'Salesman Key'
+
+relationship 'Stock to Product'
+	fromColumn: Stock.SKU
+	toColumn: Product.SKU
+
+relationship 'Stock to Branch'
+	fromColumn: Stock.Branch
+	toColumn: Branch.Branch
+
+relationship 'Salesman Performance to Date (Month Start)'
+	fromColumn: 'Salesman Performance'.'Month Start'
+	toColumn: Date.Date
+
+relationship 'Salesman Performance to Salesman'
+	fromColumn: 'Salesman Performance'.'Salesman Key'
+	toColumn: Salesman.'Salesman Key'
+
+relationship 'Forecast to Date (Month Start)'
+	fromColumn: Forecast.'Month Start'
+	toColumn: Date.Date
+
+relationship 'Forecast to Branch'
+	fromColumn: Forecast.Branch
+	toColumn: Branch.Branch
+
+relationship 'Exceptions to Date (Event Date)'
+	fromColumn: Exceptions.'Event Date'
+	toColumn: Date.Date
+
+relationship 'Exceptions to Customer'
+	fromColumn: Exceptions.'Customer Key'
+	toColumn: Customer.'Customer Key'
+

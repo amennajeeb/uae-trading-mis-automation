@@ -1,0 +1,107 @@
+/// Monthly sales by branch, actual (Jun 2025 - Nov 2026) and forecast (Dec 2026 - Feb 2027): one row per month, branch and series (outputs\mis\forecast.csv). The 'All branches' rows are left out because the company total is the sum of the branches.
+table Forecast
+	lineageTag: e983724c-3803-4440-9a60-41ae314f796d
+
+	/// Forecast net sales in AED from the best backtested model per branch.
+	measure 'Forecast Sales' =
+			CALCULATE (
+				SUM ( 'Forecast'[Sales Amount] ),
+				KEEPFILTERS ( 'Forecast'[Series] = "Forecast" )
+			)
+		formatString: #,##0
+		displayFolder: Forecast
+		lineageTag: e14c7de6-d02a-404a-94cd-9e666c5ffcfd
+
+	/// Actual net sales in AED as stored with the forecast (same figures as the Sales measure at month level).
+	measure 'Forecast Actual Sales' =
+			CALCULATE (
+				SUM ( 'Forecast'[Sales Amount] ),
+				KEEPFILTERS ( 'Forecast'[Series] = "Actual" )
+			)
+		formatString: #,##0
+		displayFolder: Forecast
+		lineageTag: 6df4400e-4dc8-4c74-99b0-19e826f8efae
+
+	/// Hold-out error (Sep-Nov 2026) of the chosen model: mean absolute percentage error, averaged across the branches in context.
+	measure 'Forecast MAPE (%)' =
+			CALCULATE (
+				AVERAGE ( 'Forecast'[Model MAPE] ),
+				KEEPFILTERS ( 'Forecast'[Series] = "Forecast" )
+			)
+		formatString: 0.0%
+		displayFolder: Forecast
+		lineageTag: 8e48c674-d185-4036-ab97-6a2f8cf5f12f
+
+	column 'Month Start'
+		dataType: dateTime
+		isHidden
+		formatString: dd-mmm-yyyy
+		lineageTag: f36105e7-220b-4b31-b36b-3247a58db928
+		summarizeBy: none
+		sourceColumn: Month Start
+
+	column Branch
+		dataType: string
+		isHidden
+		lineageTag: c2012747-c5ef-4f0f-93c4-99f77b201a98
+		summarizeBy: none
+		sourceColumn: Branch
+
+	/// Actual or Forecast.
+	column Series
+		dataType: string
+		lineageTag: 41c207ee-bf27-4306-8c51-a1099eec080f
+		summarizeBy: none
+		sourceColumn: Series
+
+	column 'Sales Amount'
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		lineageTag: f717cd43-6952-4008-857c-35d9e99ce59a
+		summarizeBy: sum
+		sourceColumn: Sales Amount
+
+	/// Model chosen for the branch: Seasonal naive + growth, 3-month moving average or Holt trend.
+	column Model
+		dataType: string
+		lineageTag: c34e4dc5-83ad-4f8e-be9e-d6fd0d8f92be
+		summarizeBy: none
+		sourceColumn: Model
+
+	/// Hold-out MAPE of the chosen model as a fraction (0.292 = 29.2%).
+	column 'Model MAPE'
+		dataType: double
+		isHidden
+		formatString: 0.0%
+		lineageTag: f6ae6e37-9f1d-4ccf-a747-0b261251f010
+		summarizeBy: none
+		sourceColumn: Model MAPE
+
+	partition Forecast = m
+		mode: import
+		source =
+				let
+					Source = LoadCsv("outputs\mis\forecast.csv"),
+					Branches = Table.SelectRows(Source, each [branch] <> "All branches"),
+					Blanked = Table.ReplaceValue(Branches, "", null, Replacer.ReplaceValue, {"model", "model_mape_pct"}),
+					AddMonthStart = Table.AddColumn(Blanked, "Month Start", each Date.FromText([month] & "-01", [Format = "yyyy-MM-dd", Culture = "en-US"]), type date),
+					Typed = Table.TransformColumnTypes(AddMonthStart, {{"sales_aed", Currency.Type}, {"model_mape_pct", type number}}, "en-US"),
+					MapeFraction = Table.TransformColumns(Typed, {{"model_mape_pct", each if _ = null then null else _ / 100, type number}}),
+					Selected = Table.SelectColumns(MapeFraction, {"Month Start", "branch", "type", "sales_aed", "model", "model_mape_pct"}),
+					Renamed = Table.RenameColumns(
+						Selected,
+						{
+							{"branch", "Branch"},
+							{"type", "Series"},
+							{"sales_aed", "Sales Amount"},
+							{"model", "Model"},
+							{"model_mape_pct", "Model MAPE"}
+						}
+					),
+					Retyped = Table.TransformColumnTypes(Renamed, {{"Branch", type text}, {"Series", type text}, {"Model", type text}}),
+					ModelLabels = [SEASONAL_NAIVE_GROWTH = "Seasonal naive + growth", MOVING_AVG_3M = "3-month moving average", HOLT_TREND = "Holt trend"],
+					Labelled = Table.TransformColumns(Retyped, {{"Model", each if _ = null then null else Record.FieldOrDefault(ModelLabels, _, _), type text}})
+				in
+					Labelled
+

@@ -1,0 +1,111 @@
+/// One row per customer (master customer after duplicate IDs were merged in 02_clean.py).
+table Customer
+	lineageTag: 1acc56a6-23c6-4dd3-afb3-b91759061ffc
+
+	/// Customer code such as C0220.
+	column 'Customer Key'
+		dataType: string
+		isKey
+		lineageTag: 9f9d252a-2d93-442f-9d4d-653b2f878e98
+		summarizeBy: none
+		sourceColumn: Customer Key
+
+	column Customer
+		dataType: string
+		lineageTag: 876d057a-2ac9-4820-a31f-439f2b834b06
+		isDefaultLabel
+		summarizeBy: none
+		sourceColumn: Customer
+
+	/// UAE Tax Registration Number (15 digits). Blank or invalid values block e-invoicing.
+	column TRN
+		dataType: string
+		lineageTag: 28fccdc0-25ee-4064-a31e-72428f1b6007
+		summarizeBy: none
+		sourceColumn: TRN
+
+	column Emirate
+		dataType: string
+		lineageTag: 6473f631-04ef-49b2-b5b9-0c4c863ab588
+		summarizeBy: none
+		sourceColumn: Emirate
+
+	/// contractor, retailer, ...
+	column 'Customer Type'
+		dataType: string
+		lineageTag: 814c926a-f0e0-4b7e-8321-c34f80aa8ccc
+		summarizeBy: none
+		sourceColumn: Customer Type
+
+	/// Approved credit limit in AED. Zero means no limit set.
+	column 'Credit Limit'
+		dataType: decimal
+		formatString: #,##0
+		lineageTag: 1cbf74c8-0856-4aac-a95d-e5b2ef89602f
+		summarizeBy: none
+		sourceColumn: Credit Limit
+
+	column 'Payment Terms Days'
+		dataType: int64
+		formatString: 0
+		lineageTag: 1008f1e7-15c5-4005-8ed5-8c17668ca0f1
+		summarizeBy: none
+		sourceColumn: Payment Terms Days
+
+	/// Salesman who owns the account.
+	column 'Account Salesman'
+		dataType: string
+		lineageTag: 339b6f5b-dcbf-4655-938d-71766ebcdbc1
+		summarizeBy: none
+		sourceColumn: Account Salesman
+
+	/// Branch that serves the account.
+	column 'Home Branch'
+		dataType: string
+		lineageTag: 23e1be1b-df5e-4bb4-9525-ba716012ac81
+		summarizeBy: none
+		sourceColumn: Home Branch
+
+	partition Customer = m
+		mode: import
+		source =
+				let
+					Customers = LoadCsv("data\clean\customers.csv"),
+					Salesmen = Table.SelectColumns(LoadCsv("data\clean\salesmen.csv"), {"salesman_id", "salesman_name"}),
+					Joined = Table.NestedJoin(Customers, {"salesman_id"}, Salesmen, {"salesman_id"}, "Sm", JoinKind.LeftOuter),
+					Expanded = Table.ExpandTableColumn(Joined, "Sm", {"salesman_name"}, {"Account Salesman"}),
+					Selected = Table.SelectColumns(
+						Expanded,
+						{"customer_id", "customer_name", "trn", "emirate", "customer_type", "credit_limit_aed", "payment_terms_days", "Account Salesman", "branch"}
+					),
+					Renamed = Table.RenameColumns(
+						Selected,
+						{
+							{"customer_id", "Customer Key"},
+							{"customer_name", "Customer"},
+							{"trn", "TRN"},
+							{"emirate", "Emirate"},
+							{"customer_type", "Customer Type"},
+							{"credit_limit_aed", "Credit Limit"},
+							{"payment_terms_days", "Payment Terms Days"},
+							{"branch", "Home Branch"}
+						}
+					),
+					Typed = Table.TransformColumnTypes(
+						Renamed,
+						{
+							{"Customer Key", type text},
+							{"Customer", type text},
+							{"TRN", type text},
+							{"Emirate", type text},
+							{"Customer Type", type text},
+							{"Credit Limit", Currency.Type},
+							{"Payment Terms Days", Int64.Type},
+							{"Account Salesman", type text},
+							{"Home Branch", type text}
+						},
+						"en-US"
+					)
+				in
+					Typed
+

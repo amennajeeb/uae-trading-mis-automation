@@ -1,0 +1,136 @@
+/// One row per product (SKU), with its supplier.
+table Product
+	lineageTag: 5ddcc487-a106-4f2f-b567-179213fdb8a5
+
+	column SKU
+		dataType: string
+		isKey
+		lineageTag: c275c91c-ed12-463f-8397-d7e8044f4be1
+		summarizeBy: none
+		sourceColumn: SKU
+
+	/// Product name in English.
+	column Product
+		dataType: string
+		lineageTag: bd9d5a89-0390-4f6e-beab-c1561c64fbdb
+		isDefaultLabel
+		summarizeBy: none
+		sourceColumn: Product
+
+	column 'Product (Arabic)'
+		dataType: string
+		lineageTag: 32feb4c1-ae5f-4d53-aabf-ca339b1ffcf7
+		summarizeBy: none
+		sourceColumn: Product (Arabic)
+
+	column Category
+		dataType: string
+		isHidden
+		lineageTag: 458ca6dc-e390-425b-932c-304118a65706
+		summarizeBy: none
+		sourceColumn: Category
+
+	column Brand
+		dataType: string
+		lineageTag: 5b9bcef9-a5f1-4401-a198-6d598934bbba
+		summarizeBy: none
+		sourceColumn: Brand
+
+	/// Unit of sale (bag, pc, ...).
+	column Unit
+		dataType: string
+		lineageTag: 221a4c29-130a-41de-941f-732bc4d0b70f
+		summarizeBy: none
+		sourceColumn: Unit
+
+	/// Purchase cost per unit in AED, used for cost of sales.
+	column 'Unit Cost'
+		dataType: decimal
+		formatString: #,##0.00
+		lineageTag: 19599c6b-7775-4561-ac5c-5b277bf029ac
+		summarizeBy: none
+		sourceColumn: Unit Cost
+
+	/// List selling price per unit in AED, before discount and VAT.
+	column 'List Price'
+		dataType: decimal
+		formatString: #,##0.00
+		lineageTag: 54309be8-c446-4e02-b500-3674f146d161
+		summarizeBy: none
+		sourceColumn: List Price
+
+	column 'Reorder Level'
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 20661200-1285-4dda-a3dd-53ac1e8aab0c
+		summarizeBy: none
+		sourceColumn: Reorder Level
+
+	column Supplier
+		dataType: string
+		lineageTag: bbe43e3f-fc74-4247-b7e3-eb3ac5ce5754
+		summarizeBy: none
+		sourceColumn: Supplier
+
+	column 'Supplier Country'
+		dataType: string
+		lineageTag: aad3f466-484e-4b0a-99a7-d190c8752e74
+		summarizeBy: none
+		sourceColumn: Supplier Country
+
+	/// Supplier lead time in days.
+	column 'Lead Time Days'
+		dataType: int64
+		formatString: 0
+		lineageTag: 1e8c15ac-800f-46a3-8bea-384545a046d9
+		summarizeBy: none
+		sourceColumn: Lead Time Days
+
+	partition Product = m
+		mode: import
+		source =
+				let
+					Products = LoadCsv("data\clean\products.csv"),
+					Suppliers = Table.SelectColumns(LoadCsv("data\clean\suppliers.csv"), {"supplier_id", "supplier_name", "country"}),
+					Joined = Table.NestedJoin(Products, {"supplier_id"}, Suppliers, {"supplier_id"}, "Sup", JoinKind.LeftOuter),
+					Expanded = Table.ExpandTableColumn(Joined, "Sup", {"supplier_name", "country"}, {"Supplier", "Supplier Country"}),
+					Selected = Table.SelectColumns(
+						Expanded,
+						{"sku", "item_name_en", "item_name_ar", "category", "brand", "unit", "unit_cost_aed", "list_price_aed", "reorder_level", "Supplier", "Supplier Country", "lead_time_days"}
+					),
+					Renamed = Table.RenameColumns(
+						Selected,
+						{
+							{"sku", "SKU"},
+							{"item_name_en", "Product"},
+							{"item_name_ar", "Product (Arabic)"},
+							{"category", "Category"},
+							{"brand", "Brand"},
+							{"unit", "Unit"},
+							{"unit_cost_aed", "Unit Cost"},
+							{"list_price_aed", "List Price"},
+							{"reorder_level", "Reorder Level"},
+							{"lead_time_days", "Lead Time Days"}
+						}
+					),
+					Typed = Table.TransformColumnTypes(
+						Renamed,
+						{
+							{"SKU", type text},
+							{"Product", type text},
+							{"Product (Arabic)", type text},
+							{"Category", type text},
+							{"Brand", type text},
+							{"Unit", type text},
+							{"Unit Cost", Currency.Type},
+							{"List Price", Currency.Type},
+							{"Reorder Level", Int64.Type},
+							{"Supplier", type text},
+							{"Supplier Country", type text},
+							{"Lead Time Days", Int64.Type}
+						},
+						"en-US"
+					)
+				in
+					Typed
+

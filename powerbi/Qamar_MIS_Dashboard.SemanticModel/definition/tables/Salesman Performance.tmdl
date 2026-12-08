@@ -1,0 +1,106 @@
+/// Monthly collection target, achievement and commission per salesman: one row per salesman per month (outputs\incentive_check.csv, calculated in Python and cross-checked against vw_salesman_monthly). Stored on the first day of the month.
+table 'Salesman Performance'
+	lineageTag: daf2b8b5-136d-40fd-8c29-e70e544e0be9
+
+	/// Cash collected net of VAT that counts toward the salesman's target.
+	measure 'Collected (Net)' = SUM ( 'Salesman Performance'[Collected Net Amount] )
+		formatString: #,##0
+		displayFolder: Incentives
+		lineageTag: 9aca4d86-08e3-452b-9d31-94e2e7f2370f
+
+	/// Sum of monthly collection targets for the salesman-months in context.
+	measure 'Collection Target' = SUM ( 'Salesman Performance'[Monthly Target] )
+		formatString: #,##0
+		displayFolder: Incentives
+		lineageTag: 8b1b522f-fb42-424e-8ff5-07b91186b535
+
+	/// Collected (net) as a share of target. Commission slab: below 80% = 0, 80-100% = 1%, above 100% = 1.5% of collected.
+	measure 'Target Achievement (%)' = DIVIDE ( [Collected (Net)], [Collection Target] )
+		formatString: 0.0%
+		displayFolder: Incentives
+		lineageTag: 8e14c770-542c-4ead-8c53-9dce1f67c459
+
+	/// Commission earned in AED, from the monthly slab rule.
+	measure Commission = SUM ( 'Salesman Performance'[Commission Amount] )
+		formatString: #,##0
+		displayFolder: Incentives
+		lineageTag: cb143b55-840b-4a83-be98-7daba6571d38
+
+	column 'Salesman Key'
+		dataType: string
+		isHidden
+		lineageTag: ac865c7a-ed3f-46c2-b129-ff4038c9abd6
+		summarizeBy: none
+		sourceColumn: Salesman Key
+
+	column 'Month Start'
+		dataType: dateTime
+		isHidden
+		formatString: dd-mmm-yyyy
+		lineageTag: f7b84249-83a1-48a9-b878-cec4adccfac1
+		summarizeBy: none
+		sourceColumn: Month Start
+
+	column 'Collected Net Amount'
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		lineageTag: 5fdf33ae-b129-4efd-9fa2-3e1a12c41061
+		summarizeBy: sum
+		sourceColumn: Collected Net Amount
+
+	column 'Monthly Target'
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		lineageTag: 0d35a421-3da0-4267-b50f-6cfcfc1eefd8
+		summarizeBy: sum
+		sourceColumn: Monthly Target
+
+	/// Commission rate applied that month (0, 0.01 or 0.015).
+	column 'Commission Rate'
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 3eaeec96-a430-4a5a-bf5b-386d060b98f6
+		summarizeBy: none
+		sourceColumn: Commission Rate
+
+	column 'Commission Amount'
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		lineageTag: 68a5d1d0-153c-4144-b2a9-e2efc77089d5
+		summarizeBy: sum
+		sourceColumn: Commission Amount
+
+	partition 'Salesman Performance' = m
+		mode: import
+		source =
+				let
+					Source = LoadCsv("outputs\incentive_check.csv"),
+					AddMonthStart = Table.AddColumn(Source, "Month Start", each Date.FromText([month] & "-01", [Format = "yyyy-MM-dd", Culture = "en-US"]), type date),
+					Selected = Table.SelectColumns(AddMonthStart, {"salesman_id", "Month Start", "collected_net_aed", "monthly_target_aed", "commission_rate", "commission_aed"}),
+					Renamed = Table.RenameColumns(
+						Selected,
+						{
+							{"salesman_id", "Salesman Key"},
+							{"collected_net_aed", "Collected Net Amount"},
+							{"monthly_target_aed", "Monthly Target"},
+							{"commission_rate", "Commission Rate"},
+							{"commission_aed", "Commission Amount"}
+						}
+					),
+					Typed = Table.TransformColumnTypes(
+						Renamed,
+						{
+							{"Salesman Key", type text},
+							{"Collected Net Amount", Currency.Type},
+							{"Monthly Target", Currency.Type},
+							{"Commission Rate", type number},
+							{"Commission Amount", Currency.Type}
+						},
+						"en-US"
+					)
+				in
+					Typed
+

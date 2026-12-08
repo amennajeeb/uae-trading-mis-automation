@@ -1,0 +1,151 @@
+/// Calendar at daily grain, one row per date, 1 Jan 2025 to 31 Dec 2027 (full years, so last-year comparisons work). UAE flags come from data\clean\calendar.csv and are blank outside the simulated period.
+table Date
+	lineageTag: e99fecb1-fdb0-4c64-ab92-6be0b5027a45
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: dd-mmm-yyyy
+		lineageTag: 2f867b44-ef0a-4675-b158-8ada9a3bc70d
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 55a64b65-5939-4abb-8391-78f414bcefaa
+		summarizeBy: none
+		sourceColumn: Year
+
+	column 'Month Number'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 8740fabf-f954-405f-99e6-4c0778bd7360
+		summarizeBy: none
+		sourceColumn: Month Number
+
+	/// Short month name (Jan, Feb, ...), sorted by month number.
+	column Month
+		dataType: string
+		lineageTag: 45128932-8ae3-4798-a9d6-b3dda9b6ecd7
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: 'Month Number'
+
+	/// Month and year label such as Nov 2026, sorted chronologically.
+	column 'Year Month'
+		dataType: string
+		lineageTag: 238ebe20-1615-48eb-b6b5-85e1788048f2
+		summarizeBy: none
+		sourceColumn: Year Month
+		sortByColumn: 'Year Month Key'
+
+	column 'Year Month Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 9febd535-2039-4856-9f1b-6bf99eec6bdc
+		summarizeBy: none
+		sourceColumn: Year Month Key
+
+	/// First day of the month. Budget, forecast and salesman performance are stored on this date.
+	column 'Month Start'
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: 183aa591-0ff7-4c23-9a8c-6d1e33c23f28
+		summarizeBy: none
+		sourceColumn: Month Start
+
+	column Quarter
+		dataType: string
+		lineageTag: 2d207b7e-bfcd-4e54-94e4-19d288b3cc6e
+		summarizeBy: none
+		sourceColumn: Quarter
+
+	column Weekday
+		dataType: string
+		lineageTag: fc4b9d59-f7ad-499b-8921-643f8963dc3e
+		summarizeBy: none
+		sourceColumn: Weekday
+		sortByColumn: 'Weekday Number'
+
+	column 'Weekday Number'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d7397171-44d0-4c3d-bc1d-47775b2e5f77
+		summarizeBy: none
+		sourceColumn: Weekday Number
+
+	column 'Is Ramadan'
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: dfaf60bb-bd01-47b1-8563-483cb4142d1f
+		summarizeBy: none
+		sourceColumn: Is Ramadan
+
+	column 'Is UAE Public Holiday'
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 69784766-6b6b-4cea-a69e-3949f4ea7445
+		summarizeBy: none
+		sourceColumn: Is UAE Public Holiday
+
+	column 'Is Summer Peak'
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 12bb8fb2-ebab-4757-a7c3-ff0f04c7e0c9
+		summarizeBy: none
+		sourceColumn: Is Summer Peak
+
+	column 'Is Trading Day'
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 816a7e51-966d-4545-a487-5d0405e14130
+		summarizeBy: none
+		sourceColumn: Is Trading Day
+
+	partition Date = m
+		mode: import
+		source =
+				let
+					StartDate = #date(2025, 1, 1),
+					EndDate = #date(2027, 12, 31),
+					Dates = List.Dates(StartDate, Duration.Days(EndDate - StartDate) + 1, #duration(1, 0, 0, 0)),
+					Base = Table.FromList(Dates, Splitter.SplitByNothing(), type table [Date = date]),
+					AddYear = Table.AddColumn(Base, "Year", each Date.Year([Date]), Int64.Type),
+					AddMonthNo = Table.AddColumn(AddYear, "Month Number", each Date.Month([Date]), Int64.Type),
+					AddMonth = Table.AddColumn(AddMonthNo, "Month", each Date.ToText([Date], "MMM", "en-US"), type text),
+					AddYearMonth = Table.AddColumn(AddMonth, "Year Month", each Date.ToText([Date], "MMM yyyy", "en-US"), type text),
+					AddYearMonthKey = Table.AddColumn(AddYearMonth, "Year Month Key", each [Year] * 100 + [Month Number], Int64.Type),
+					AddMonthStart = Table.AddColumn(AddYearMonthKey, "Month Start", each Date.StartOfMonth([Date]), type date),
+					AddQuarter = Table.AddColumn(AddMonthStart, "Quarter", each "Q" & Text.From(Date.QuarterOfYear([Date])), type text),
+					AddWeekday = Table.AddColumn(AddQuarter, "Weekday", each Date.DayOfWeekName([Date], "en-US"), type text),
+					AddWeekdayNo = Table.AddColumn(AddWeekday, "Weekday Number", each Date.DayOfWeek([Date], Day.Monday) + 1, Int64.Type),
+					Calendar = Table.TransformColumnTypes(
+						Table.SelectColumns(
+							LoadCsv("data\clean\calendar.csv"),
+							{"date", "is_ramadan", "is_uae_public_holiday", "is_summer_peak", "is_trading_day"}
+						),
+						{
+							{"date", type date},
+							{"is_ramadan", type logical},
+							{"is_uae_public_holiday", type logical},
+							{"is_summer_peak", type logical},
+							{"is_trading_day", type logical}
+						},
+						"en-US"
+					),
+					Joined = Table.NestedJoin(AddWeekdayNo, {"Date"}, Calendar, {"date"}, "Cal", JoinKind.LeftOuter),
+					Expanded = Table.ExpandTableColumn(
+						Joined,
+						"Cal",
+						{"is_ramadan", "is_uae_public_holiday", "is_summer_peak", "is_trading_day"},
+						{"Is Ramadan", "Is UAE Public Holiday", "Is Summer Peak", "Is Trading Day"}
+					),
+					Sorted = Table.Sort(Expanded, {{"Date", Order.Ascending}})
+				in
+					Sorted
+

@@ -2,3 +2,10 @@ __pycache__/
 *.pyc
 ~$*
 ~$*
+
+# Power BI Desktop per-user state and data cache
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Working notes
+_brief/

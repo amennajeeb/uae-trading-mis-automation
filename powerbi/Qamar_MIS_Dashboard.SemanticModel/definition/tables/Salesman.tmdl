@@ -1,0 +1,62 @@
+/// One row per salesman (8 salesmen).
+table Salesman
+	lineageTag: 3e8ba8f5-1e2c-474b-92f2-fd6f58474c06
+
+	column 'Salesman Key'
+		dataType: string
+		isHidden
+		isKey
+		lineageTag: 6cfd2371-3101-4204-9f05-9dc19ec826be
+		summarizeBy: none
+		sourceColumn: Salesman Key
+
+	column Salesman
+		dataType: string
+		lineageTag: 7a4e9fd5-b27a-423b-8f4d-4e44771930dc
+		isDefaultLabel
+		summarizeBy: none
+		sourceColumn: Salesman
+
+	/// Branch the salesman works from.
+	column 'Home Branch'
+		dataType: string
+		lineageTag: 0c9ebe63-be10-4f39-9bc6-65a2502b955a
+		summarizeBy: none
+		sourceColumn: Home Branch
+
+	/// Monthly collection target in AED (net of VAT).
+	column 'Monthly Target'
+		dataType: decimal
+		formatString: #,##0
+		lineageTag: 7b9ef007-4c4f-412c-9997-58b32c319d72
+		summarizeBy: none
+		sourceColumn: Monthly Target
+
+	partition Salesman = m
+		mode: import
+		source =
+				let
+					Salesmen = LoadCsv("data\clean\salesmen.csv"),
+					Selected = Table.SelectColumns(Salesmen, {"salesman_id", "salesman_name", "branch", "monthly_target_aed"}),
+					Renamed = Table.RenameColumns(
+						Selected,
+						{
+							{"salesman_id", "Salesman Key"},
+							{"salesman_name", "Salesman"},
+							{"branch", "Home Branch"},
+							{"monthly_target_aed", "Monthly Target"}
+						}
+					),
+					Typed = Table.TransformColumnTypes(
+						Renamed,
+						{
+							{"Salesman Key", type text},
+							{"Salesman", type text},
+							{"Home Branch", type text},
+							{"Monthly Target", Currency.Type}
+						},
+						"en-US"
+					)
+				in
+					Typed
+

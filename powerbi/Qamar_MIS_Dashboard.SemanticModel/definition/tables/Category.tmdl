@@ -1,0 +1,22 @@
+/// One row per product category (6 categories). Budget is set at category level.
+table Category
+	lineageTag: 3b74263d-63ce-4eb9-aa60-09535340d586
+
+	column Category
+		dataType: string
+		isKey
+		lineageTag: 6dc98579-897a-4299-ba7a-d64fc438716e
+		summarizeBy: none
+		sourceColumn: Category
+
+	partition Category = m
+		mode: import
+		source =
+				let
+					Products = LoadCsv("data\clean\products.csv"),
+					Categories = Table.Distinct(Table.SelectColumns(Products, {"category"})),
+					Renamed = Table.RenameColumns(Categories, {{"category", "Category"}}),
+					Typed = Table.TransformColumnTypes(Renamed, {{"Category", type text}})
+				in
+					Typed
+

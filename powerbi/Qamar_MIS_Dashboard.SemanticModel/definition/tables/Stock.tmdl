@@ -1,0 +1,184 @@
+/// Stock on hand and health by product and branch as of 30 Nov 2026: one row per SKU per branch (outputs\mis\stock_health.csv). A snapshot, so it does not respond to the date filter.
+table Stock
+	lineageTag: 1b250f29-31d7-4f5c-9424-b4d5e283c9dd
+
+	/// Stock value at cost in AED (quantity on hand x unit cost).
+	measure 'Stock Value' = SUM ( 'Stock'[Stock Value Amount] )
+		formatString: #,##0
+		displayFolder: Stock
+		lineageTag: c3c46700-3f2e-4dd0-aa6d-4a2016727318
+
+	/// Value of items with no sale in more than 180 days.
+	measure 'Dead Stock Value' =
+			CALCULATE (
+				[Stock Value],
+				KEEPFILTERS ( 'Stock'[Stock Status] = "Dead stock" )
+			)
+		formatString: #,##0
+		displayFolder: Stock
+		lineageTag: 632a9e32-c74f-43f0-8b89-abab10f02500
+
+	/// Value of items with no sale in 91 to 180 days.
+	measure 'Slow-Moving Stock Value' =
+			CALCULATE (
+				[Stock Value],
+				KEEPFILTERS ( 'Stock'[Stock Status] = "Slow moving" )
+			)
+		formatString: #,##0
+		displayFolder: Stock
+		lineageTag: 9884618e-c928-4409-bfc4-42fc4597a4e3
+
+	/// Dead plus slow-moving stock as a share of total stock value.
+	measure 'Dead and Slow Stock (%)' = DIVIDE ( [Dead Stock Value] + [Slow-Moving Stock Value], [Stock Value] )
+		formatString: 0.0%
+		displayFolder: Stock
+		lineageTag: 814bb945-081b-4fc5-ad81-19c52c570988
+
+	/// SKU-branch lines whose days of cover are below the supplier lead time.
+	measure 'Reorder Now Lines' =
+			CALCULATE (
+				COUNTROWS ( 'Stock' ),
+				KEEPFILTERS ( 'Stock'[Stock Status] = "Reorder now" )
+			)
+		formatString: #,##0
+		displayFolder: Stock
+		lineageTag: 2038030b-bb3b-4e74-95cb-0a4b9671f3b8
+
+	/// SKU-branch lines with negative quantity on hand (posting errors to check).
+	measure 'Negative Stock Lines' =
+			CALCULATE (
+				COUNTROWS ( 'Stock' ),
+				KEEPFILTERS ( 'Stock'[Stock Status] = "Negative stock - check postings" )
+			)
+		formatString: #,##0
+		displayFolder: Stock
+		lineageTag: 5a2f1b22-7abc-4910-b312-e3994ac8a7fa
+
+	column SKU
+		dataType: string
+		isHidden
+		lineageTag: 17493135-7dda-438e-8684-31d4dbe787fc
+		summarizeBy: none
+		sourceColumn: SKU
+
+	column Branch
+		dataType: string
+		isHidden
+		lineageTag: 48bdb836-4b3f-4d7f-82c2-e2a74b6da2f0
+		summarizeBy: none
+		sourceColumn: Branch
+
+	column 'Qty On Hand'
+		dataType: double
+		formatString: #,##0
+		lineageTag: 933fb8f5-73d2-4051-9232-e75a5e8c55ff
+		summarizeBy: sum
+		sourceColumn: Qty On Hand
+
+	column 'Stock Value Amount'
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		lineageTag: 5dddcf0d-8c6e-49a8-a59f-2edb66593797
+		summarizeBy: sum
+		sourceColumn: Stock Value Amount
+
+	column 'Last Sale Date'
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: 07796b3c-970d-4d79-bc85-f51f36841a5f
+		summarizeBy: none
+		sourceColumn: Last Sale Date
+
+	column 'Days Since Last Sale'
+		dataType: int64
+		formatString: 0
+		lineageTag: 34772c56-76df-4f8a-ab47-a073471d57a1
+		summarizeBy: none
+		sourceColumn: Days Since Last Sale
+
+	/// Average units sold per day over the last 90 days.
+	column 'Avg Daily Sales (90d)'
+		dataType: double
+		formatString: #,##0.00
+		lineageTag: fd32ea07-9fbf-4866-a174-30ff6bf81499
+		summarizeBy: none
+		sourceColumn: Avg Daily Sales (90d)
+
+	/// Days the current stock lasts at the 90-day sales rate. Blank when there were no sales.
+	column 'Days of Cover'
+		dataType: double
+		formatString: #,##0
+		lineageTag: 72b051a9-ea18-4d2b-8bb1-71ab8175db9e
+		summarizeBy: none
+		sourceColumn: Days of Cover
+
+	/// Healthy, Reorder now, Slow moving, Dead stock, or Negative stock - check postings.
+	column 'Stock Status'
+		dataType: string
+		lineageTag: b6f1891d-0894-4663-9015-d214a054335b
+		summarizeBy: none
+		sourceColumn: Stock Status
+		sortByColumn: 'Stock Status Order'
+
+	column 'Stock Status Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5da5ed8c-2355-4dab-95e7-e7b4ea53eb5b
+		summarizeBy: none
+		sourceColumn: Stock Status Order
+
+	partition Stock = m
+		mode: import
+		source =
+				let
+					Source = LoadCsv("outputs\mis\stock_health.csv"),
+					Selected = Table.SelectColumns(
+						Source,
+						{"sku", "branch", "qty_on_hand", "stock_value_aed", "last_sale_date", "days_since_last_sale", "avg_daily_sales_90d", "days_of_cover", "stock_status"}
+					),
+					Blanked = Table.ReplaceValue(Selected, "", null, Replacer.ReplaceValue, {"last_sale_date", "days_of_cover"}),
+					AddOrder = Table.AddColumn(
+						Blanked,
+						"Stock Status Order",
+						each
+							if [stock_status] = "Healthy" then 1
+							else if [stock_status] = "Reorder now" then 2
+							else if [stock_status] = "Slow moving" then 3
+							else if [stock_status] = "Dead stock" then 4
+							else 5,
+						Int64.Type
+					),
+					Renamed = Table.RenameColumns(
+						AddOrder,
+						{
+							{"sku", "SKU"},
+							{"branch", "Branch"},
+							{"qty_on_hand", "Qty On Hand"},
+							{"stock_value_aed", "Stock Value Amount"},
+							{"last_sale_date", "Last Sale Date"},
+							{"days_since_last_sale", "Days Since Last Sale"},
+							{"avg_daily_sales_90d", "Avg Daily Sales (90d)"},
+							{"days_of_cover", "Days of Cover"},
+							{"stock_status", "Stock Status"}
+						}
+					),
+					Typed = Table.TransformColumnTypes(
+						Renamed,
+						{
+							{"SKU", type text},
+							{"Branch", type text},
+							{"Qty On Hand", type number},
+							{"Stock Value Amount", Currency.Type},
+							{"Last Sale Date", type date},
+							{"Days Since Last Sale", Int64.Type},
+							{"Avg Daily Sales (90d)", type number},
+							{"Days of Cover", type number},
+							{"Stock Status", type text}
+						},
+						"en-US"
+					)
+				in
+					Typed
+

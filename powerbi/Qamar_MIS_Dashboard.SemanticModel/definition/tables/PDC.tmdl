@@ -1,0 +1,134 @@
+/// Post-dated cheque register with live status from the bank statement: one row per cheque (outputs\mis\pdc_register.csv). Related to the date table on the cheque date.
+table PDC
+	lineageTag: 4bc40b37-1df7-420f-8779-441b4cb1ce28
+
+	/// Total value of post-dated cheques in AED.
+	measure 'PDC Amount' = SUM ( 'PDC'[Cheque Amount] )
+		formatString: #,##0
+		displayFolder: Cheques
+		lineageTag: bbc9683f-c886-4e4d-9b4f-d1ba416d72d7
+
+	/// Number of post-dated cheques.
+	measure 'PDC Count' = COUNTROWS ( 'PDC' )
+		formatString: #,##0
+		displayFolder: Cheques
+		lineageTag: d59c97bd-ab71-4d04-a641-a49d0bb9a639
+
+	/// Number of cheques the bank returned (bounced).
+	measure 'Returned Cheques' =
+			CALCULATE (
+				COUNTROWS ( 'PDC' ),
+				KEEPFILTERS ( 'PDC'[PDC Status] = "Returned" )
+			)
+		formatString: #,##0
+		displayFolder: Cheques
+		lineageTag: eb667581-ea93-46c5-b34a-719929d11aef
+
+	/// Value of returned (bounced) cheques in AED.
+	measure 'Returned Cheque Amount' =
+			CALCULATE (
+				[PDC Amount],
+				KEEPFILTERS ( 'PDC'[PDC Status] = "Returned" )
+			)
+		formatString: #,##0
+		displayFolder: Cheques
+		lineageTag: bafaf051-a98b-44c8-b388-461458d56907
+
+	/// Returned cheques as a share of all cheques by value.
+	measure 'Returned Cheques (%)' = DIVIDE ( [Returned Cheque Amount], [PDC Amount] )
+		formatString: 0.0%
+		displayFolder: Cheques
+		lineageTag: 86acb4ee-2dad-4ed9-9bca-aee2430c954e
+
+	column 'Salesman Key'
+		dataType: string
+		isHidden
+		lineageTag: 616ac6fd-ad54-4cd7-908a-189ca4df8928
+		summarizeBy: none
+		sourceColumn: Salesman Key
+
+	/// Customer name as written on the cheque register (free text, not linked to the customer list).
+	column 'Customer Name'
+		dataType: string
+		lineageTag: 82f3b2e4-a43c-43e9-841e-f2cc93890519
+		summarizeBy: none
+		sourceColumn: Customer Name
+
+	column 'Cheque No'
+		dataType: string
+		lineageTag: d18c5e9b-4119-4ea7-a6d9-14135633de10
+		summarizeBy: none
+		sourceColumn: Cheque No
+
+	column 'Cheque Amount'
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		lineageTag: c4cdbc78-73ea-46d4-acd1-876285c04599
+		summarizeBy: sum
+		sourceColumn: Cheque Amount
+
+	column 'Received Date'
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: 360ab792-b6e5-4a20-b3e4-0503ce3ef922
+		summarizeBy: none
+		sourceColumn: Received Date
+
+	column 'Cheque Date'
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: e4001489-632c-4f61-aa29-464334a1b61b
+		summarizeBy: none
+		sourceColumn: Cheque Date
+
+	/// Cleared, Returned, Held - not yet due, or Not deposited (as of 30 Nov 2026).
+	column 'PDC Status'
+		dataType: string
+		lineageTag: 0813b134-015f-470f-8b90-c68306b4a485
+		summarizeBy: none
+		sourceColumn: PDC Status
+
+	/// Days from the report date to the cheque date. Negative = cheque date has passed.
+	column 'Days to Cheque Date'
+		dataType: int64
+		formatString: 0
+		lineageTag: 8b1edc7f-d9ba-496a-9fbb-2be0d0704689
+		summarizeBy: none
+		sourceColumn: Days to Cheque Date
+
+	partition PDC = m
+		mode: import
+		source =
+				let
+					Source = LoadCsv("outputs\mis\pdc_register.csv"),
+					Renamed = Table.RenameColumns(
+						Source,
+						{
+							{"salesman_id", "Salesman Key"},
+							{"customer", "Customer Name"},
+							{"cheque_no", "Cheque No"},
+							{"cheque_amount", "Cheque Amount"},
+							{"received_date", "Received Date"},
+							{"cheque_date", "Cheque Date"},
+							{"pdc_status", "PDC Status"},
+							{"days_to_cheque_date", "Days to Cheque Date"}
+						}
+					),
+					Typed = Table.TransformColumnTypes(
+						Renamed,
+						{
+							{"Salesman Key", type text},
+							{"Customer Name", type text},
+							{"Cheque No", type text},
+							{"Cheque Amount", Currency.Type},
+							{"Received Date", type date},
+							{"Cheque Date", type date},
+							{"PDC Status", type text},
+							{"Days to Cheque Date", Int64.Type}
+						},
+						"en-US"
+					)
+				in
+					Typed
+

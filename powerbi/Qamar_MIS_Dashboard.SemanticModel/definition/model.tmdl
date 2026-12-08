@@ -1,0 +1,33 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-IN
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Date
+ref table Branch
+ref table Category
+ref table Product
+ref table Customer
+ref table Salesman
+ref table Sales
+ref table Budget
+ref table Invoices
+ref table Collections
+ref table PDC
+ref table Stock
+ref table 'Salesman Performance'
+ref table Forecast
+ref table Exceptions
+ref table 'Report Info'
+
+ref cultureInfo en-US
+
