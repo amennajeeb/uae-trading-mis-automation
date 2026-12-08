@@ -44,6 +44,10 @@ More pages: [Sales & Budget](screenshots/powerbi/02-sales-budget.png) · [Receiv
 
 **Opening it**
 
+Quickest way: download [`powerbi/Qamar_MIS_Dashboard.pbix`](powerbi/Qamar_MIS_Dashboard.pbix) and open it in Power BI Desktop. The data is already inside, so it works without refreshing.
+
+To work with the project files instead:
+
 1. Install Power BI Desktop (a recent version that supports PBIP and TMDL).
 2. Open `powerbi/Qamar_MIS_Dashboard.pbip`.
 3. If the repo is not at `C:\Users\LENOVO\Documents\uae-trading-mis-automation`, go to *Transform data > Edit parameters* and set **ProjectFolder** to your copy of the repo.
