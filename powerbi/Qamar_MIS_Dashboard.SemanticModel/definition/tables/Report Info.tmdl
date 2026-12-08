@@ -1,0 +1,41 @@
+/// One row: the report date and company name the MIS outputs were produced for (outputs\mis\report_info.csv).
+table 'Report Info'
+	lineageTag: e7f4a710-1559-4980-9827-3803b97fbb46
+
+	/// Date the report figures are as of (aging, stock and cheque status snapshot).
+	measure 'Report Date' = MAX ( 'Report Info'[As Of Date] )
+		formatString: dd-mmm-yyyy
+		displayFolder: Report
+		lineageTag: edbf8eb9-0043-4f08-916f-7679635aef10
+
+	/// Subtitle text for page headers: company and as-of date.
+	measure 'Report Subtitle' =
+			SELECTEDVALUE ( 'Report Info'[Company] ) & "  |  Data as of "
+				& FORMAT ( [Report Date], "dd mmm yyyy" )
+		displayFolder: Report
+		lineageTag: 0ca7113a-5908-4362-bdb7-8700d01704df
+
+	column 'As Of Date'
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: 2a9755ea-dd11-4e0f-96bb-e9eeac4f72f4
+		summarizeBy: none
+		sourceColumn: As Of Date
+
+	column Company
+		dataType: string
+		lineageTag: 1d6a432f-b306-4a86-9fbc-f3d2bae03003
+		summarizeBy: none
+		sourceColumn: Company
+
+	partition 'Report Info' = m
+		mode: import
+		source =
+				let
+					Source = LoadCsv("outputs\mis\report_info.csv"),
+					Selected = Table.SelectColumns(Source, {"report_date", "company"}),
+					Renamed = Table.RenameColumns(Selected, {{"report_date", "As Of Date"}, {"company", "Company"}}),
+					Typed = Table.TransformColumnTypes(Renamed, {{"As Of Date", type date}, {"Company", type text}}, "en-US")
+				in
+					Typed
+

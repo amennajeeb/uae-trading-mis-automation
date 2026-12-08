@@ -1,0 +1,102 @@
+/// Everything finance must act on: unapplied cash and returned cheques from reconciliation, invoices not e-invoicing ready, and customers over credit limit. One row per exception (outputs\mis\exceptions.csv).
+table Exceptions
+	lineageTag: b2b01b91-b318-462a-b3ba-d1c026a4c51b
+
+	/// Number of open exceptions.
+	measure 'Exception Count' = COUNTROWS ( 'Exceptions' )
+		formatString: #,##0
+		displayFolder: Exceptions
+		lineageTag: fbf2abe6-8ea1-437c-a5a2-0082c83fad4f
+
+	/// AED value attached to the exceptions (receipt, invoice total or open AR, depending on the type).
+	measure 'Exception Amount' = SUM ( 'Exceptions'[Amount] )
+		formatString: #,##0
+		displayFolder: Exceptions
+		lineageTag: 8f955f56-b375-4f9a-b249-0a8854c4677f
+
+	/// Reconciliation, E-invoicing or Credit control.
+	column Area
+		dataType: string
+		lineageTag: 37372bae-46f0-4241-98ea-1a6d21000156
+		summarizeBy: none
+		sourceColumn: Area
+
+	/// Unapplied cash, Returned cheque, Not e-invoice ready or Over credit limit (labels mapped from the pipeline codes).
+	column 'Exception Type'
+		dataType: string
+		lineageTag: 325b25e0-662d-4c2a-9473-ee6bc9463232
+		summarizeBy: none
+		sourceColumn: Exception Type
+
+	/// Bank transaction, invoice number or customer code the exception refers to.
+	column Reference
+		dataType: string
+		lineageTag: 1331dedf-c380-4df9-bb21-4be9658ff46e
+		summarizeBy: none
+		sourceColumn: Reference
+
+	column 'Customer Key'
+		dataType: string
+		isHidden
+		lineageTag: 3482f3a5-f4c4-41b3-b40a-61074f56cfbc
+		summarizeBy: none
+		sourceColumn: Customer Key
+
+	column Amount
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		lineageTag: 94e1a4c1-fb0c-430c-a120-74655438fe43
+		summarizeBy: sum
+		sourceColumn: Amount
+
+	column 'Event Date'
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: 8f99a94d-2fe4-409b-a457-b7503476e03b
+		summarizeBy: none
+		sourceColumn: Event Date
+
+	column Detail
+		dataType: string
+		lineageTag: 0832b1e8-fb10-4f0f-ae6b-c883f0199f3d
+		summarizeBy: none
+		sourceColumn: Detail
+
+	partition Exceptions = m
+		mode: import
+		source =
+				let
+					Source = LoadCsv("outputs\mis\exceptions.csv"),
+					Blanked = Table.ReplaceValue(Source, "", null, Replacer.ReplaceValue, {"customer_id"}),
+					FixDate = Table.TransformColumns(Blanked, {{"event_date", each Text.Start(_, 10), type text}}),
+					Renamed = Table.RenameColumns(
+						FixDate,
+						{
+							{"area", "Area"},
+							{"exception_type", "Exception Type"},
+							{"reference", "Reference"},
+							{"customer_id", "Customer Key"},
+							{"amount_aed", "Amount"},
+							{"event_date", "Event Date"},
+							{"detail", "Detail"}
+						}
+					),
+					Typed = Table.TransformColumnTypes(
+						Renamed,
+						{
+							{"Area", type text},
+							{"Exception Type", type text},
+							{"Reference", type text},
+							{"Customer Key", type text},
+							{"Amount", Currency.Type},
+							{"Event Date", type date},
+							{"Detail", type text}
+						},
+						"en-US"
+					),
+					TypeLabels = [NOT_READY = "Not e-invoice ready", UNAPPLIED_CASH = "Unapplied cash", OVER_CREDIT_LIMIT = "Over credit limit", RETURNED_CHEQUE = "Returned cheque"],
+					Labelled = Table.TransformColumns(Typed, {{"Exception Type", each Record.FieldOrDefault(TypeLabels, _, _), type text}})
+				in
+					Labelled
+

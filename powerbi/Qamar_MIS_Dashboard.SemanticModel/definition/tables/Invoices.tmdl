@@ -1,0 +1,298 @@
+/// Invoice headers with payment status after bank reconciliation and the e-invoicing readiness check: one row per invoice (outputs\recon_invoice_status.csv + outputs\einvoice_check_results.csv). Balances and aging are as of the report date, 30 Nov 2026.
+table Invoices
+	lineageTag: f837dacc-067e-4bb3-b7fb-970028eafe3a
+
+	/// Unpaid invoice balance in AED (incl. VAT) as of the report date. A date filter keeps invoices issued in that period.
+	measure 'Open AR' =
+			CALCULATE (
+				SUM ( 'Invoices'[Balance] ),
+				KEEPFILTERS ( 'Invoices'[Payment Status] <> "PAID" )
+			)
+		formatString: #,##0
+		displayFolder: Receivables
+		lineageTag: 2fac49bf-2842-453f-bf31-ce85d0d13b27
+
+	/// Open balance that is past its due date (every aging bucket except Current).
+	measure 'Overdue AR' =
+			CALCULATE (
+				[Open AR],
+				KEEPFILTERS ( 'Invoices'[Aging Bucket] IN { "1-30", "31-60", "61-90", "90+" } )
+			)
+		formatString: #,##0
+		displayFolder: Receivables
+		lineageTag: c2c8871d-0121-4d73-9761-d44dfc3bab97
+
+	/// Open balance more than 90 days past due.
+	measure 'AR 90+' =
+			CALCULATE (
+				[Open AR],
+				KEEPFILTERS ( 'Invoices'[Aging Bucket] = "90+" )
+			)
+		formatString: #,##0
+		displayFolder: Receivables
+		lineageTag: ccea789b-bc6b-4b34-92dc-19df334ca572
+
+	/// Share of open AR that is more than 90 days past due.
+	measure 'AR 90+ (%)' = DIVIDE ( [AR 90+], [Open AR] )
+		formatString: 0.0%
+		displayFolder: Receivables
+		lineageTag: fd26c68b-1a91-4a4b-9783-9a7928c6b5f3
+
+	/// Share of open AR that is past due.
+	measure 'Overdue AR (%)' = DIVIDE ( [Overdue AR], [Open AR] )
+		formatString: 0.0%
+		displayFolder: Receivables
+		lineageTag: 4ccce996-413f-4dc1-bb26-dba46b6717f8
+
+	/// Customers whose open AR is above their credit limit (limit greater than zero). Matches the OVER LIMIT flag in vw_ar_aging when no date filter is applied.
+	measure 'Customers Over Credit Limit' =
+			COUNTROWS (
+				FILTER (
+					VALUES ( 'Customer'[Customer Key] ),
+					VAR _limit = CALCULATE ( MAX ( 'Customer'[Credit Limit] ) )
+					RETURN
+						_limit > 0 && [Open AR] > _limit
+				)
+			)
+		formatString: #,##0
+		displayFolder: Receivables
+		lineageTag: 640b5b09-409c-4537-ba39-8ad1741aadda
+
+	/// Number of invoices.
+	measure 'Invoices Issued' = COUNTROWS ( 'Invoices' )
+		formatString: #,##0
+		displayFolder: E-Invoicing
+		lineageTag: 13b3960e-da69-466b-be34-7ed474ea3c0a
+
+	/// Invoices that pass every UAE e-invoicing check (buyer TRN present and 15 digits, VAT at 5%, totals add up, issued within 14 business days).
+	measure 'Ready Invoices' =
+			CALCULATE (
+				COUNTROWS ( 'Invoices' ),
+				KEEPFILTERS ( 'Invoices'[E-Invoice Ready] = TRUE () )
+			)
+		formatString: #,##0
+		displayFolder: E-Invoicing
+		lineageTag: 6891b8c0-5274-46ca-9fa1-4c27da5ee004
+
+	/// Invoices that fail at least one e-invoicing check.
+	measure 'Not Ready Invoices' =
+			CALCULATE (
+				COUNTROWS ( 'Invoices' ),
+				KEEPFILTERS ( 'Invoices'[E-Invoice Ready] = FALSE () )
+			)
+		formatString: #,##0
+		displayFolder: E-Invoicing
+		lineageTag: 29dac1c1-d6c2-4bad-92f1-615af7c93aef
+
+	/// Share of invoices that are e-invoicing ready. Matches einvoice_ready_pct in the Monthly Summary.
+	measure 'E-Invoice Ready (%)' = DIVIDE ( [Ready Invoices], [Invoices Issued] )
+		formatString: 0.0%
+		displayFolder: E-Invoicing
+		lineageTag: 51f7e6ec-de4d-4fb3-a745-9b5b7b861e6f
+
+	column 'Invoice No'
+		dataType: string
+		isKey
+		lineageTag: c186edcf-4ff6-4cca-b4ad-1877f789fbf7
+		summarizeBy: none
+		sourceColumn: Invoice No
+
+	column 'Invoice Date'
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: 6580b16f-19c5-49e1-9a7f-9287339568cf
+		summarizeBy: none
+		sourceColumn: Invoice Date
+
+	column 'Due Date'
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: 118f4ded-e390-4652-bab4-3bde6212a164
+		summarizeBy: none
+		sourceColumn: Due Date
+
+	column Branch
+		dataType: string
+		isHidden
+		lineageTag: 7729d787-1361-4790-9e01-10465618ed28
+		summarizeBy: none
+		sourceColumn: Branch
+
+	column 'Customer Key'
+		dataType: string
+		isHidden
+		lineageTag: dee22aa2-1f58-41db-9d17-c003fe66aa93
+		summarizeBy: none
+		sourceColumn: Customer Key
+
+	column 'Salesman Key'
+		dataType: string
+		isHidden
+		lineageTag: 49e659f8-b65b-432e-a03d-affef001ae57
+		summarizeBy: none
+		sourceColumn: Salesman Key
+
+	/// Invoice total in AED including VAT.
+	column 'Invoice Total'
+		dataType: decimal
+		formatString: #,##0.00
+		lineageTag: 474d907a-4449-4763-a682-66d3f3215c90
+		summarizeBy: sum
+		sourceColumn: Invoice Total
+
+	/// Amount received against the invoice (bank reconciliation).
+	column 'Paid Amount'
+		dataType: decimal
+		formatString: #,##0.00
+		lineageTag: 0ea7d109-1d25-454c-a84e-d9605e6e6b65
+		summarizeBy: sum
+		sourceColumn: Paid Amount
+
+	column Balance
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		lineageTag: 4fbc12fc-4a84-49f3-8acd-42751317a703
+		summarizeBy: sum
+		sourceColumn: Balance
+
+	/// PAID, PART_PAID or OPEN.
+	column 'Payment Status'
+		dataType: string
+		lineageTag: 5b0ef11b-0e74-425a-bfd2-d33bdd6a6f00
+		summarizeBy: none
+		sourceColumn: Payment Status
+
+	column 'Days Overdue'
+		dataType: int64
+		formatString: 0
+		lineageTag: c8d8d711-34ca-4233-9e88-d4b832aba784
+		summarizeBy: none
+		sourceColumn: Days Overdue
+
+	/// Current, 1-30, 31-60, 61-90, 90+ days past due, or Paid.
+	column 'Aging Bucket'
+		dataType: string
+		lineageTag: 69a0c5a6-999d-45b0-9f93-db43a4a087d0
+		summarizeBy: none
+		sourceColumn: Aging Bucket
+		sortByColumn: 'Aging Bucket Order'
+
+	column 'Aging Bucket Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 38f3bbd2-04fb-4eed-9045-e1a949946c4c
+		summarizeBy: none
+		sourceColumn: Aging Bucket Order
+
+	column 'E-Invoice Ready'
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: cdbf5133-a186-4f21-a5a2-1ade04ebdcc6
+		summarizeBy: none
+		sourceColumn: E-Invoice Ready
+
+	column 'Missing Buyer TRN'
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: f0258106-d356-41e5-a41c-a01caf06648a
+		summarizeBy: none
+		sourceColumn: Missing Buyer TRN
+
+	column 'TRN Not 15 Digits'
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 0bbe5302-5b43-4cc9-8aba-e2671b9002b1
+		summarizeBy: none
+		sourceColumn: TRN Not 15 Digits
+
+	column 'VAT Not 5%'
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 1222d679-0b9d-49e7-bae2-c048a6bb47fc
+		summarizeBy: none
+		sourceColumn: VAT Not 5%
+
+	column 'Issued Late'
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 9e16dd24-1a31-4c2d-9935-79de23179d7e
+		summarizeBy: none
+		sourceColumn: Issued Late
+
+	partition Invoices = m
+		mode: import
+		source =
+				let
+					Status = LoadCsv("outputs\recon_invoice_status.csv"),
+					Selected = Table.SelectColumns(
+						Status,
+						{"invoice_no", "invoice_date", "due_date", "branch", "customer_id", "salesman_id", "total_aed", "paid_aed", "balance", "status", "days_overdue", "aging_bucket"}
+					),
+					Check = Table.SelectColumns(
+						LoadCsv("outputs\einvoice_check_results.csv"),
+						{"invoice_no", "ready", "fail_missing_field", "fail_trn_format", "fail_vat_rate", "fail_issue_timing"}
+					),
+					Joined = Table.NestedJoin(Selected, {"invoice_no"}, Check, {"invoice_no"}, "E", JoinKind.LeftOuter),
+					Expanded = Table.ExpandTableColumn(
+						Joined,
+						"E",
+						{"ready", "fail_missing_field", "fail_trn_format", "fail_vat_rate", "fail_issue_timing"},
+						{"E-Invoice Ready", "Missing Buyer TRN", "TRN Not 15 Digits", "VAT Not 5%", "Issued Late"}
+					),
+					AddOrder = Table.AddColumn(
+						Expanded,
+						"Aging Bucket Order",
+						each
+							if [aging_bucket] = "Current" then 1
+							else if [aging_bucket] = "1-30" then 2
+							else if [aging_bucket] = "31-60" then 3
+							else if [aging_bucket] = "61-90" then 4
+							else if [aging_bucket] = "90+" then 5
+							else 6,
+						Int64.Type
+					),
+					Renamed = Table.RenameColumns(
+						AddOrder,
+						{
+							{"invoice_no", "Invoice No"},
+							{"invoice_date", "Invoice Date"},
+							{"due_date", "Due Date"},
+							{"branch", "Branch"},
+							{"customer_id", "Customer Key"},
+							{"salesman_id", "Salesman Key"},
+							{"total_aed", "Invoice Total"},
+							{"paid_aed", "Paid Amount"},
+							{"balance", "Balance"},
+							{"status", "Payment Status"},
+							{"days_overdue", "Days Overdue"},
+							{"aging_bucket", "Aging Bucket"}
+						}
+					),
+					Typed = Table.TransformColumnTypes(
+						Renamed,
+						{
+							{"Invoice No", type text},
+							{"Invoice Date", type date},
+							{"Due Date", type date},
+							{"Branch", type text},
+							{"Customer Key", type text},
+							{"Salesman Key", type text},
+							{"Invoice Total", Currency.Type},
+							{"Paid Amount", Currency.Type},
+							{"Balance", Currency.Type},
+							{"Payment Status", type text},
+							{"Days Overdue", Int64.Type},
+							{"Aging Bucket", type text},
+							{"E-Invoice Ready", type logical},
+							{"Missing Buyer TRN", type logical},
+							{"TRN Not 15 Digits", type logical},
+							{"VAT Not 5%", type logical},
+							{"Issued Late", type logical}
+						},
+						"en-US"
+					)
+				in
+					Typed
+

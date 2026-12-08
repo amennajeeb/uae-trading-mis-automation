@@ -1,0 +1,17 @@
+/// Full path of the project folder (the one that holds data\ and outputs\). Change this after cloning the repo to another location.
+expression ProjectFolder = "C:\Users\LENOVO\Documents\uae-trading-mis-automation" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: b2686d90-0eaa-42eb-bf8c-92784c880d51
+
+/// Reads one CSV from the project folder and promotes the header row. Path is relative to ProjectFolder, e.g. "data\clean\customers.csv".
+expression LoadCsv =
+		(relativePath as text) as table =>
+		let
+			Source = Csv.Document(
+				File.Contents(ProjectFolder & "\" & relativePath),
+				[Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]
+			),
+			Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true])
+		in
+			Promoted
+	lineageTag: 1dd1a57e-d46e-4618-b419-6e5deebef3e2
+

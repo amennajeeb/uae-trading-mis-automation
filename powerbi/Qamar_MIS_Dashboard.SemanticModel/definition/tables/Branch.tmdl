@@ -1,0 +1,30 @@
+/// One row per trading branch (3 branches).
+table Branch
+	lineageTag: e23ca725-8a4f-42b8-afb8-1c1b19ecc931
+
+	column Branch
+		dataType: string
+		isKey
+		lineageTag: c191f614-933e-43de-b55f-7cfe794ed9fa
+		summarizeBy: none
+		sourceColumn: Branch
+
+	/// Emirate the branch is in, taken from the branch name.
+	column Emirate
+		dataType: string
+		lineageTag: bbfa4b53-3dbd-4021-b407-f6d308a48814
+		summarizeBy: none
+		sourceColumn: Emirate
+
+	partition Branch = m
+		mode: import
+		source =
+				let
+					Budget = LoadCsv("data\clean\budget.csv"),
+					Branches = Table.Distinct(Table.SelectColumns(Budget, {"branch"})),
+					Renamed = Table.RenameColumns(Branches, {{"branch", "Branch"}}),
+					AddEmirate = Table.AddColumn(Renamed, "Emirate", each Text.Trim(Text.BeforeDelimiter([Branch], " - ")), type text),
+					Typed = Table.TransformColumnTypes(AddEmirate, {{"Branch", type text}})
+				in
+					Typed
+

@@ -3,7 +3,7 @@
 --------------------
 E-invoicing READINESS check on the SIMULATED invoice data.
 
-Important: this uses a simplified checklist written for this portfolio project.
+Important: this uses a simplified checklist written for this project.
 It is NOT the official UAE Federal Tax Authority e-invoice data schema.
 The 14-business-day issue rule is as reported in public commentary on
 Ministerial Decision 197 of 2026; confirm it on the FTA website before relying on it.

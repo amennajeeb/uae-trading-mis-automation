@@ -1,0 +1,70 @@
+/// Sales budget: one row per month, branch and category (data\clean\budget.csv). Stored on the first day of the month, so compare it with sales at month level or above.
+table Budget
+	lineageTag: 0c41aed7-25fb-4d1d-a8d4-b961d2c67ff0
+
+	/// Sales budget in AED (net of VAT).
+	measure Budget = SUM ( 'Budget'[Budget Amount] )
+		formatString: #,##0
+		displayFolder: Budget
+		lineageTag: cb03b8fd-26cc-4d48-8bf0-e97c0fb1612b
+
+	/// Net sales minus budget. Positive = ahead of budget.
+	measure 'Budget Variance' = [Sales] - [Budget]
+		formatString: #,##0;-#,##0;0
+		displayFolder: Budget
+		lineageTag: 3010d8ad-48ad-4110-8c7d-5b758a7f892e
+
+	/// Variance as a share of budget. Matches vs_budget_pct in the Monthly Summary.
+	measure 'Budget Variance (%)' = DIVIDE ( [Sales] - [Budget], [Budget] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Budget
+		lineageTag: 12f46016-5604-4989-bd49-c50e23084f58
+
+	/// Net sales as a share of budget (100% = on budget).
+	measure 'Budget Achievement (%)' = DIVIDE ( [Sales], [Budget] )
+		formatString: 0.0%
+		displayFolder: Budget
+		lineageTag: 7fab4e1a-19a0-4de5-aa8c-610a61d7ecab
+
+	column 'Month Start'
+		dataType: dateTime
+		isHidden
+		formatString: dd-mmm-yyyy
+		lineageTag: 81878531-c258-4d45-bd99-e911250cb06f
+		summarizeBy: none
+		sourceColumn: Month Start
+
+	column Branch
+		dataType: string
+		isHidden
+		lineageTag: 3072918d-0058-43f8-8e46-a1585bcaddd3
+		summarizeBy: none
+		sourceColumn: Branch
+
+	column Category
+		dataType: string
+		isHidden
+		lineageTag: dc9ac4cd-f4da-4255-8a3d-a9a6ddc7686e
+		summarizeBy: none
+		sourceColumn: Category
+
+	column 'Budget Amount'
+		dataType: decimal
+		isHidden
+		formatString: #,##0
+		lineageTag: 80d4c1b5-dd4d-4e69-a027-de12855a5a9f
+		summarizeBy: sum
+		sourceColumn: Budget Amount
+
+	partition Budget = m
+		mode: import
+		source =
+				let
+					Source = LoadCsv("data\clean\budget.csv"),
+					AddMonthStart = Table.AddColumn(Source, "Month Start", each Date.FromText([month] & "-01", [Format = "yyyy-MM-dd", Culture = "en-US"]), type date),
+					Selected = Table.SelectColumns(AddMonthStart, {"Month Start", "branch", "category", "budget_sales_aed"}),
+					Renamed = Table.RenameColumns(Selected, {{"branch", "Branch"}, {"category", "Category"}, {"budget_sales_aed", "Budget Amount"}}),
+					Typed = Table.TransformColumnTypes(Renamed, {{"Branch", type text}, {"Category", type text}, {"Budget Amount", Currency.Type}}, "en-US")
+				in
+					Typed
+

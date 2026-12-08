@@ -11,7 +11,7 @@ Day 5 for the SIMULATED trading company:
        3. HOLT_TREND            : Holt's linear trend (statsmodels)
      The company total is the sum of the branch forecasts (bottom-up), so it always adds up.
      Only 18 months of history exist, so a full seasonal model (which needs
-     24+ months) is not used. Say this in interviews: it shows judgement.
+     24+ months) is not used.
 
   B. Incentive cross-check: recalculates one salesman's commission in Python,
      independently of the SQL view vw_salesman_monthly, so the two can be compared.

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Qamar_MIS_Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ecfbeabe-7b5a-4f02-8a3b-df8e471fae91"
+  }
+}

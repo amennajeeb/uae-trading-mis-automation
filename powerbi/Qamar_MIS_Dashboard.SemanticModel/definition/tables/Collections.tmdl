@@ -1,0 +1,103 @@
+/// Customer receipts matched to invoices by the bank reconciliation: one row per receipt-to-invoice allocation (outputs\recon_allocations.csv). Amounts in AED including VAT.
+table Collections
+	lineageTag: c29e4e8b-54f2-4c04-be23-d960de06993a
+
+	/// Cash collected from customers in AED (incl. VAT). Matches collections_aed in the Monthly Summary.
+	measure Collections = SUM ( 'Collections'[Amount] )
+		formatString: #,##0
+		displayFolder: Collections
+		lineageTag: 979192d4-fd76-4bac-9331-3fcb7909e8a1
+
+	/// Cash collected month-to-date.
+	measure 'Collections (MTD)' = TOTALMTD ( [Collections], 'Date'[Date] )
+		formatString: #,##0
+		displayFolder: Collections
+		lineageTag: ec25e355-ab6a-4e19-89b3-9fde3c0ea030
+
+	/// Bank transaction ID of the receipt.
+	column 'Receipt ID'
+		dataType: string
+		lineageTag: f349c046-7c50-4f7c-8c8c-5a6bf6515ffe
+		summarizeBy: none
+		sourceColumn: Receipt ID
+
+	column 'Value Date'
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: f372d41a-d012-4749-b5d3-be0077818374
+		summarizeBy: none
+		sourceColumn: Value Date
+
+	column 'Invoice No'
+		dataType: string
+		lineageTag: f82395c3-5e05-4075-a4ed-45c8fb7293fb
+		summarizeBy: none
+		sourceColumn: Invoice No
+
+	column 'Customer Key'
+		dataType: string
+		isHidden
+		lineageTag: 5f4d39dd-61b7-42ee-87f1-43502cea0692
+		summarizeBy: none
+		sourceColumn: Customer Key
+
+	/// Salesman who owns the customer account (same rule as vw_salesman_monthly).
+	column 'Salesman Key'
+		dataType: string
+		isHidden
+		lineageTag: 403be75a-38a5-4444-877e-fb85c9a1b600
+		summarizeBy: none
+		sourceColumn: Salesman Key
+
+	column Amount
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		lineageTag: cb12f0d7-b9e9-47e4-a15f-5fe9d3657b5a
+		summarizeBy: sum
+		sourceColumn: Amount
+
+	/// How the receipt was matched: INVOICE_REF, EXACT_AMOUNT, CHEQUE_NO, COMBINED, ...
+	column 'Match Method'
+		dataType: string
+		lineageTag: 63324927-c588-42ba-8c60-0b396d192f03
+		summarizeBy: none
+		sourceColumn: Match Method
+
+	partition Collections = m
+		mode: import
+		source =
+				let
+					Allocations = LoadCsv("outputs\recon_allocations.csv"),
+					Customers = Table.SelectColumns(LoadCsv("data\clean\customers.csv"), {"customer_id", "salesman_id"}),
+					Joined = Table.NestedJoin(Allocations, {"customer_id"}, Customers, {"customer_id"}, "C", JoinKind.LeftOuter),
+					Expanded = Table.ExpandTableColumn(Joined, "C", {"salesman_id"}, {"salesman_id"}),
+					Selected = Table.SelectColumns(Expanded, {"txn_id", "value_date", "invoice_no", "customer_id", "salesman_id", "amount_aed", "method"}),
+					Renamed = Table.RenameColumns(
+						Selected,
+						{
+							{"txn_id", "Receipt ID"},
+							{"value_date", "Value Date"},
+							{"invoice_no", "Invoice No"},
+							{"customer_id", "Customer Key"},
+							{"salesman_id", "Salesman Key"},
+							{"amount_aed", "Amount"},
+							{"method", "Match Method"}
+						}
+					),
+					Typed = Table.TransformColumnTypes(
+						Renamed,
+						{
+							{"Receipt ID", type text},
+							{"Value Date", type date},
+							{"Invoice No", type text},
+							{"Customer Key", type text},
+							{"Salesman Key", type text},
+							{"Amount", Currency.Type},
+							{"Match Method", type text}
+						},
+						"en-US"
+					)
+				in
+					Typed
+

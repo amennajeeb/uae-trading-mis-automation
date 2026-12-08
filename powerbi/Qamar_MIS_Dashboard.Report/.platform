@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Qamar_MIS_Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2fa8f9e4-d337-43c6-b038-16998496a9cd"
+  }
+}

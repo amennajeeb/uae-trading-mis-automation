@@ -1,0 +1,215 @@
+/// Sales invoice lines: one row per product on an invoice (data\clean\sales_lines.csv). Amounts in AED.
+table Sales
+	lineageTag: 7ed2aca8-67a4-47e6-8a78-4e1d4a573fc5
+
+	/// Net sales in AED after discount, excluding VAT. Matches sales_aed in the SQL view vw_sales_vs_budget.
+	measure Sales = SUM ( 'Sales'[Net Amount] )
+		formatString: #,##0
+		displayFolder: Sales
+		lineageTag: ab0eb961-4c88-4c37-8d36-69d877adcdf0
+
+	/// Product cost of the units sold: quantity x unit cost.
+	measure 'Cost of Sales' = SUM ( 'Sales'[Cost Amount] )
+		formatString: #,##0
+		displayFolder: Margin
+		lineageTag: 8e02b2b5-e465-4151-bccf-eb736871c4d3
+
+	/// Net sales minus cost of sales.
+	measure 'Gross Margin' = [Sales] - [Cost of Sales]
+		formatString: #,##0
+		displayFolder: Margin
+		lineageTag: e91a6bd8-1c86-469f-8fb5-01083a4f25dc
+
+	/// Gross margin as a share of net sales. Blank when there are no sales.
+	measure 'Gross Margin (%)' = DIVIDE ( [Gross Margin], [Sales] )
+		formatString: 0.0%
+		displayFolder: Margin
+		lineageTag: d3b9091d-4d06-4922-9578-c5d1b2c22af9
+
+	/// Net sales for the same period one year earlier.
+	measure 'Sales (LY)' =
+			CALCULATE (
+				[Sales],
+				SAMEPERIODLASTYEAR ( 'Date'[Date] )
+			)
+		formatString: #,##0
+		displayFolder: Sales
+		lineageTag: e2bfdad5-6286-428d-8c2c-7e085135e080
+
+	/// Growth versus the same period last year. Blank when there are no last-year sales (history starts Jun 2025).
+	measure 'Sales vs LY (%)' = DIVIDE ( [Sales] - [Sales (LY)], [Sales (LY)] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Sales
+		lineageTag: d1a13b87-3612-481f-aab0-12bc359d926b
+
+	/// Net sales month-to-date.
+	measure 'Sales (MTD)' = TOTALMTD ( [Sales], 'Date'[Date] )
+		formatString: #,##0
+		displayFolder: Sales
+		lineageTag: 944bad6a-18d8-47a9-bd2e-fb3800d74182
+
+	/// Number of distinct invoices with sales lines.
+	measure 'Invoice Count' = DISTINCTCOUNT ( 'Sales'[Invoice No] )
+		formatString: #,##0
+		displayFolder: Sales
+		lineageTag: 088498e1-1dc8-43ea-a852-496c55fa576e
+
+	/// Number of distinct customers invoiced.
+	measure 'Customers Billed' = DISTINCTCOUNT ( 'Sales'[Customer Key] )
+		formatString: #,##0
+		displayFolder: Sales
+		lineageTag: b060f839-2758-4564-924a-c7def0b34750
+
+	/// Average net sales per invoice.
+	measure 'Average Invoice Value' = DIVIDE ( [Sales], [Invoice Count] )
+		formatString: #,##0
+		displayFolder: Sales
+		lineageTag: 89652bc1-ed80-41fd-9e80-b96c50eaf333
+
+	column 'Invoice No'
+		dataType: string
+		lineageTag: b9cec4e0-afae-4534-99a1-17e5b0258992
+		summarizeBy: none
+		sourceColumn: Invoice No
+
+	column 'Invoice Date'
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: ec193695-770c-4868-9bd1-f2c7ace7aa69
+		summarizeBy: none
+		sourceColumn: Invoice Date
+
+	column Branch
+		dataType: string
+		isHidden
+		lineageTag: d7b3fc25-d92e-41e0-bd9b-1ea199a54a19
+		summarizeBy: none
+		sourceColumn: Branch
+
+	column 'Customer Key'
+		dataType: string
+		isHidden
+		lineageTag: bc92bd3b-47bd-4e81-9c21-ab48beec9b39
+		summarizeBy: none
+		sourceColumn: Customer Key
+
+	column SKU
+		dataType: string
+		isHidden
+		lineageTag: cc0ee613-6f14-4a92-95cf-3475a17a302a
+		summarizeBy: none
+		sourceColumn: SKU
+
+	column 'Salesman Key'
+		dataType: string
+		isHidden
+		lineageTag: 9ece1ebb-8c87-43ab-95e6-1a765e8f1ed9
+		summarizeBy: none
+		sourceColumn: Salesman Key
+
+	column Quantity
+		dataType: int64
+		formatString: #,##0
+		lineageTag: 80420748-28d3-4d38-a5b3-9384afc32553
+		summarizeBy: sum
+		sourceColumn: Quantity
+
+	column 'Unit Price'
+		dataType: decimal
+		formatString: #,##0.00
+		lineageTag: a7cfbab9-521b-4056-86b9-8563985e4230
+		summarizeBy: none
+		sourceColumn: Unit Price
+
+	/// Line discount as a fraction (0.05 = 5%).
+	column 'Discount (%)'
+		dataType: double
+		formatString: 0.0%
+		lineageTag: d795457c-9aab-494f-b9f1-33c113c7c520
+		summarizeBy: none
+		sourceColumn: Discount (%)
+
+	column 'Net Amount'
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		lineageTag: f70c014a-5100-484c-83d6-007aefa415a0
+		summarizeBy: sum
+		sourceColumn: Net Amount
+
+	column 'VAT Amount'
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		lineageTag: ac53b216-9191-43b9-92bf-19cb6e2b5618
+		summarizeBy: sum
+		sourceColumn: VAT Amount
+
+	column 'Total Amount'
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		lineageTag: 1bfa31ce-1c42-4a23-bd62-94f230b00576
+		summarizeBy: sum
+		sourceColumn: Total Amount
+
+	column 'Cost Amount'
+		dataType: decimal
+		isHidden
+		formatString: #,##0.00
+		lineageTag: 456a63ce-c00f-4888-b1fc-2dd7267e5e6a
+		summarizeBy: sum
+		sourceColumn: Cost Amount
+
+	partition Sales = m
+		mode: import
+		source =
+				let
+					Lines = LoadCsv("data\clean\sales_lines.csv"),
+					Selected = Table.SelectColumns(
+						Lines,
+						{"invoice_no", "invoice_date", "branch", "customer_id", "sku", "salesman_id", "qty", "unit_price", "discount_pct", "net_aed", "vat_aed", "total_aed"}
+					),
+					Typed = Table.TransformColumnTypes(
+						Selected,
+						{
+							{"invoice_date", type date},
+							{"qty", Int64.Type},
+							{"unit_price", Currency.Type},
+							{"discount_pct", type number},
+							{"net_aed", Currency.Type},
+							{"vat_aed", Currency.Type},
+							{"total_aed", Currency.Type}
+						},
+						"en-US"
+					),
+					DiscountFraction = Table.TransformColumns(Typed, {{"discount_pct", each _ / 100, type number}}),
+					Products = Table.TransformColumnTypes(
+						Table.SelectColumns(LoadCsv("data\clean\products.csv"), {"sku", "unit_cost_aed"}),
+						{{"unit_cost_aed", type number}},
+						"en-US"
+					),
+					Joined = Table.NestedJoin(DiscountFraction, {"sku"}, Products, {"sku"}, "P", JoinKind.LeftOuter),
+					Expanded = Table.ExpandTableColumn(Joined, "P", {"unit_cost_aed"}, {"unit_cost_aed"}),
+					AddCost = Table.AddColumn(Expanded, "Cost Amount", each [qty] * [unit_cost_aed], Currency.Type),
+					Removed = Table.RemoveColumns(AddCost, {"unit_cost_aed"}),
+					Renamed = Table.RenameColumns(
+						Removed,
+						{
+							{"invoice_no", "Invoice No"},
+							{"invoice_date", "Invoice Date"},
+							{"branch", "Branch"},
+							{"customer_id", "Customer Key"},
+							{"sku", "SKU"},
+							{"salesman_id", "Salesman Key"},
+							{"qty", "Quantity"},
+							{"unit_price", "Unit Price"},
+							{"discount_pct", "Discount (%)"},
+							{"net_aed", "Net Amount"},
+							{"vat_aed", "VAT Amount"},
+							{"total_aed", "Total Amount"}
+						}
+					)
+				in
+					Renamed
+
